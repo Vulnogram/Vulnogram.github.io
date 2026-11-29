@@ -11,7 +11,31 @@
       <title>PostgreSQL — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Sun, 29 Nov 2026 09:56:07 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:45:19 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-138406 · 7.3 HIGH — Another local user&apos;s pgenlist.dll runs in the application</title>
+      <link>https://vulnogram.org/CVE-2026-138406</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-138406</guid>
+      <description>psqlODBC uses pgenlist.dll, which is installed with the driver, for MSDTC enlistment. It loads the DLL the first time an application enlists. On builds made with Visual C++ 14 or later, it loaded the DLL by name, not by its path. Windows then searche…</description>
+      <category>High</category>
+      <pubDate>Sun, 29 Nov 2026 18:01:25 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-138405 · 5 MEDIUM — Debug log records the database password under several spellings of the keyword, and the length of masked passwords</title>
+      <link>https://vulnogram.org/CVE-2026-138405</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-138405</guid>
+      <description>Before psqlODBC writes a connection string to its debug log, it masks the password. It masked only a keyword written exactly as PWD or Password. A password given under &quot; PWD&quot;, &quot;PWD &quot;, &quot;Passwd&quot; or &quot;sslpassword&quot; went into the log unmasked. The log line…</description>
+      <category>Medium</category>
+      <pubDate>Sun, 29 Nov 2026 18:01:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-138404 · 6.3 MEDIUM — Another local user can read the driver&apos;s log files or make it write into the victim&apos;s own files (incomplete fix for CVE-2026-120066)</title>
+      <link>https://vulnogram.org/CVE-2026-138404</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-138404</guid>
+      <description>With Debug or CommLog on, psqlODBC writes its log files to a shared directory under predictable names. By default that is /tmp on Unix-like systems and C:\ on Windows, and each file name holds the process ID. The logs hold SQL text, data and connecti…</description>
+      <category>Medium</category>
+      <pubDate>Sun, 29 Nov 2026 18:01:24 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-136515 · 7.5 HIGH — Memory corruption and crashes when the driver rewrites statements for cursors and escapes</title>
       <link>https://vulnogram.org/CVE-2026-136515</link>
@@ -393,30 +417,6 @@
       <description>Operation on a dropped index in PostgreSQL REINDEX CONCURRENTLY allows an object creator to execute arbitrary code as the operating system user running the database, via an index expression that issues DROP INDEX. Versions before PostgreSQL 18.7, 17.…</description>
       <category>High</category>
       <pubDate>Thu, 12 Nov 2026 14:15:20 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-116335 · 8.8 HIGH — PostgreSQL commutator or negator result-type confusion executes arbitrary code</title>
-      <link>https://vulnogram.org/CVE-2026-116335</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-116335</guid>
-      <description>Type confusion in PostgreSQL operator commutator and negator links allows an object creator to execute arbitrary code as the operating system user running the database, via linking operators having different result types or creating inconsistent reci…</description>
-      <category>High</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-116333 · 6.5 MEDIUM — PostgreSQL parallel B-tree array scan reads beyond array bounds</title>
-      <link>https://vulnogram.org/CVE-2026-116333</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-116333</guid>
-      <description>Buffer over-read in PostgreSQL parallel B-tree scans allows an object creator to read attacker-chosen server-memory addresses, via a function incorrectly marked PARALLEL SAFE or STABLE to make participating workers build different scan-key arrays. Wi…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-116332 · 8.8 HIGH — PostgreSQL portal setup use-after-free executes arbitrary code</title>
-      <link>https://vulnogram.org/CVE-2026-116332</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-116332</guid>
-      <description>Use after free in PostgreSQL portal setup allows an object creator to execute arbitrary code as the operating system user running the database, via running user-defined code during planning or executor startup that closes the portal currently being p…</description>
-      <category>High</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:18 GMT</pubDate>
     </item>
   </channel>
 </rss>
