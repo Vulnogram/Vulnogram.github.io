@@ -11,7 +11,77 @@
       <title>kernel.org — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Mon, 30 Nov 2026 01:13:44 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:25:43 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-99821 — ceph: fix off-by-one NUL termination in decode_encrypted_symlink()</title>
+      <link>https://vulnogram.org/CVE-2026-99821</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-99821</guid>
+      <description>In the Linux kernel, the following vulnerability has been resolved: ceph: fix off-by-one NUL termination in decode_encrypted_symlink() decode_encrypted_symlink() allocates enclen + 1 bytes but writes the NUL terminator at sym[declen + 1] instead of s…</description>
+      <pubDate>Mon, 30 Nov 2026 07:52:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-99820 — ocfs2: fix array out of bound access in __ocfs2_find_path()</title>
+      <link>https://vulnogram.org/CVE-2026-99820</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-99820</guid>
+      <description>In the Linux kernel, the following vulnerability has been resolved: ocfs2: fix array out of bound access in __ocfs2_find_path() __ocfs2_find_path() walks down the extent tree and records path by calling find_path_ins(), which appends entry to path-&gt;p…</description>
+      <pubDate>Mon, 30 Nov 2026 07:52:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-99819 — ntfs3: fix out-of-bounds read in ntfs_read_mft()</title>
+      <link>https://vulnogram.org/CVE-2026-99819</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-99819</guid>
+      <description>In the Linux kernel, the following vulnerability has been resolved: ntfs3: fix out-of-bounds read in ntfs_read_mft() ntfs_read_mft() walks the attributes of an MFT record and, for each FILE_NAME attribute, compares the resident on-disk name with the…</description>
+      <pubDate>Mon, 30 Nov 2026 07:52:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-99818 — fs/ntfs3: do not mark frame pages uptodate on read error</title>
+      <link>https://vulnogram.org/CVE-2026-99818</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-99818</guid>
+      <description>In the Linux kernel, the following vulnerability has been resolved: fs/ntfs3: do not mark frame pages uptodate on read error ni_read_frame() ends with a loop that marks every page of a compressed frame uptodate regardless of whether the read succeede…</description>
+      <pubDate>Mon, 30 Nov 2026 07:52:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-99817 — fs/ntfs3: zero frame pages on read error</title>
+      <link>https://vulnogram.org/CVE-2026-99817</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-99817</guid>
+      <description>In the Linux kernel, the following vulnerability has been resolved: fs/ntfs3: zero frame pages on read error ni_read_frame() marks every frame page uptodate at the &apos;out:&apos; label regardless of the return value. The pages come from ntfs_lock_new_page()…</description>
+      <pubDate>Mon, 30 Nov 2026 07:52:19 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-99816 — fs/ntfs3: take run_lock when freeing offs_folio in ni_decompress_file</title>
+      <link>https://vulnogram.org/CVE-2026-99816</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-99816</guid>
+      <description>In the Linux kernel, the following vulnerability has been resolved: fs/ntfs3: take run_lock when freeing offs_folio in ni_decompress_file attr_wof_frame_info() allocates, caches and dereferences ni-&gt;file.offs_folio under down_write(&amp;ni-&gt;file.run_lock…</description>
+      <pubDate>Mon, 30 Nov 2026 07:52:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-99815 — fs/ntfs3: validate EA entry layout against ef-&gt;size in ntfs_read_ea</title>
+      <link>https://vulnogram.org/CVE-2026-99815</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-99815</guid>
+      <description>In the Linux kernel, the following vulnerability has been resolved: fs/ntfs3: validate EA entry layout against ef-&gt;size in ntfs_read_ea In ntfs_read_ea(), the ef-&gt;size branch only checks that the declared entry size fits the remaining buffer; unlike…</description>
+      <pubDate>Mon, 30 Nov 2026 07:52:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-99814 — fs/ntfs3: validate $SDH entry size in ntfs_insert_security</title>
+      <link>https://vulnogram.org/CVE-2026-99814</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-99814</guid>
+      <description>In the Linux kernel, the following vulnerability has been resolved: fs/ntfs3: validate $SDH entry size in ntfs_insert_security ntfs_insert_security() walks the $Secure::$SDH index and reads e-&gt;sec_hdr.size for every entry returned by indx_find()/indx…</description>
+      <pubDate>Mon, 30 Nov 2026 07:52:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-99813 — fs/ntfs3: check INDEX_ROOT resident size before use in ntfs_read_mft()</title>
+      <link>https://vulnogram.org/CVE-2026-99813</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-99813</guid>
+      <description>In the Linux kernel, the following vulnerability has been resolved: fs/ntfs3: check INDEX_ROOT resident size before use in ntfs_read_mft() When ntfs_read_mft() parses an ATTR_ROOT attribute it computes root = Add2Ptr(attr, roff); using the on-disk re…</description>
+      <pubDate>Mon, 30 Nov 2026 07:52:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-99812 — fs/ntfs3: fix slab-out-of-bounds write in attr_insert_range()</title>
+      <link>https://vulnogram.org/CVE-2026-99812</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-99812</guid>
+      <description>In the Linux kernel, the following vulnerability has been resolved: fs/ntfs3: fix slab-out-of-bounds write in attr_insert_range() When fallocate(FALLOC_FL_INSERT_RANGE) grows a still-resident ntfs3 attribute, attr_insert_range() shifts the inline dat…</description>
+      <pubDate>Mon, 30 Nov 2026 07:52:16 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-99811 — vfio/cdx: prevent read-only region mappings from becoming writable</title>
       <link>https://vulnogram.org/CVE-2026-99811</link>
@@ -299,76 +369,6 @@
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-99772</guid>
       <description>In the Linux kernel, the following vulnerability has been resolved: drm/drm_crtc: fix race with dma_fence_signal() in ::get_driver_name() Since commit 541c8f2468b9 (&quot;dma-buf: detach fence ops on signal v3&quot;), I&apos;m seeing the BUG_ON() triggering in drm_…</description>
       <pubDate>Fri, 20 Nov 2026 05:51:37 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-99771 — wifi: mac80211: reload TDLS header pointer after skb_linearize()</title>
-      <link>https://vulnogram.org/CVE-2026-99771</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-99771</guid>
-      <description>In the Linux kernel, the following vulnerability has been resolved: wifi: mac80211: reload TDLS header pointer after skb_linearize() ieee80211_process_tdls_channel_switch() sets tf = skb-&gt;data before it calls skb_linearize(), and reads tf-&gt;action_cod…</description>
-      <pubDate>Fri, 20 Nov 2026 05:51:36 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-99770 — drm/vc4: Publish the output fence outside of job_lock</title>
-      <link>https://vulnogram.org/CVE-2026-99770</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-99770</guid>
-      <description>In the Linux kernel, the following vulnerability has been resolved: drm/vc4: Publish the output fence outside of job_lock job_lock is taken by the V3D interrupt handler, so nesting an IRQ-unsafe lock under it creates an inversion. drm_syncobj_replace…</description>
-      <pubDate>Fri, 20 Nov 2026 05:51:35 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-99769 — drm/vc4: Drop the BO reservations outside of job_lock</title>
-      <link>https://vulnogram.org/CVE-2026-99769</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-99769</guid>
-      <description>In the Linux kernel, the following vulnerability has been resolved: drm/vc4: Drop the BO reservations outside of job_lock vc4_queue_submit() calls drm_exec_fini() with job_lock held and interrupts disabled. Besides unlocking the reservations, drm_exe…</description>
-      <pubDate>Fri, 20 Nov 2026 05:51:35 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-99768 — wifi: mac80211: reinstate IEEE80211_TX_CTL_AMPDU flag in ieee80211_tx_prep_agg()</title>
-      <link>https://vulnogram.org/CVE-2026-99768</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-99768</guid>
-      <description>In the Linux kernel, the following vulnerability has been resolved: wifi: mac80211: reinstate IEEE80211_TX_CTL_AMPDU flag in ieee80211_tx_prep_agg() The commit 592234e941f1 (&quot;wifi: mac80211: Fix iTXQ AMPDU fragmentation handling&quot;) changed the way han…</description>
-      <pubDate>Fri, 20 Nov 2026 05:51:34 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-99767 — xfrm4: use a full socket for local errors</title>
-      <link>https://vulnogram.org/CVE-2026-99767</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-99767</guid>
-      <description>In the Linux kernel, the following vulnerability has been resolved: xfrm4: use a full socket for local errors xfrm4_local_error() passes skb-&gt;sk to inet_sk() and ip_local_error() without ensuring it points to a full socket. TCP SYN-ACK skbs can be ow…</description>
-      <pubDate>Fri, 20 Nov 2026 05:51:33 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-99766 — scsi: aic79xx: Fix NULL pointer dereference in device reset</title>
-      <link>https://vulnogram.org/CVE-2026-99766</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-99766</guid>
-      <description>In the Linux kernel, the following vulnerability has been resolved: scsi: aic79xx: Fix NULL pointer dereference in device reset Since commit c67e63800446 (&quot;scsi: aic79xx: Do not reference SCSI command when resetting device&quot;) the device reset SCB has…</description>
-      <pubDate>Fri, 20 Nov 2026 05:51:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-99765 — scsi: target: Fix demo-mode dynamic ACL dev-entry UAF vs LUN teardown</title>
-      <link>https://vulnogram.org/CVE-2026-99765</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-99765</guid>
-      <description>In the Linux kernel, the following vulnerability has been resolved: scsi: target: Fix demo-mode dynamic ACL dev-entry UAF vs LUN teardown A demo-mode (generate_node_acls=1) login that allocates a dynamic NodeACL populates that ACL&apos;s per-LUN dev entri…</description>
-      <pubDate>Fri, 20 Nov 2026 05:51:31 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-99764 — 9p/xen: validate the response size from the backend</title>
-      <link>https://vulnogram.org/CVE-2026-99764</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-99764</guid>
-      <description>In the Linux kernel, the following vulnerability has been resolved: 9p/xen: validate the response size from the backend p9_xen_response() takes the length of an incoming response from the ring -- the first field of the 9p header, which the Xen transp…</description>
-      <pubDate>Fri, 20 Nov 2026 05:51:31 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-99763 — 9p: don&apos;t decrement a server-owned zero nlink</title>
-      <link>https://vulnogram.org/CVE-2026-99763</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-99763</guid>
-      <description>In the Linux kernel, the following vulnerability has been resolved: 9p: don&apos;t decrement a server-owned zero nlink A 9P2000.L server can report nlink=0 for a regular file that still exists. On a cache=loose or cache=fscache mount, lookup stores that v…</description>
-      <pubDate>Fri, 20 Nov 2026 05:51:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-99762 — batman-adv: mcast: validate tracker padding before forwarding</title>
-      <link>https://vulnogram.org/CVE-2026-99762</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-99762</guid>
-      <description>In the Linux kernel, the following vulnerability has been resolved: batman-adv: mcast: validate tracker padding before forwarding A multicast tracker with an even number of destinations needs two padding bytes after its destination list. batadv_mcast…</description>
-      <pubDate>Fri, 20 Nov 2026 05:51:29 GMT</pubDate>
     </item>
   </channel>
 </rss>
