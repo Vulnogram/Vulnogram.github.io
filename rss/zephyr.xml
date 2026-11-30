@@ -11,7 +11,87 @@
       <title>Zephyr Project — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Sun, 29 Nov 2026 18:45:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:13:45 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-105415 · 7 HIGH — Out-of-bounds write via unchecked channel index in ESP32 MCPWM PWM driver set_cycles syscall</title>
+      <link>https://vulnogram.org/CVE-2026-105415</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-105415</guid>
+      <description>The Espressif MCPWM PWM driver (drivers/pwm/pwm_mc_esp32.c) indexed its per-channel configuration array config-&gt;channel_config[] with the caller-supplied channel_idx in mcpwm_esp32_set_cycles() without any bounds check; the existing if (!channel) tes…</description>
+      <category>High</category>
+      <pubDate>Sun, 29 Nov 2026 20:56:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-102961 · 5.9 MEDIUM — Race between IP fragment reassembly and its timeout handler causes use-after-free in the Zephyr IPv6, IPv4 and 6LoWPAN stacks</title>
+      <link>https://vulnogram.org/CVE-2026-102961</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-102961</guid>
+      <description>Zephyr&apos;s IPv6, IPv4 and IEEE 802.15.4 (6LoWPAN) fragment reassembly implementations each keep a global reassembly cache that two threads modify with no synchronization. In the IPv6 code in subsys/net/ip/ipv6_fragment.c, the receive path runs net_ipv6…</description>
+      <category>Medium</category>
+      <pubDate>Sun, 29 Nov 2026 20:56:51 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-104930 · 5.9 MEDIUM — STM32 Ethernet driver (HAL API v2) RX path stalls permanently after a dropped frame</title>
+      <link>https://vulnogram.org/CVE-2026-104930</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-104930</guid>
+      <description>The STM32 Ethernet driver built with CONFIG_ETH_STM32_HAL_API_V2 can stop receiving permanently after it drops one frame. eth_stm32_rx() in drivers/ethernet/eth_stm32_hal_v2.c drops a received frame when net_pkt_rx_alloc_with_buffer() or net_pkt_writ…</description>
+      <category>Medium</category>
+      <pubDate>Sun, 29 Nov 2026 20:56:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-104379 · 5.9 MEDIUM — Use-after-free of transmitted IPv6 packet in Zephyr net_if_try_send_data</title>
+      <link>https://vulnogram.org/CVE-2026-104379</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-104379</guid>
+      <description>net_if_try_send_data() in subsys/net/ip/net_if.c reads net_pkt_family(pkt) a second time after calling net_ipv6_prepare_for_send(). When that function returns NET_CONTINUE it has already handed the packet off: IPv6 fragmentation (CONFIG_NET_IPV6_FRAG…</description>
+      <category>Medium</category>
+      <pubDate>Sun, 29 Nov 2026 20:56:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-104929 · 6.5 MEDIUM — Remote Bluetooth RX livelock in STM32WBA HCI driver when receive errors are reported as busy</title>
+      <link>https://vulnogram.org/CVE-2026-104929</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-104929</guid>
+      <description>The STM32WBA HCI driver (drivers/bluetooth/hci/hci_stm32wba.c) receives every HCI event and ACL/ISO packet from the ST link-layer library through BLECB_Indication(). Returning 1 from this callback, together with setting ll_state_busy, tells the contr…</description>
+      <category>Medium</category>
+      <pubDate>Sun, 29 Nov 2026 20:56:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-104378 · 8.8 HIGH — Out-of-bounds write in DesignWare I3C driver direct CCC handling via unbounded target count</title>
+      <link>https://vulnogram.org/CVE-2026-104378</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-104378</guid>
+      <description>The Synopsys DesignWare I3C controller driver (drivers/i3c/i3c_dw.c) builds one command descriptor per target when issuing a direct CCC in dw_i3c_do_ccc(). It stored payload-&gt;targets.num_targets in xfer-&gt;ncmds and filled xfer-&gt;cmds[i] for every targe…</description>
+      <category>High</category>
+      <pubDate>Sun, 29 Nov 2026 20:56:44 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-104377 · 3.7 LOW — Out-of-bounds read via unterminated TFTP ERROR message in Zephyr TFTP client</title>
+      <link>https://vulnogram.org/CVE-2026-104377</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-104377</guid>
+      <description>The Zephyr TFTP client library (subsys/net/lib/tftp/tftp_client.c) reports server ERROR packets to the application through a TFTP_EVT_ERROR event whose evt.param.error.msg field is a bare char * pointing at client-&gt;tftp_buf + TFTP_HEADER_SIZE, with n…</description>
+      <category>Low</category>
+      <pubDate>Sun, 29 Nov 2026 20:56:42 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-95821 · 6.5 MEDIUM — Dangling stack pointer left installed as TCP receive callback after a failed SOCKS5 handshake</title>
+      <link>https://vulnogram.org/CVE-2026-95821</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-95821</guid>
+      <description>The SOCKS5 client in subsys/net/lib/socks/socks.c passes the addresses of two of socks5_tcp_connect()&apos;s own stack variables, method_rsp and cmd_rsp, to net_context_recv() as the user data for the negotiation and CONNECT response callbacks. For a TCP…</description>
+      <category>Medium</category>
+      <pubDate>Sun, 29 Nov 2026 20:56:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-104376 · 7.7 HIGH — Use-after-free write through dangling object-core list node in Zephyr kernel obj_core</title>
+      <link>https://vulnogram.org/CVE-2026-104376</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-104376</guid>
+      <description>The kernel object core framework (kernel/obj_core.c) linked every participating kernel object (semaphores, mutexes, message queues, stacks, pipes, events, and so on) into a per-type singly linked list through a sys_snode_t embedded in the object itse…</description>
+      <category>High</category>
+      <pubDate>Sun, 29 Nov 2026 20:56:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-130477 · 8.8 HIGH — Kernel user mode: dynamic thread and stack objects can be freed while their thread is still running or exiting (use-after-free)</title>
+      <link>https://vulnogram.org/CVE-2026-130477</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-130477</guid>
+      <description>In the kernel&apos;s user-mode object management, unref_check() in kernel/userspace/userspace.c frees a dynamically allocated kernel object as soon as its permission bitmap becomes empty. It does not check the object type or whether the kernel still uses…</description>
+      <category>High</category>
+      <pubDate>Sun, 29 Nov 2026 20:56:37 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-102963 · 6.5 MEDIUM — Use-after-return in getaddrinfo() when a DNS query that followed a CNAME cannot be cancelled</title>
       <link>https://vulnogram.org/CVE-2026-102963</link>
@@ -331,87 +411,6 @@
       <description>bootutil_img_hash() computes the image digest over ih_hdr_size + ih_img_size + ih_protect_tlv_size bytes, all three taken from the candidate image&apos;s header, and reads that span out of the slot without checking that it fits in the flash area. The thre…</description>
       <category>Low</category>
       <pubDate>Fri, 13 Nov 2026 00:23:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-127915 · 2 LOW — TLV iterator does not bound each entry against the declared TLV area in MCUboot bootutil</title>
-      <link>https://vulnogram.org/CVE-2026-127915</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-127915</guid>
-      <description>The MCUboot TLV iterator bootutil_tlv_iter_next() in boot/bootutil/src/tlv.c walks image trailer TLVs with a single loop guard (it-&gt;tlv_off &lt; it-&gt;tlv_end) and advances by sizeof(struct image_tlv) + tlv.it_len using the attacker-controlled it_len fiel…</description>
-      <category>Low</category>
-      <pubDate>Fri, 13 Nov 2026 00:23:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-16664 · 5.1 MEDIUM — Unchecked serial-recovery image index causes out-of-bounds slot-table read in MCUboot Zephyr port</title>
-      <link>https://vulnogram.org/CVE-2026-16664</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-16664</guid>
-      <description>MCUboot&apos;s Zephyr serial-recovery upload handler bs_upload() in boot/boot_serial/src/boot_serial.c decodes the host-supplied image field of an MCUmgr image-upload request into img_num (a full 32-bit value) and latches it on the off == 0 packet without…</description>
-      <category>Medium</category>
-      <pubDate>Fri, 13 Nov 2026 00:23:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-16659 · 4 MEDIUM — Pre-authentication NULL pointer dereference in MCUboot serial-recovery image upload (encrypted-image builds)</title>
-      <link>https://vulnogram.org/CVE-2026-16659</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-16659</guid>
-      <description>MCUboot&apos;s serial-recovery image-upload handler bs_upload() in boot/boot_serial/src/boot_serial.c declares const struct flash_area *fap = NULL and assigns it only via flash_area_open() part-way through the function. Two early validation failures (goto…</description>
-      <category>Medium</category>
-      <pubDate>Fri, 13 Nov 2026 00:23:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-16671 · 2.9 LOW — Out-of-bounds stack write in MCUboot split-image validation with SHA-384/SHA-512 builds</title>
-      <link>https://vulnogram.org/CVE-2026-16671</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-16671</guid>
-      <description>split_image_check() in boot/bootutil/src/loader.c declares a fixed uint8_t loader_hash[32] buffer and passes it as the out_hash out-parameter to bootutil_img_validate(). That routine copies IMAGE_HASH_SIZE bytes into out_hash (memcpy(out_hash, hash,…</description>
-      <category>Low</category>
-      <pubDate>Fri, 13 Nov 2026 00:23:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-16662 · 2.4 LOW — Uninitialised bootloader stack disclosed into the measured-boot attestation record via a short EXPECTED_HASH TLV in MCUboot</title>
-      <link>https://vulnogram.org/CVE-2026-16662</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-16662</guid>
-      <description>boot_save_boot_status() in boot/bootutil/src/boot_record.c reads the image&apos;s EXPECTED_HASH_TLV into a stack buffer image_hash[IMAGE_HASH_SIZE] that is never zero-initialised. The TLV handler validates only the upper bound (len &gt; sizeof(image_hash)) a…</description>
-      <category>Low</category>
-      <pubDate>Fri, 13 Nov 2026 00:23:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-128091 · 2 LOW — AES key schedule not cleared by the TinyCrypt AES-CTR backend in MCUboot bootutil</title>
-      <link>https://vulnogram.org/CVE-2026-128091</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-128091</guid>
-      <description>When MCUboot is built with the TinyCrypt crypto backend (MCUBOOT_USE_TINYCRYPT), bootutil_aes_ctr_drop() in boot/bootutil/include/bootutil/crypto/aes_ctr_tinycrypt.h was an empty stub. The AES-CTR context for this backend is the fully expanded AES-12…</description>
-      <category>Low</category>
-      <pubDate>Fri, 13 Nov 2026 00:22:58 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-127928 · 2 LOW — AES image key left on the stack after serial-recovery encrypted-image handling in MCUboot</title>
-      <link>https://vulnogram.org/CVE-2026-127928</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-127928</guid>
-      <description>In MCUboot&apos;s serial-recovery encrypted-image support (boot/boot_serial/src/boot_serial_encryption.c), decrypt_image_inplace() and boot_image_validate_encrypted() each keep a stack-local struct boot_status. boot_enc_load() writes the plaintext per-ima…</description>
-      <category>Low</category>
-      <pubDate>Fri, 13 Nov 2026 00:22:56 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-19809 · 3.3 LOW — Kernel stack information disclosure in the charger_get_prop() system call handler</title>
-      <link>https://vulnogram.org/CVE-2026-19809</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-19809</guid>
-      <description>The user-mode system call verifier z_vrfy_charger_get_prop() in drivers/charger/charger_handlers.c declares an uninitialized union charger_propval k_val on the kernel (privileged) stack, passes it to the charger driver back end via z_impl_charger_get…</description>
-      <category>Low</category>
-      <pubDate>Thu, 12 Nov 2026 15:19:22 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-91007 · 7.8 HIGH — Arbitrary supervisor-mode function pointer injection via charger_set_prop() syscall in the charger driver API</title>
-      <link>https://vulnogram.org/CVE-2026-91007</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-91007</guid>
-      <description>The user-mode syscall verifiers for the charger driver API in drivers/charger/charger_handlers.c did not inspect the prop argument before copying union charger_propval across the user/kernel boundary. Two members of that union are function pointers —…</description>
-      <category>High</category>
-      <pubDate>Thu, 12 Nov 2026 15:19:20 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-126957 · 6.9 MEDIUM 🌩️ — ICMPv4 Record Route / Timestamp option: stack OOB read via ptr underflow in icmpv4.c</title>
-      <link>https://vulnogram.org/CVE-2026-126957</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-126957</guid>
-      <description>An integer underflow in Zephyr&apos;s IPv4 option handling allows a remote, unauthenticated attacker to read stack memory. When replying to an ICMP Echo Request that carries an IPv4 Record Route or Timestamp option, icmpv4_update_record_route() and icmpv4…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 12 Nov 2026 02:23:44 GMT</pubDate>
     </item>
   </channel>
 </rss>
