@@ -11,7 +11,15 @@
       <title>Zephyr Project — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Mon, 30 Nov 2026 23:17:17 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:36:35 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-104931 · 4.6 MEDIUM — NULL pointer dereference in USB device_next class handlers on zero-length control OUT requests</title>
+      <link>https://vulnogram.org/CVE-2026-104931</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-104931</guid>
+      <description>Since the control-transfer rework in the device_next USB device stack, usbd_handle_ctrl_xfer() in subsys/usb/device_next/usbd_ch9.c calls a class&apos;s control_to_dev handler with a NULL buffer when a host-to-device request has no data stage (wLength ==…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 30 Nov 2026 23:33:15 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-105415 · 7 HIGH — Out-of-bounds write via unchecked channel index in ESP32 MCPWM PWM driver set_cycles syscall</title>
       <link>https://vulnogram.org/CVE-2026-105415</link>
@@ -403,14 +411,6 @@
       <description>The AVRCP browsing channel&apos;s L2CAP receive-buffer callback, browsing_avrcp_l2cap_alloc_buf() in subsys/bluetooth/host/classic/avrcp.c, allocated from the shared avctp_browsing_rx_pool with K_FOREVER. L2CAP invokes that callback from the Bluetooth RX…</description>
       <category>Medium</category>
       <pubDate>Fri, 13 Nov 2026 14:03:47 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-127916 · 2.9 LOW — MCUboot image hash span is not bounded against the slot, allowing a read past the flash area during image validation</title>
-      <link>https://vulnogram.org/CVE-2026-127916</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-127916</guid>
-      <description>bootutil_img_hash() computes the image digest over ih_hdr_size + ih_img_size + ih_protect_tlv_size bytes, all three taken from the candidate image&apos;s header, and reads that span out of the slot without checking that it fits in the flash area. The thre…</description>
-      <category>Low</category>
-      <pubDate>Fri, 13 Nov 2026 00:23:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
