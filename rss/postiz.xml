@@ -11,7 +11,79 @@
       <title>Postiz — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 12:36:36 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:41:49 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-141297 · 3.1 LOW — Race condition lets paid Postiz users exceed their monthly AI image credit limit</title>
+      <link>https://vulnogram.org/CVE-2026-141297</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141297</guid>
+      <description>Postiz checked an organization&apos;s remaining AI image credits separately from recording their use. Overlapping image generation requests could be approved against the same remaining balance, allowing generation beyond the monthly allowance. The issue a…</description>
+      <category>Low</category>
+      <pubDate>Tue, 01 Dec 2026 14:32:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141294 · 7.6 HIGH — Stored cross-site scripting on the public post preview page through tooltip attributes</title>
+      <link>https://vulnogram.org/CVE-2026-141294</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141294</guid>
+      <description>Postiz sanitizes post content when it is saved and again when the public preview page renders it, keeping only an allowlist of tags and attributes. The sanitizer still let every data and aria attribute through, whatever its name or value. The preview…</description>
+      <category>High</category>
+      <pubDate>Tue, 01 Dec 2026 14:26:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141291 · 8.2 HIGH — Reflected cross-site scripting in the login and registration error responses</title>
+      <link>https://vulnogram.org/CVE-2026-141291</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141291</guid>
+      <description>When a sign-in or registration request failed, Postiz sent the error message back as the response body with the default HTML content type. One of those messages included the requested authentication provider name exactly as it was sent, and both endp…</description>
+      <category>High</category>
+      <pubDate>Tue, 01 Dec 2026 14:24:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-130025 · 4.3 MEDIUM — Missing workspace authorization in tag updates</title>
+      <link>https://vulnogram.org/CVE-2026-130025</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-130025</guid>
+      <description>Postiz associates each post tag with the workspace that owns it. The backend limits tag listings to the caller’s workspace, but the code that saves tag edits looks up the tag by its ID alone. The authenticated workspace is available to the backend wh…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 01 Dec 2026 14:22:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141289 · 6.9 MEDIUM — Stored cross-site scripting in the post editor preview through entity-encoded markup</title>
+      <link>https://vulnogram.org/CVE-2026-141289</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141289</guid>
+      <description>To preview a post, Postiz converts its content to the plain text that will be published, which strips tags and then decodes encoded angle brackets back into characters. The editor&apos;s preview panes then inserted that text into the page as HTML. Markup…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 01 Dec 2026 14:19:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141287 · 5 MEDIUM — Discord posts can be sent into another organization&apos;s Discord server through the shared bot</title>
+      <link>https://vulnogram.org/CVE-2026-141287</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141287</guid>
+      <description>A Discord channel in Postiz is a Discord server that the organization added the instance&apos;s bot to. When publishing a post or its comments, Postiz sent the message to the channel id stored in the post&apos;s settings and signed the request with the one bot…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 01 Dec 2026 14:17:52 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141285 · 5 MEDIUM — Telegram channels can be connected to another organization&apos;s chat, letting the shared bot post into it</title>
+      <link>https://vulnogram.org/CVE-2026-141285</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141285</guid>
+      <description>All Telegram channels of an instance are published through one bot, and a connected Telegram channel is the id of a chat the bot is in. The dashboard asks the user to post a connect command in the chat to prove control of it, but the server kept no r…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 01 Dec 2026 14:15:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141283 · 8.1 HIGH — Social sign-in accepts provider tokens issued to other applications, allowing account takeover</title>
+      <link>https://vulnogram.org/CVE-2026-141283</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141283</guid>
+      <description>When a person signs up with a social provider, Postiz redeems the authorization code with its own client credentials and hands the browser a provider token, which the sign-up form sends back to complete registration. The login and registration endpoi…</description>
+      <category>High</category>
+      <pubDate>Tue, 01 Dec 2026 14:13:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141281 · 8.5 HIGH — WordPress post type setting lets organization members call any REST route of the connected site</title>
+      <link>https://vulnogram.org/CVE-2026-141281</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141281</guid>
+      <description>When publishing to WordPress, Postiz sends the post to the site&apos;s REST API with the user name and application password stored for the channel, at a path built from the post type chosen in the editor. The server took that value from the post&apos;s setting…</description>
+      <category>High</category>
+      <pubDate>Tue, 01 Dec 2026 14:10:55 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-115933 · 9.9 CRITICAL — Forged signed tokens let any registered user take over other users and organizations</title>
       <link>https://vulnogram.org/CVE-2026-115933</link>

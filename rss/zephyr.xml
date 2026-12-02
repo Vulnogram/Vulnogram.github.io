@@ -11,7 +11,39 @@
       <title>Zephyr Project — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 12:36:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:41:48 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-105418 · 5.5 MEDIUM — NULL pointer dereference in SocketCAN getsockopt/setsockopt on an unbound socket</title>
+      <link>https://vulnogram.org/CVE-2026-105418</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-105418</guid>
+      <description>The SocketCAN socket layer in subsys/net/lib/sockets/sockets_can.c dereferences a NULL device pointer when a NET_SOL_CAN_RAW socket option is read or written on a CAN socket that has not yet been bound. A freshly created CAN socket has interface inde…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 02 Dec 2026 05:20:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-105417 · 4.4 MEDIUM — Memory domain partition removal does not revoke user-thread access on ARMv8-R AArch64 MPU</title>
+      <link>https://vulnogram.org/CVE-2026-105417</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-105417</guid>
+      <description>On ARMv8-R AArch64 (Cortex-R) targets using the MPU, arch_mem_domain_partition_remove() in arch/arm64/core/cortex_r/arm_mpu.c ignored its partition_id argument and rebuilt every member thread&apos;s MPU context by rescanning the whole domain. The generic…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 01 Dec 2026 14:23:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-86086 · 6.1 MEDIUM — Unvalidated userspace pointer dereference in zsock_getsockopt syscall verifier allows limited kernel memory disclosure and system halt</title>
+      <link>https://vulnogram.org/CVE-2026-86086</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-86086</guid>
+      <description>The CONFIG_USERSPACE syscall verifier for getsockopt() in subsys/net/lib/sockets/sockets.c dereferenced the caller-supplied optlen pointer without validating it. z_vrfy_zsock_getsockopt() began with net_socklen_t kernel_optlen = (net_socklen_t )optle…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 01 Dec 2026 14:23:15 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-105416 · 4.2 MEDIUM — UART RX interrupt storm denial of service in ESP32 serial driver async API</title>
+      <link>https://vulnogram.org/CVE-2026-105416</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-105416</guid>
+      <description>The ESP32 UART driver (drivers/serial/uart_esp32.c) arms the UART_INTR_RXFIFO_FULL and UART_INTR_RXFIFO_TOUT interrupts with a FIFO threshold of one byte when asynchronous reception is started via uart_rx_enable(). Neither asynchronous stop point mas…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 01 Dec 2026 14:23:13 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-104931 · 4.6 MEDIUM — NULL pointer dereference in USB device_next class handlers on zero-length control OUT requests</title>
       <link>https://vulnogram.org/CVE-2026-104931</link>
@@ -379,38 +411,6 @@
       <description>The ITE IT8xxx2 SHI host-command backend in subsys/mgmt/ec_host_cmd/backends/ec_host_cmd_backend_shi_ite.c arms the SPI peripheral before its receive context exists. shi_ite_init_registers() sets the state machine to SHI_STATE_READY_TO_RECV and calls…</description>
       <category>Medium</category>
       <pubDate>Mon, 16 Nov 2026 21:19:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-93668 · 6.5 MEDIUM — Bluetooth BR/EDR SDP server blocks the Bluetooth workqueue indefinitely when the SDP buffer pool is empty</title>
-      <link>https://vulnogram.org/CVE-2026-93668</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-93668</guid>
-      <description>The Bluetooth Classic SDP server in subsys/bluetooth/host/classic/sdp.c allocated every response PDU through bt_sdp_create_pdu(), which expands to bt_l2cap_create_pdu() and therefore uses a K_FOREVER timeout. The allocation is made from sdp_pool, a f…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 16 Nov 2026 21:19:15 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-93667 · 5.9 MEDIUM — Function pointer type confusion in Zephyr Virtual L2 when a VLAN-tagged frame finds no handling virtual interface</title>
-      <link>https://vulnogram.org/CVE-2026-93667</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-93667</guid>
-      <description>The Virtual L2 receive handler virtual_recv() in subsys/net/l2/virtual/virtual.c ends with a fall-through path meant for a virtual interface that has nothing attached below it: it takes net_if_get_device(iface)-&gt;api, treats it as a struct virtual_int…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 16 Nov 2026 21:19:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-93666 · 5.3 MEDIUM — Bluetooth Classic SDP client can deadlock the Bluetooth workqueue on buffer allocation</title>
-      <link>https://vulnogram.org/CVE-2026-93666</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-93666</guid>
-      <description>The Bluetooth Classic SDP client built its outgoing request PDUs with bt_sdp_create_pdu(), which allocates from the sdp_pool net-buf pool with a K_FOREVER timeout and no failure handling, in sdp_client_ss_search(), sdp_client_sa_search() and sdp_clie…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 16 Nov 2026 21:19:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-92241 · 5.7 MEDIUM — Bluetooth Classic AVRCP browsing channel can deadlock the Bluetooth receive thread, hanging the host</title>
-      <link>https://vulnogram.org/CVE-2026-92241</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-92241</guid>
-      <description>The AVRCP browsing channel&apos;s L2CAP receive-buffer callback, browsing_avrcp_l2cap_alloc_buf() in subsys/bluetooth/host/classic/avrcp.c, allocated from the shared avctp_browsing_rx_pool with K_FOREVER. L2CAP invokes that callback from the Bluetooth RX…</description>
-      <category>Medium</category>
-      <pubDate>Fri, 13 Nov 2026 14:03:47 GMT</pubDate>
     </item>
   </channel>
 </rss>

@@ -11,7 +11,131 @@
       <title>The illumos project — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 12:36:36 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:41:49 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-134177 · 7.7 HIGH 🌩️ — Uninitialized receive state in illumos IPv4 self-encapsulated packet handling allows remote denial of service</title>
+      <link>https://vulnogram.org/CVE-2026-134177</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134177</guid>
+      <description>The illumos IPv4 input path mishandles self-encapsulated packets received without IPsec protection, allowing a remote attacker to panic or hang the system. A self-encapsulated packet is an IP-in-IP packet with the same inner and outer addresses. For…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 01 Dec 2026 20:32:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-136238 · 6 MEDIUM — Missing authorization in illumos viona allows a zone to attach to a datalink that is not assigned to it</title>
+      <link>https://vulnogram.org/CVE-2026-136238</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136238</guid>
+      <description>A missing authorization check in viona allows a process in a non-global zone to attach to a datalink that is not assigned to that zone. viona is the in-kernel virtio network device that illumos provides to bhyve guests. viona_ioc_create() in usr/src/…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 01 Dec 2026 20:32:19 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-136237 · 4.8 MEDIUM — Out-of-bounds read in illumos bhyve virtio MSI-X vector handling allows guest to read beyond the MSI-X table</title>
+      <link>https://vulnogram.org/CVE-2026-136237</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136237</guid>
+      <description>An out-of-bounds read in the illumos bhyve virtio implementation allows a guest to cause the bhyve process to read heap memory beyond a device&apos;s MSI-X table. A guest assigns an MSI-X vector to a virtqueue through either the legacy or the modern virti…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 01 Dec 2026 20:32:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-136236 · 8.5 HIGH — Integer underflow in illumos bhyve virtio-blk request handling allows guest to read and write bhyve process memory</title>
+      <link>https://vulnogram.org/CVE-2026-136236</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136236</guid>
+      <description>An integer underflow in the illumos bhyve virtio-blk device model allows a guest to cause block I/O to be performed on bhyve process memory outside the guest&apos;s buffers. pci_vtblk_proc() in usr/src/cmd/bhyve/common/pci_virtio_block.c copies the reques…</description>
+      <category>High</category>
+      <pubDate>Tue, 01 Dec 2026 20:32:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-136235 · 8.5 HIGH — Out-of-bounds write in illumos bhyve modern virtio queue size handling allows guest to corrupt bhyve process memory</title>
+      <link>https://vulnogram.org/CVE-2026-136235</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136235</guid>
+      <description>An out-of-bounds write in the illumos bhyve virtio implementation allows a guest to corrupt heap memory of the bhyve process. The modern virtio PCI transport lets the driver set the size of a virtqueue. vi_pci_common_cfg_write() in usr/src/cmd/bhyve/…</description>
+      <category>High</category>
+      <pubDate>Tue, 01 Dec 2026 20:32:15 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-136234 · 4.8 MEDIUM — Unchecked guest address translation in illumos bhyve virtio allows guest to write to bhyve process memory</title>
+      <link>https://vulnogram.org/CVE-2026-136234</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136234</guid>
+      <description>An unchecked return value in the illumos bhyve virtio implementation allows a guest to write to memory of the bhyve process outside the guest. _vq_record() in usr/src/cmd/bhyve/common/virtio.c builds the I/O vector for a descriptor chain, and stores…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 01 Dec 2026 20:32:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-136233 · 6.8 MEDIUM — Reachable assertion in illumos IP Filter Ethernet hook allows bhyve guest to panic host</title>
+      <link>https://vulnogram.org/CVE-2026-136233</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136233</guid>
+      <description>A reachable assertion in the illumos IP Filter Ethernet hook allows a bhyve guest to panic the host. ipf_hook_ether() in usr/src/uts/common/inet/ipf/ip_fil_solaris.c filters frames sent and received by viona network devices. It uses VERIFY to assert…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 01 Dec 2026 20:32:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-136232 · 4.8 MEDIUM — Out-of-bounds read in illumos viona indirect descriptor handling allows bhyve guest to have host memory used as descriptor data</title>
+      <link>https://vulnogram.org/CVE-2026-136232</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136232</guid>
+      <description>An out-of-bounds read in viona allows a bhyve guest to cause host kernel memory outside the guest to be interpreted as virtqueue descriptors. viona is the in-kernel virtio network device that illumos provides to bhyve guests. The flaw is in vq_map_in…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 01 Dec 2026 20:32:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-115532 · 6.9 MEDIUM 🌩️ — Out-of-bounds read in illumos SCTP INIT chunk handling discloses kernel memory to remote attackers</title>
+      <link>https://vulnogram.org/CVE-2026-115532</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115532</guid>
+      <description>An out-of-bounds read in the illumos SCTP implementation allows a remote attacker to obtain four bytes of kernel heap memory. sctp_init2vtag() in usr/src/uts/common/inet/sctp/sctp_init.c returns the initiate tag of an INIT chunk without checking that…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 01 Dec 2026 20:32:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-115531 · 2.3 LOW — Out-of-bounds read in illumos ICMPv6 Packet Too Big handling discloses kernel memory to local users</title>
+      <link>https://vulnogram.org/CVE-2026-115531</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115531</guid>
+      <description>An out-of-bounds read in illumos ICMPv6 Packet Too Big processing allows kernel heap memory to be disclosed to local users. ip_get_dst_v6() in usr/src/uts/common/inet/ip/ip6.c finds the final destination of the packet quoted in an inbound ICMPv6 erro…</description>
+      <category>Low</category>
+      <pubDate>Tue, 01 Dec 2026 20:32:09 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-115530 · 6.9 MEDIUM 🌩️ — Use after free in illumos ICMP error generation for IPv4-encapsulated packets</title>
+      <link>https://vulnogram.org/CVE-2026-115530</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115530</guid>
+      <description>A use after free in the illumos IPv4 ICMP error generation path allows a remote attacker to cause the kernel to read freed memory. The flaw is in icmp_pkt() in usr/src/uts/common/inet/ip/ip.c. It applies to ICMP errors generated in response to IPv4 p…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 01 Dec 2026 20:32:08 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-113871 · 6.9 MEDIUM — Out-of-bounds write in illumos viona TCP segmentation offload handling allows bhyve guest to corrupt host kernel memory</title>
+      <link>https://vulnogram.org/CVE-2026-113871</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-113871</guid>
+      <description>An out-of-bounds write in viona allows a bhyve guest to corrupt host kernel heap memory and panic the host. viona is the in-kernel virtio network device that illumos provides to bhyve guests. The flaw is in viona_tx_offloads() in usr/src/uts/intel/io…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 01 Dec 2026 20:32:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-114586 · 8.5 HIGH — Out-of-bounds read and write in illumos STREAMS allow local privilege escalation</title>
+      <link>https://vulnogram.org/CVE-2026-114586</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-114586</guid>
+      <description>Three memory-safety flaws in illumos STREAMS processing allow a local user to read and modify kernel heap memory and gain root privileges. First, the timod module in usr/src/uts/common/io/timod.c does not validate the offsets and lengths in a T_UNITD…</description>
+      <category>High</category>
+      <pubDate>Tue, 01 Dec 2026 20:32:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-113880 · 9.5 CRITICAL 🌩️ — Out-of-bounds write in illumos NFSv3 server file handle decoding allows remote kernel memory corruption</title>
+      <link>https://vulnogram.org/CVE-2026-113880</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-113880</guid>
+      <description>An out-of-bounds write in the illumos NFS server allows a remote attacker to corrupt kernel memory. xdr_inline_decode_nfs_fh3() in usr/src/uts/common/fs/nfs/nfs3_xdr.c checks the lengths of the two variable-length fields of an NFSv3 file handle again…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 01 Dec 2026 20:32:04 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-16344 · 4.1 MEDIUM — Use-after-free in illumos SMB/CIFS kernel code</title>
+      <link>https://vulnogram.org/CVE-2026-16344</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-16344</guid>
+      <description>A race condition in the SMB/CIFS open() can yield a used-after-freed control block that in theory could be rewired to attack kernel memory.</description>
+      <category>Medium</category>
+      <pubDate>Tue, 01 Dec 2026 20:31:56 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-104115 · 5.4 MEDIUM — Stack buffer overflow in illumos reparsed nfs-basic plugin allows local users to crash the daemon</title>
       <link>https://vulnogram.org/CVE-2026-104115</link>

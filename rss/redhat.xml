@@ -11,7 +11,56 @@
       <title>Red Hat, Inc. — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 12:36:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:41:48 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-115220 · 4.7 MEDIUM — Insights-core: insights-core: symlink-based local file disclosure in `eap_json_reports` collection path</title>
+      <link>https://vulnogram.org/CVE-2026-115220</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115220</guid>
+      <description>A flaw was found in insights-core. This vulnerability allows information disclosure when the collection process improperly follows symbolic links in temporary directories. A local attacker with write access to the report upload directory can create a…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 02 Dec 2026 06:33:33 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-137944 · 4.3 MEDIUM — Keycloak-operator: keycloak-operator: proxy credentials sourced from a secret are written in cleartext into operand statefulset env</title>
+      <link>https://vulnogram.org/CVE-2026-137944</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-137944</guid>
+      <description>A flaw was found in the Keycloak Operator. The operator copies proxy environment variables from its own environment into operand pod specifications as literal values. When the proxy configuration is provided through a Secret, the credential is writte…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 01 Dec 2026 16:50:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-85464 · 7.6 HIGH — Quay-operator: quay-operator: hardcoded clair postgres credential postgres/postgres on upgrade path</title>
+      <link>https://vulnogram.org/CVE-2026-85464</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-85464</guid>
+      <description>A flaw was found in quay-operator. During an upgrade path, the Clair Postgres database is configured with hardcoded &apos;postgres&apos; credentials. A remote attacker, from any pod on the cluster network, can exploit this by authenticating to the Clair vulner…</description>
+      <category>High</category>
+      <pubDate>Tue, 01 Dec 2026 16:42:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-15268 · 7.8 HIGH — Libvirt: local privilege escalation via nested ext uri</title>
+      <link>https://vulnogram.org/CVE-2026-15268</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-15268</guid>
+      <description>A flaw was found in libvirt. An unprivileged local user with access to a read-only socket can execute arbitrary commands by submitting a crafted nested Uniform Resource Identifier (URI). Because the privileged daemon executes external helper binaries…</description>
+      <category>High</category>
+      <pubDate>Tue, 01 Dec 2026 16:42:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-135901 · 4.4 MEDIUM — Shadow-utils: shadow-utils: newgidmap and newuidmap improperly validate file descriptor location, allowing local file corruption via bind mount</title>
+      <link>https://vulnogram.org/CVE-2026-135901</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135901</guid>
+      <description>A flaw was found in shadow-utils. The newgidmap and newuidmap utilities validate that a caller-supplied file descriptor refers to a directory on the /proc filesystem by comparing device numbers, then open a file by name relative to that directory to…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 01 Dec 2026 14:52:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-135111 · 5.9 MEDIUM 🌩️ — Samba: samba4: smbd listener counts a failed fork as a child and exhausts max smbd processes</title>
+      <link>https://vulnogram.org/CVE-2026-135111</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135111</guid>
+      <description>An **incorrect child count after a failed fork** issue has been found in the smbd_accept_connection() function in source3/smbd/server.c of the smbd listener in the **Samba** package. The parent stores each failed attempt to create a worker in its lis…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 01 Dec 2026 13:01:47 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-141180 · 5.9 MEDIUM 🌩️ — Libmodulemd: libmodulemd: double free when parsing crafted module metadata</title>
       <link>https://vulnogram.org/CVE-2026-141180</link>
@@ -377,55 +426,6 @@
       <description>A flaw was found in Flatpak’s flatpak-portal. When a sandboxed application invokes Spawn() and maps two different file descriptors to the same handle, dup2() can fail. Affected Flatpak versions do not handle that failure, so a file descriptor that wa…</description>
       <category>High</category>
       <pubDate>Fri, 27 Nov 2026 08:19:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133842 · 8.2 HIGH — Flatpak: flatpak: flatpak-system-helper extra-data privilege escalation if canonicalizing permissions fails with emfile</title>
-      <link>https://vulnogram.org/CVE-2026-133842</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133842</guid>
-      <description>A flaw was found in Flatpak’s flatpak-system-helper. When a system-wide app, runtime, or extension uses the extra-data mechanism and its apply_extra logic creates a deeply nested directory tree, permission canonicalization can fail (for example with…</description>
-      <category>High</category>
-      <pubDate>Fri, 27 Nov 2026 08:19:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-115834 · 3.1 LOW 🌩️ — Sequoia-openpgp: sequoia-openpgp: user ids and notation data are displayed without escaping control characters</title>
-      <link>https://vulnogram.org/CVE-2026-115834</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115834</guid>
-      <description>A flaw was found in sequoia-openpgp. Display and Debug formatting of User IDs and notation data does not escape control characters. When an application prints those values, a crafted User ID or notation can misrender the identity or alter terminal ou…</description>
-      <category>Low</category>
-      <category>Network Exploitable</category>
-      <pubDate>Fri, 27 Nov 2026 07:47:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-95622 · 6.5 MEDIUM — ModemManager: Reachable assertion in Cell Broadcast encoding parse causes denial of service</title>
-      <link>https://vulnogram.org/CVE-2026-95622</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-95622</guid>
-      <description>A flaw was found in ModemManager. When parsing a Cell Broadcast Message, some 3GPP data-coding-scheme values (8-bit and reserved character sets) are not handled. The process hits a reachable assertion and aborts. An attacker who can deliver a crafted…</description>
-      <category>Medium</category>
-      <pubDate>Fri, 27 Nov 2026 07:38:21 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-125627 · 6.5 MEDIUM — Samba: samba4: null dereference in vlv_value_compare crashes the ad dc ldap worker</title>
-      <link>https://vulnogram.org/CVE-2026-125627</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-125627</guid>
-      <description>A **NULL pointer dereference** flaw has been found in the vlv_value_compare() function in vlv_pagination.c of the Virtual List View module in the **Samba** package. The function uses the sort value from the search result with no check that the result…</description>
-      <category>Medium</category>
-      <pubDate>Fri, 27 Nov 2026 05:46:33 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-19443 · 6.1 MEDIUM — Cri-o: cri-o: checkpoint restore path traversal in deleted.files allows host filesystem deletion</title>
-      <link>https://vulnogram.org/CVE-2026-19443</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-19443</guid>
-      <description>A flaw was found in CRI-O. An attacker with access to the kubelet or CRI-O socket can exploit a path traversal vulnerability in the checkpoint restore functionality. This allows the attacker to delete arbitrary files and directories on the host files…</description>
-      <category>Medium</category>
-      <pubDate>Fri, 27 Nov 2026 03:36:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-137653 · 6.5 MEDIUM — Spice-server: spice-server: remote denial of service via unbounded message-size allocation</title>
-      <link>https://vulnogram.org/CVE-2026-137653</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-137653</guid>
-      <description>A flaw was found in spice-server. A malicious SPICE client can send a message header declaring an arbitrarily large message body. The server sizes the receive-buffer allocation from this declared size before any message content is received; when the…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 26 Nov 2026 23:12:02 GMT</pubDate>
     </item>
   </channel>
 </rss>

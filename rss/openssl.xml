@@ -11,7 +11,39 @@
       <title>OpenSSL Software Foundation — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 12:36:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:41:48 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-123780 · 7.5 HIGH 🌩️ — Unbounded Memory Growth in ECH Transcript Buffer From Repeated ClientHellos</title>
+      <link>https://vulnogram.org/CVE-2026-123780</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-123780</guid>
+      <description>Issue summary: A peer that can make an OpenSSL TLS or DTLS server process repeated ClientHellos on the same connection, causes the server to append every message to a per-connection buffer without any limit. This happens even if the server does not u…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 01 Dec 2026 16:36:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-120667 · 7.5 HIGH 🌩️ — Heap Buffer Overflow When Re-Encoding Cached ASN.1 Items Above INT_MAX</title>
+      <link>https://vulnogram.org/CVE-2026-120667</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120667</guid>
+      <description>Issue summary: An application that parses a maliciously crafted DER CRL, certificate or CSR from a buffer larger than 4 GiB may trigger a heap buffer overflow when OpenSSL re-encodes the item&apos;s cached encoding. Impact summary: An attacker who supplie…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 01 Dec 2026 16:36:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-120666 — AES-SIV Silently Ignores Additional Authenticated Data Supplied After Plaintext</title>
+      <link>https://vulnogram.org/CVE-2026-120666</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120666</guid>
+      <description>Issue summary: An application that passes additional authenticated data to EVP_EncryptUpdate() or EVP_DecryptUpdate() after the plaintext when using AES-SIV may have that data excluded from authentication, while the call still reports success. Impact…</description>
+      <pubDate>Tue, 01 Dec 2026 16:35:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-120665 — ECH Server Name Verification Bypass after HelloRetryRequest</title>
+      <link>https://vulnogram.org/CVE-2026-120665</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120665</guid>
+      <description>Issue summary: A TLS client using Encrypted Client Hello (ECH) can be made to accept a certificate for a domain chosen by an attacker as valid for the server name the application requested. Impact summary: An attacker who can forge DNS responses to a…</description>
+      <pubDate>Tue, 01 Dec 2026 16:35:02 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-84785 · 6.5 MEDIUM — Unbounded Out-of-Order Fragment Reassembly in QUIC Streams</title>
       <link>https://vulnogram.org/CVE-2026-84785</link>
@@ -419,42 +451,6 @@
       <category>Low</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 09 Jun 2026 16:03:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-42767 · 5.9 MEDIUM 🌩️ — NULL Pointer Dereference in CRMF EncryptedValue Decryption</title>
-      <link>https://vulnogram.org/CVE-2026-42767</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-42767</guid>
-      <description>Issue summary: An attacker-controlled CMP (Certificate Management Protocol) server could trigger a NULL pointer dereference in a CMP client application. Impact summary: A NULL pointer dereference causes a crash of the application and a Denial of Serv…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 09 Jun 2026 16:03:27 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-42766 · 5.9 MEDIUM 🌩️ — Possible NULL Dereference in Password-Based CMS Decryption</title>
-      <link>https://vulnogram.org/CVE-2026-42766</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-42766</guid>
-      <description>Issue summary: A specially crafted password-encrypted CMS message can trigger a NULL pointer dereference during CMS decryption. Impact summary: This NULL pointer dereference leads to an application crash and a Denial of Service. The CMS PasswordRecip…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 09 Jun 2026 16:03:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-42765 · 7.5 HIGH 🌩️ — NULL Dereference in Certificate Verification with OCSP Checking</title>
-      <link>https://vulnogram.org/CVE-2026-42765</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-42765</guid>
-      <description>Issue summary: When a partial-chain certificate verification is enabled together with OCSP response checking for the whole chain, a NULL dereference will happen if the verified chain does not have a self-signed trusted anchor, crashing the process. I…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 09 Jun 2026 16:03:25 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-42764 · 7.5 HIGH 🌩️ — NULL Pointer Dereference in QUIC Server Initial Packet Handling</title>
-      <link>https://vulnogram.org/CVE-2026-42764</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-42764</guid>
-      <description>Issue summary: Receiving a QUIC initial packet with an invalid token may trigger a NULL pointer dereference in the OpenSSL QUIC server with address validation disabled. Impact summary: NULL pointer dereference typically causes abnormal termination of…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 09 Jun 2026 16:03:25 GMT</pubDate>
     </item>
   </channel>
 </rss>
