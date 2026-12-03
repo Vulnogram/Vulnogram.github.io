@@ -11,7 +11,199 @@
       <title>AISLE Incorporated — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Wed, 02 Dec 2026 11:41:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:22:54 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-143955 · 8.2 HIGH — Netatalk 2.2.0 before 4.6.1 Unauthenticated Denial of Service via Out-of-Bounds FD_SET in afpd</title>
+      <link>https://vulnogram.org/CVE-2026-143955</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143955</guid>
+      <description>Netatalk 2.2.0 before 4.6.1 contains an out-of-bounds write vulnerability in the readt() and writet() timeout helpers in libatalk/util/socket.c, which call FD_SET() on a stack-allocated fd_set without checking that the descriptor is below FD_SETSIZE.…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 11:44:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142090 · 6 MEDIUM — Netatalk 4.0.0 before 4.6.1 Stack Buffer Overflow via ZIP Zone List in MacIP Gateway</title>
+      <link>https://vulnogram.org/CVE-2026-142090</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142090</guid>
+      <description>Netatalk 4.0.0 before 4.6.1 contains a stack-based buffer overflow vulnerability in add_zones() in contrib/macipgw/macip.c, which copies each zone name from a ZIP GetZoneList reply into a 32-byte stack buffer using the packet&apos;s length byte without ch…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 02 Dec 2026 16:04:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142089 · 2.3 LOW — Netatalk 4.0.0 before 4.6.1 Out-of-Bounds Read via Malformed NBP Lookup Reply</title>
+      <link>https://vulnogram.org/CVE-2026-142089</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142089</guid>
+      <description>Netatalk 4.0.0 before 4.6.1 contains an out-of-bounds read vulnerability in nbp_parse() in libatalk/nbp/nbp_util.c, which returns a non-error value when an NBP type or zone length exceeds the 32-byte field size, so the lookup code keeps the oversized…</description>
+      <category>Low</category>
+      <pubDate>Wed, 02 Dec 2026 16:04:37 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142088 · 6 MEDIUM — Netatalk 4.0.0 before 4.6.1 Stack Buffer Overflow via ZIP GetNetInfo Reply in atalkd</title>
+      <link>https://vulnogram.org/CVE-2026-142088</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142088</guid>
+      <description>Netatalk 4.0.0 before 4.6.1 contains a stack-based buffer overflow vulnerability in atalkd, where the ZIP GNIREPLY handler in etc/atalkd/zip.c stores a default zone name without enforcing the 32-byte limit and zone_bcast() in etc/atalkd/multicast.c l…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 02 Dec 2026 16:04:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142087 · 7.3 HIGH — Netatalk 4.5.0 before 4.6.1 Root File Permission Change via Symlinked SQLite CNID Database</title>
+      <link>https://vulnogram.org/CVE-2026-142087</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142087</guid>
+      <description>Netatalk 4.5.0 before 4.6.1 contains an improper link resolution vulnerability in cnid_sqlite_open() in libatalk/cnid/sqlite/cnid_sqlite.c, which creates the CNID database directory world-writable with the sticky bit and then, as root, calls chmod()…</description>
+      <category>High</category>
+      <pubDate>Wed, 02 Dec 2026 16:04:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142086 · 6.3 MEDIUM — Netatalk 3.1.2 before 4.6.1 File Deletion Outside AFP Volume via Vetoed Directory Symlink</title>
+      <link>https://vulnogram.org/CVE-2026-142086</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142086</guid>
+      <description>Netatalk 3.1.2 before 4.6.1 contains an improper link resolution vulnerability in delete_vetoed_files() in etc/afpd/filedir.c, which classifies directory entries with stat() and so recursively enters a veto-matching symbolic link to a directory, dele…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 02 Dec 2026 16:04:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142085 · 7.1 HIGH — Netatalk 4.0.0 before 4.6.1 Stack Buffer Overflow via Malicious PAP Printer Status</title>
+      <link>https://vulnogram.org/CVE-2026-142085</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142085</guid>
+      <description>Netatalk 4.0.0 before 4.6.1 contains an out-of-bounds write vulnerability in the pap client (bin/pap/pap.c), which uses the printer-supplied status length byte as a signed char in memcpy() into a 1024-byte stack buffer without validating it. A malici…</description>
+      <category>High</category>
+      <pubDate>Wed, 02 Dec 2026 16:04:25 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142084 · 5.3 MEDIUM — Netatalk 4.0.0 before 4.6.1 Stack Out-of-Bounds Write via papd Font Query</title>
+      <link>https://vulnogram.org/CVE-2026-142084</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142084</guid>
+      <description>Netatalk 4.0.0 before 4.6.1 contains a stack-based out-of-bounds write vulnerability in cq_font_answer() in etc/papd/queries.c, which copies a client-supplied font name of up to 256 bytes into a 256-byte stack buffer and then writes the NUL terminato…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 02 Dec 2026 16:04:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142083 · 7.1 HIGH — Netatalk 4.0.0 before 4.6.1 Unauthenticated papd Crash via PAP Open and Status Requests</title>
+      <link>https://vulnogram.org/CVE-2026-142083</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142083</guid>
+      <description>Netatalk 4.0.0 before 4.6.1 contains a NULL pointer dereference vulnerability in getstatus() in etc/papd/main.c, which passes the integer O_RDONLY, whose value is zero, as the mode argument to fopen() when reading a spooled printer&apos;s status file in b…</description>
+      <category>High</category>
+      <pubDate>Wed, 02 Dec 2026 16:04:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142072 · 6.8 MEDIUM — Directus 11.0.0 before 12.4.0 IP Access Restriction Bypass via GraphQL WebSocket Subscriptions</title>
+      <link>https://vulnogram.org/CVE-2026-142072</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142072</guid>
+      <description>Directus 11.0.0 before 12.4.0 contains an incorrect authorization vulnerability in its GraphQL WebSocket subscription handling, which does not carry the client&apos;s IP address, user agent, or origin into the connection&apos;s accountability, so policies limi…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 02 Dec 2026 11:47:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142071 · 7.1 HIGH — Directus 10.13.0 before 12.1.0 Cross-User File Overwrite via TUS Upload replace_id Metadata</title>
+      <link>https://vulnogram.org/CVE-2026-142071</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142071</guid>
+      <description>Directus 10.13.0 before 12.1.0 contains an incomplete fix for CVE-2026-35412 where the TUS resumable upload endpoint checks item-level access for the id upload metadata key but not for the adjacent replace_id key, which the upload completion handlers…</description>
+      <category>High</category>
+      <pubDate>Wed, 02 Dec 2026 11:47:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142070 · 8.2 HIGH — FOG Project before 1.5.10.2149 Unauthenticated State Change via iPXE and Schema Management Nodes</title>
+      <link>https://vulnogram.org/CVE-2026-142070</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142070</guid>
+      <description>FOG Project before 1.5.10.2149 and 1.6.0-alpha.980 before 1.6.0-beta.2726 contains a missing authorization vulnerability in the management dispatcher (management/index.php and FOGPageManager) that exempts the ipxe and schema nodes from the login chec…</description>
+      <category>High</category>
+      <pubDate>Wed, 02 Dec 2026 11:47:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142069 · 5.4 MEDIUM — FOG Project before 1.5.10.1870 Stored XSS via User Tracking Username in Hosts and Users Report</title>
+      <link>https://vulnogram.org/CVE-2026-142069</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142069</guid>
+      <description>FOG Project before 1.5.10.1870 and 1.6.0-alpha.980 before 1.6.0-beta.2356 contains a stored cross-site scripting vulnerability in the Hosts and Users report that renders the usertracking username without output encoding after usertrack.class.php stor…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 02 Dec 2026 11:47:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142068 · 8.1 HIGH — FOG Project 1.6.0-alpha.1328 before 1.6.0-beta.2341 Arbitrary File Deletion via File Delete Queue Path Traversal</title>
+      <link>https://vulnogram.org/CVE-2026-142068</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142068</guid>
+      <description>FOG Project 1.6.0-alpha.1328 before 1.6.0-beta.2341 contains a path traversal vulnerability in the filedeletequeue API and the FileDeleter service (filedeleter.class.php), which joins the queued path to the storage root without rejecting ../ sequence…</description>
+      <category>High</category>
+      <pubDate>Wed, 02 Dec 2026 11:47:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142067 · 7.6 HIGH — FOG Project before 1.5.10.2149 Snapin Download and Task Tampering via Unbound Task ID</title>
+      <link>https://vulnogram.org/CVE-2026-142067</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142067</guid>
+      <description>FOG Project before 1.5.10.2149 and 1.6.0-alpha.980 before 1.6.0-beta.2737 contains an authorization bypass through user-controlled key vulnerability in SnapinClient (snapinclient.class.php) that loads the snapin task named by the taskid parameter wit…</description>
+      <category>High</category>
+      <pubDate>Wed, 02 Dec 2026 11:47:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142066 · 6.5 MEDIUM — FOG Project 1.6.0-alpha.1385 before 1.6.0-beta.2726 Host Secret Disclosure via Unauthenticated iPXE Boot Endpoint</title>
+      <link>https://vulnogram.org/CVE-2026-142066</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142066</guid>
+      <description>FOG Project 1.6.0-alpha.1385 before 1.6.0-beta.2726 contains an information disclosure vulnerability in BootMenu::generateIpxeItems() in bootmenu.class.php, which serializes host and inventory records into iPXE variables using a denylist that omits p…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 02 Dec 2026 11:47:33 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142065 · 8.8 HIGH — FOG Project before 1.5.10.2149 Root Command Injection via Multicast Image Path and Filenames</title>
+      <link>https://vulnogram.org/CVE-2026-142065</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142065</guid>
+      <description>FOG Project before 1.5.10.2149 and 1.6.0-alpha.980 before 1.6.0-beta.2765 contains an OS command injection vulnerability in MulticastTask::getCMD() in multicasttask.class.php, which interpolates the image path, image filenames, and multicast settings…</description>
+      <category>High</category>
+      <pubDate>Wed, 02 Dec 2026 11:47:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142064 · 7.1 HIGH — FOG Project 1.6.0-alpha.980 before 1.6.0-beta.2726 Object Deletion via Cross-Site Request Forgery</title>
+      <link>https://vulnogram.org/CVE-2026-142064</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142064</guid>
+      <description>FOG Project 1.6.0-alpha.980 before 1.6.0-beta.2726 contains a cross-site request forgery vulnerability in FOGPage::delete() in fogpage.class.php, which destroys the requested object without requiring POST or validating a CSRF token, while the SameSit…</description>
+      <category>High</category>
+      <pubDate>Wed, 02 Dec 2026 11:47:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142063 · 6.5 MEDIUM — FOG Project before 1.5.10.2149 Unauthenticated Host Encryption Key Reset via Client Authorize Endpoint</title>
+      <link>https://vulnogram.org/CVE-2026-142063</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142063</guid>
+      <description>FOG Project before 1.5.10.2149 and 1.6.0-alpha.980 before 1.6.0-beta.2726 contains an improper authentication vulnerability in FOGPage::authorize() in fogpage.class.php, which identifies the host by MAC address alone and clears its stored AES session…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 02 Dec 2026 11:47:26 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142062 · 7.1 HIGH — FOG Project 1.6.0-alpha.1315 before 1.6.0-beta.2760 Snapin Storage Deletion via Dot Upload Filename</title>
+      <link>https://vulnogram.org/CVE-2026-142062</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142062</guid>
+      <description>FOG Project 1.6.0-alpha.1315 before 1.6.0-beta.2760 contains a path traversal vulnerability in the snapin upload handlers in snapinmanagement.page.php, whose filename sanitizer preserves . and .., so a filename of . resolves to the snapin storage dir…</description>
+      <category>High</category>
+      <pubDate>Wed, 02 Dec 2026 11:47:23 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142061 · 5.3 MEDIUM — Netatalk 3.1.0 before 4.6.0 Stack Out-of-Bounds Write via Spotlight Path Decomposition</title>
+      <link>https://vulnogram.org/CVE-2026-142061</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142061</guid>
+      <description>Netatalk 3.1.0 before 4.6.0 contains an out-of-bounds write vulnerability in decompose_w() in libatalk/unicode/util_unistr.c that does not reserve space for the UTF-16 NUL terminator, so a decomposed string that exactly fills the destination is termi…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 02 Dec 2026 11:47:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142060 · 4.8 MEDIUM — Netatalk 1.5.0 before 4.6.0 Root File Append via Setuid afppasswd</title>
+      <link>https://vulnogram.org/CVE-2026-142060</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142060</guid>
+      <description>Netatalk 1.5.0 before 4.6.0 contains an improper privilege management vulnerability in afppasswd (bin/afppasswd/afppasswd.c), which when installed setuid-root accepts the administrative -a and -p options from unprivileged callers and opens the select…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 02 Dec 2026 11:47:19 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142059 · 5.2 MEDIUM — Netatalk 2.1.0 before 4.6.0 Root File Deletion via Symlinked .AppleDouble in dbd</title>
+      <link>https://vulnogram.org/CVE-2026-142059</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142059</guid>
+      <description>Netatalk 2.1.0 before 4.6.0 contains an improper link resolution vulnerability in check_addir() and read_addir() in bin/dbd/cmd_dbd_scanvol.c, which open and chdir() into a volume&apos;s .AppleDouble directory without rejecting a symbolic link and then un…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 02 Dec 2026 11:46:37 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142057 · 7.5 HIGH — FOG Project before 1.5.10.1870 Active Directory Credential Disclosure via Unauthenticated iPXE Boot Script</title>
+      <link>https://vulnogram.org/CVE-2026-142057</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142057</guid>
+      <description>FOG Project before 1.5.10.1870 and 1.6.0-alpha.980 before 1.6.0-beta.2316 contains an insufficiently protected credentials vulnerability in BootMenu (bootmenu.class.php), which embeds a host&apos;s Active Directory domain, OU, join username, and plaintext…</description>
+      <category>High</category>
+      <pubDate>Wed, 02 Dec 2026 11:46:25 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-137943 · 6.1 MEDIUM — Roundcube Webmail before 1.6.19 and 1.7.x before 1.7.4 XSS in HTML Editor via text/enriched Content</title>
       <link>https://vulnogram.org/CVE-2026-137943</link>

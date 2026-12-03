@@ -11,7 +11,63 @@
       <title>Erlang Ecosystem Foundation — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Wed, 02 Dec 2026 11:41:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:22:54 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-137159 · 5.9 MEDIUM — Atomic bulk update and destroy in Ash skip the read policies of related records in the filter, disclosing them through which rows change</title>
+      <link>https://vulnogram.org/CVE-2026-137159</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-137159</guid>
+      <description>Incorrect Authorization vulnerability in ash-project ash allows an actor to learn about related records they cannot read from which rows an atomic bulk update or destroy changes. Ash.Actions.Update.Bulk (lib/ash/actions/update/bulk.ex) and Ash.Action…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 03 Dec 2026 05:57:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-135701 · 7.4 HIGH — A runtime policy check in Ash decides on attributes it was not given, after a narrowed select or on an update or destroy</title>
+      <link>https://vulnogram.org/CVE-2026-135701</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135701</guid>
+      <description>Incorrect Authorization vulnerability in ash-project ash allows an actor to read, update and destroy records that a runtime policy check forbids. A policy check decided against the records (check/4) reads their attributes, but Ash did not always give…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 05:57:08 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-126333 · 7.4 HIGH — forbid_if and authorize_unless in Ash allow exactly the records a runtime check should forbid</title>
+      <link>https://vulnogram.org/CVE-2026-126333</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-126333</guid>
+      <description>Incorrect Authorization vulnerability in ash-project ash allows an actor to read, update and destroy records that a policy forbids. When a policy check cannot be decided up front or as a filter, Ash.Policy.Authorizer (lib/ash/policy/authorizer/author…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 05:56:23 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-130413 · 2.3 LOW — Supporter gains edit access to a case shared through a pre-disclosure list by merging into it in Varsel</title>
+      <link>https://vulnogram.org/CVE-2026-130413</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-130413</guid>
+      <description>Incorrect Authorization vulnerability in erlef-cna Varsel allows a supporter to gain edit access to a case that they may only read through a pre-disclosure list. Varsel.Cases.merge_case/3 checks the actor on the case that is merged, but not on the ca…</description>
+      <category>Low</category>
+      <pubDate>Wed, 02 Dec 2026 12:07:34 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-137164 · 5.1 MEDIUM — Author-supplied CSS classes pass the markdown sanitizer in Varsel</title>
+      <link>https://vulnogram.org/CVE-2026-137164</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-137164</guid>
+      <description>Permissive List of Allowed Inputs vulnerability in erlef-cna Varsel allows Content Spoofing through author-supplied class attributes in rendered markdown. Varsel.Cases.Markdown renders markdown that may hold literal HTML and sanitizes the result with…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 02 Dec 2026 12:07:09 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-134591 · 7 HIGH — API keys sent on the GraphQL websocket are written to the application log in Varsel</title>
+      <link>https://vulnogram.org/CVE-2026-134591</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134591</guid>
+      <description>Insertion of Sensitive Information into Log File vulnerability in erlef-cna Varsel allows a reader of the application log to obtain API keys. A client of /ws/gql sends its credential in the connect params, which VarselWeb.GraphqlSocket.connect/3 read…</description>
+      <category>High</category>
+      <pubDate>Wed, 02 Dec 2026 12:06:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-137262 · 7.4 HIGH — Open LiveView keeps the previous role after a role change in Varsel</title>
+      <link>https://vulnogram.org/CVE-2026-137262</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-137262</guid>
+      <description>Improper Privilege Management vulnerability in erlef-cna Varsel allows a user whose role was lowered to keep acting with the previous role through a LiveView that is already open. A LiveView resolves its actor when it mounts and keeps it. On a role c…</description>
+      <category>High</category>
+      <pubDate>Wed, 02 Dec 2026 12:06:15 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-129522 · 2.1 LOW — Quadratic rescanning in MDEx auto-close link scanner allows CPU denial of service</title>
       <link>https://vulnogram.org/CVE-2026-129522</link>
@@ -363,67 +419,6 @@
       <category>High</category>
       <category>Network Exploitable</category>
       <pubDate>Sat, 21 Nov 2026 11:09:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129344 · 8.2 HIGH 🌩️ — Client-selected V1 serializer crashes shared broadcast dispatch on binary payloads</title>
-      <link>https://vulnogram.org/CVE-2026-129344</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129344</guid>
-      <description>Uncaught Exception vulnerability in phoenixframework phoenix allows an unauthenticated attacker to cause a denial of service via a client-selected legacy serializer on binary channel broadcasts. When an application broadcasts {:binary, data} payloads…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Sat, 21 Nov 2026 10:59:15 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-126334 · 6 MEDIUM — Joining a LiveView without `&quot;url&quot;` skips its `live_session` `on_mount` hooks</title>
-      <link>https://vulnogram.org/CVE-2026-126334</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-126334</guid>
-      <description>Incorrect Authorization vulnerability in phoenixframework phoenix_live_view allows an authenticated user to mount a router-mounted LiveView without the on_mount hooks of its live_session via a phx_join message that carries neither a &quot;url&quot; nor a &quot;redi…</description>
-      <category>Medium</category>
-      <pubDate>Fri, 20 Nov 2026 14:44:41 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-117678 · 6.9 MEDIUM — idna: punycode labels are decoded before the 63-octet length check, so a long xn-- label causes super-linear CPU use</title>
-      <link>https://vulnogram.org/CVE-2026-117678</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-117678</guid>
-      <description>Inefficient Algorithmic Complexity vulnerability in benoitc idna allows an attacker who controls a hostname passed to the library to exhaust CPU via an over-long xn-- label. idna:ulabel/1 in src/idna.erl hands every ASCII label that starts with xn--…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 19 Nov 2026 05:36:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-120287 · 6.9 MEDIUM 🌩️ — Multipart `:length` limit not charged for part and header framing in Plug.Parsers.MULTIPART</title>
-      <link>https://vulnogram.org/CVE-2026-120287</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120287</guid>
-      <description>Allocation of Resources Without Limits or Throttling vulnerability in Plug.Parsers.MULTIPART in elixir-plug plug allows an unauthenticated remote attacker to exhaust memory via a multipart request body built from parts without headers, or from header…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 17 Nov 2026 16:53:38 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-125275 · 8.2 HIGH 🌩️ — A device certificate whose CA isn&apos;t registered can keep a TLS handshake running forever</title>
-      <link>https://vulnogram.org/CVE-2026-125275</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-125275</guid>
-      <description>Loop with Unreachable Exit Condition (&apos;Infinite Loop&apos;) vulnerability in device certificate verification in nerves-hub nerves_hub_web allows an unauthenticated remote attacker to cause a denial of service via a TLS client certificate whose CA is not r…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 17 Nov 2026 02:54:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-124279 · 8.2 HIGH 🌩️ — Streaming request body limit enforced only after an 8 MB read in elixir-grpc grpc_server</title>
-      <link>https://vulnogram.org/CVE-2026-124279</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-124279</guid>
-      <description>Allocation of Resources Without Limits or Throttling vulnerability in elixir-grpc grpc_server allows unauthenticated attackers to exhaust server memory via client-streaming or bidirectional-streaming requests. The streaming read clause of GRPC.Server…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Fri, 13 Nov 2026 16:18:56 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-121809 · 8.2 HIGH 🌩️ — CPU exhaustion via a truncated gRPC message on streaming RPCs in elixir-grpc grpc_server</title>
-      <link>https://vulnogram.org/CVE-2026-121809</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-121809</guid>
-      <description>Loop with Unreachable Exit Condition (&apos;Infinite Loop&apos;) vulnerability in elixir-grpc grpc_server and grpc allows unauthenticated attackers to occupy a BEAM scheduler indefinitely via a client-streaming or bidirectional-streaming request whose body end…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Fri, 13 Nov 2026 16:18:37 GMT</pubDate>
     </item>
   </channel>
 </rss>

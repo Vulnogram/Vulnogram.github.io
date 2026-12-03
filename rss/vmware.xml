@@ -11,7 +11,186 @@
       <title>VMware by Broadcom — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Wed, 02 Dec 2026 11:41:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:22:54 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-59384 · 8.8 HIGH — Arbitrary code execution through __context__ pickling</title>
+      <link>https://vulnogram.org/CVE-2026-59384</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59384</guid>
+      <description>During parallel state execution, the state compiler pickled the __context__ dictionary without validation. Objects with malicious __reduce__ or __getstate__ methods could execute code when pickled. An authenticated attacker who can inject objects int…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 07:40:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-59325 · 8.1 HIGH 🌩️ — GPG signature verification skipped for pkg.installed sources on RPM systems</title>
+      <link>https://vulnogram.org/CVE-2026-59325</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59325</guid>
+      <description>pkg.installed and pkg.install skipped GPG signature verification for packages installed with the sources parameter on RPM-based systems (yum, dnf, dnf5, and zypper), even with the default skip_verify: False. A package installed by file path through s…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 03 Dec 2026 07:39:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-47855 · 7.8 HIGH — Unauthenticated minion event bus on Windows allows local privilege escalation</title>
+      <link>https://vulnogram.org/CVE-2026-47855</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-47855</guid>
+      <description>On Windows the minion uses TCP loopback for its local event bus, and any local process could connect and inject events without authentication. The minion acted on manage_schedule events without verifying where they came from. A low-privileged local u…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 07:39:33 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-47854 · 7.8 HIGH — Symlink-following local privilege escalation in ssh.set_auth_key</title>
+      <link>https://vulnogram.org/CVE-2026-47854</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-47854</guid>
+      <description>ssh.set_auth_key followed symlinks when writing a user&apos;s authorized_keys file and then changed ownership of the target. An unprivileged local user on a managed minion can plant a symlink so that the root-running minion creates a file at an arbitrary…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 07:38:58 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-47824 · 8.1 HIGH — Path traversal in auth.del_token</title>
+      <link>https://vulnogram.org/CVE-2026-47824</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-47824</guid>
+      <description>The auth.del_token runner joined the token directory with a caller-supplied token value without validating that the result stayed inside the token directory. An eauth user with permission to call auth.del_token can delete any file accessible to the S…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 07:38:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-47820 · 7.5 HIGH 🌩️ — Unbounded msgpack deserialization allows denial of service</title>
+      <link>https://vulnogram.org/CVE-2026-47820</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-47820</guid>
+      <description>The Salt TCP transport created a msgpack unpacker with no size limits before any authentication took place. An unauthenticated attacker can open many concurrent connections and exhaust the master&apos;s memory, causing a denial of service.</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 03 Dec 2026 07:37:57 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-47817 · 8.8 HIGH — queue.process_runner runs queued jobs without re-checking permissions</title>
+      <link>https://vulnogram.org/CVE-2026-47817</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-47817</guid>
+      <description>queue.insert_runner did not record who queued a job, and queue.process_runner ran queued jobs without checking the original requester&apos;s permissions. An eauth user with only queue.insert_runner permission can queue any runner function, which then runs…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 07:33:04 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-47815 · 8.8 HIGH — SSDP master discovery accepts an unverified master</title>
+      <link>https://vulnogram.org/CVE-2026-47815</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-47815</guid>
+      <description>When SSDP master discovery is enabled, a minion accepted the first responder on the local network as its master without a mandatory fingerprint check. An attacker on the same network can pose as the master and gain command execution on the minion wit…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 07:32:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-47811 · 8.8 HIGH — salt-ssh ProxyCommand filter bypass</title>
+      <link>https://vulnogram.org/CVE-2026-47811</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-47811</guid>
+      <description>The salt-ssh option filter that blocks ProxyCommand used a case-sensitive check, but OpenSSH treats option names case-insensitively. An eauth user with permission to use client: ssh can bypass the filter and run arbitrary commands on the Salt master…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 07:31:37 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-47810 · 8.8 HIGH 🌩️ — CORS origin reflection and OPTIONS session bypass in salt-api (CherryPy)</title>
+      <link>https://vulnogram.org/CVE-2026-47810</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-47810</guid>
+      <description>The CherryPy REST API reflected the request Origin header in Access-Control-Allow-Origin while also allowing credentials, and the CORS preflight handler set a session token on unauthenticated OPTIONS requests. Any website can make credentialed cross-…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 03 Dec 2026 07:31:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-47808 · 8.1 HIGH — wheel.key.gen_keys writes outside pki_dir</title>
+      <link>https://vulnogram.org/CVE-2026-47808</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-47808</guid>
+      <description>wheel.key.gen_keys accepted a caller-supplied keydir with no validation that the resulting path stayed within the master&apos;s pki_dir. An authenticated eauth user with permission to call wheel.key.gen_keys can write RSA key files to arbitrary locations…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 07:30:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-47806 · 7.5 HIGH — Runner and wheel positional-argument ACLs not enforced</title>
+      <link>https://vulnogram.org/CVE-2026-47806</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-47806</guid>
+      <description>The runner_check and wheel_check call sites in the master passed only keyword arguments to the ACL check, so positional-argument constraints in external_auth were never evaluated. An authenticated eauth user subject to argument-level runner or wheel…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 07:29:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-47805 · 8.8 HIGH — Path traversal in the cache runner</title>
+      <link>https://vulnogram.org/CVE-2026-47805</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-47805</guid>
+      <description>The cache runner functions (store, fetch, list, flush) accepted caller-supplied bank and cachedir parameters with no path validation. An authenticated eauth user with any cache.* permission can read or forge eauth token data and delete arbitrary dire…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 07:29:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-47804 · 8.8 HIGH — peer_run does not enforce argument-level ACLs</title>
+      <link>https://vulnogram.org/CVE-2026-47804</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-47804</guid>
+      <description>peer_run validated only the minion identity and function name. It did not restrict the arguments passed to the runner, and function names were matched by prefix. A minion authorized for one runner function can call other functions in the same runner…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 07:26:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-47799 · 7.2 HIGH — Directory traversal in salt.utils.path.join</title>
+      <link>https://vulnogram.org/CVE-2026-47799</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-47799</guid>
+      <description>salt.utils.path.join normalized path components but did not verify that the joined path stayed within the intended root, so relative traversal sequences could escape the cache root. A compromised or malicious Salt master can supply a crafted destinat…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 07:25:44 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-47798 · 8.8 HIGH — World-listable eauth token directory exposes bearer tokens</title>
+      <link>https://vulnogram.org/CVE-2026-47798</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-47798</guid>
+      <description>The eauth token directory was created world-listable (mode 0755). Each token file is named with the bearer token value, so the directory listing exposes valid tokens. Any local user on the Salt master can enumerate valid eauth tokens and use them to…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 07:25:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-47797 · 7.2 HIGH — Command injection in rpm_lowpkg.diff</title>
+      <link>https://vulnogram.org/CVE-2026-47797</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-47797</guid>
+      <description>rpm_lowpkg.diff interpolated the package_path and path parameters directly into a shell command without sanitization. An authenticated user with Salt master access or eauth permission for rpm_lowpkg.diff can run arbitrary shell commands with the priv…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 07:24:26 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-47796 · 7.2 HIGH — Command injection in network.get_route, get_bufsize, and mod_bufsize</title>
+      <link>https://vulnogram.org/CVE-2026-47796</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-47796</guid>
+      <description>network.get_route, network.get_bufsize, and network.mod_bufsize built shell commands by interpolating user-supplied arguments (ip, iface). An authenticated user with Salt master access or eauth permission for network.* functions can run arbitrary she…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 07:23:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-41868 · 6.5 MEDIUM — Path traversal in the minionfs fileserver backend</title>
+      <link>https://vulnogram.org/CVE-2026-41868</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-41868</guid>
+      <description>A request to the minionfs fileserver backend containing a double slash (for example salt://minionfs/&lt;minion&gt;//etc/shadow) was treated as an absolute path, which discarded the intended cache directory prefix. An authenticated minion can read arbitrary…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 03 Dec 2026 07:22:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-41867 · 8.8 HIGH — clean_path symlink bypass and virtualenv code injection</title>
+      <link>https://vulnogram.org/CVE-2026-41867</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-41867</guid>
+      <description>clean_path() normalized paths before resolving symlinks, which let a symlink survive and bypass the directory boundary check. virtualenv.get_distribution_path() guarded its distribution parameter with a keyword blocklist that could be bypassed. An au…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 07:21:57 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-41866 · 8.8 HIGH — Zip Slip via symlinks in archive.unzip</title>
+      <link>https://vulnogram.org/CVE-2026-41866</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-41866</guid>
+      <description>Symlink entries in a ZIP archive were created by archive.unzip without validating that their targets stayed inside the extraction directory. An eauth user with permission to call archive.unzip or archive.extracted and who can supply a crafted ZIP fil…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 07:21:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-41865 · 6.5 MEDIUM — Insufficient authorization on the salt-api event stream</title>
+      <link>https://vulnogram.org/CVE-2026-41865</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-41865</guid>
+      <description>The salt-api event stream endpoints (/events and the websocket endpoints) only checked that an eauth token existed and had not expired, so any authenticated user could subscribe to the full master event bus regardless of their configured permissions.…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 03 Dec 2026 07:20:17 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-59444 · 7.5 HIGH — Spring Integration Redis Queue Unsafe Java Deserialization</title>
       <link>https://vulnogram.org/CVE-2026-59444</link>
@@ -253,187 +432,6 @@
       <category>Medium</category>
       <category>Network Exploitable</category>
       <pubDate>Wed, 02 Dec 2026 07:11:54 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59409 · 5.5 MEDIUM — Spring Boot Actuator writes heap dump to world-readable shared temp directory</title>
-      <link>https://vulnogram.org/CVE-2026-59409</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59409</guid>
-      <description>When running on a HotSpot JVM, calling the Actuator&apos;s heapdump endpoint causes it to write the JVM&apos;s heap to a temporary file that can be read by other users.</description>
-      <category>Medium</category>
-      <pubDate>Wed, 02 Dec 2026 07:11:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59408 · 5 MEDIUM — Unauthenticated JMX bound to all interfaces in start goal</title>
-      <link>https://vulnogram.org/CVE-2026-59408</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59408</guid>
-      <description>The start goal of Spring Boot&apos;s Maven plugin launches the application under test with JMX enabled. JMX is configured to accept remote connections without authentication. This makes the application under test vulnerable to JMX-based remote code execut…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 02 Dec 2026 07:11:48 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59407 · 5.5 MEDIUM — World-readable temp file leaks layer content when building a container image</title>
-      <link>https://vulnogram.org/CVE-2026-59407</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59407</guid>
-      <description>When building a container image on a POSIX platform using Buildpacks, layers in excess of approximately 4KB in size are written to a temporary file that can be read by other users.</description>
-      <category>Medium</category>
-      <pubDate>Wed, 02 Dec 2026 07:11:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59406 · 6.5 MEDIUM — In Spring for Apache Kafka, denial of service via memory-allocating types in header mapper default trusted packages</title>
-      <link>https://vulnogram.org/CVE-2026-59406</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59406</guid>
-      <description>When mapping inbound record headers, JsonKafkaHeaderMapper and DefaultKafkaHeaderMapper (used by the default message converters) deserialize each header value into the type named for it in the producer-controlled spring_json_header_types header, prov…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 02 Dec 2026 07:11:40 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59405 · 2.2 LOW — Spring Integration XMPP Connection Factory Allows STARTTLS Stripping Due to Insecure Default Security Mode</title>
-      <link>https://vulnogram.org/CVE-2026-59405</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59405</guid>
-      <description>The XmppConnectionFactoryBean in Spring Integration XMPP builds an XMPPTCPConnectionConfiguration without setting a security mode, so Smack&apos;s default of SecurityMode.ifpossible applies. TLS is then negotiated only if the server advertises STARTTLS. B…</description>
-      <category>Low</category>
-      <pubDate>Wed, 02 Dec 2026 07:11:37 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59404 · 6.5 MEDIUM — Spring AMQP Unbounded Recursion over Nested AMQP Header Field-Arrays/Field-Tables</title>
-      <link>https://vulnogram.org/CVE-2026-59404</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59404</guid>
-      <description>DefaultMessagePropertiesConverter recurses into nested List and Map header values when converting LongString instances, without any depth limit. AMQP 0-9-1 field-arrays and field-tables may nest arbitrarily, so a single crafted message with deeply ne…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 02 Dec 2026 07:11:34 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59403 · 6.5 MEDIUM — Spring AMQP Per-Reply AMQP Sender Link Leak Enables Handle Exhaustion</title>
-      <link>https://vulnogram.org/CVE-2026-59403</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59403</guid>
-      <description>Every reply produced by an @AmqpListener method opens a new AMQP 1.0 sender link on the shared connection and never closes it. A peer able to publish request messages with a reply-to property to the listened address can drive the consumer to exhaust…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 02 Dec 2026 07:11:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59401 · 3.1 LOW — In Spring for Apache Kafka, trusted-package allowlist bypass via java.lang.Class header type allows arbitrary class initialization</title>
-      <link>https://vulnogram.org/CVE-2026-59401</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59401</guid>
-      <description>JsonKafkaHeaderMapper and the deprecated DefaultKafkaHeaderMapper check the header type requested in the spring_json_header_types header against the mapper&apos;s trusted packages before deserializing a header value. Because java.lang is trusted by defaul…</description>
-      <category>Low</category>
-      <pubDate>Wed, 02 Dec 2026 07:11:27 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59400 · 6.5 MEDIUM — Spring Security ClientRegistration discloses OAuth2 Client Secret</title>
-      <link>https://vulnogram.org/CVE-2026-59400</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59400</guid>
-      <description>ClientRegistration , Spring Security&apos;s representation of an OAuth2/OpenID Connect client registration, includes the confidential client secret in the plaintext output of its toString() method. Because toString() is invoked implicitly by common applic…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 02 Dec 2026 07:11:24 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59399 · 6.8 MEDIUM — In Spring for Apache Kafka, DelegatingDeserializer allows header-driven arbitrary class loading and deserializer selection</title>
-      <link>https://vulnogram.org/CVE-2026-59399</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59399</guid>
-      <description>DelegatingDeserializer selects the delegate deserializer for each record from the spring.kafka.serialization.selector (value) or spring.kafka.key.serialization.selector (key) header. When the selector matched no configured delegate, it loaded the cla…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 02 Dec 2026 07:11:21 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59398 · 5.3 MEDIUM 🌩️ — Spring Framework Denial of Service with Parameter-based Content Negotiation</title>
-      <link>https://vulnogram.org/CVE-2026-59398</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59398</guid>
-      <description>Spring MVC and Spring WebFlux applications that resolve the requested media type from a query parameter may be vulnerable to a denial of service attack. Specifically, an application is vulnerable when all the following conditions are met: The applica…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 02 Dec 2026 07:11:18 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59395 · 4.2 MEDIUM — Spring AMQP Publisher-Controlled Headers Overwrite Framework-Derived amqp_* Headers</title>
-      <link>https://vulnogram.org/CVE-2026-59395</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59395</guid>
-      <description>SimpleAmqpHeaderMapper.toHeaders() first populates the Spring Messaging headers with framework-derived values from the received MessageProperties (such as amqp_receivedUserId , amqp_consumerQueue , amqp_deliveryTag and amqp_redelivered ) and then cop…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 02 Dec 2026 07:11:15 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59394 · 5.4 MEDIUM 🌩️ — Spring Framework Open Redirect in UrlHandlerFilter</title>
-      <link>https://vulnogram.org/CVE-2026-59394</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59394</guid>
-      <description>Spring Framework&apos;s UrlHandlerFilter can be used to issue redirects that send users to an unintended, attacker-chosen location. This is a follow-up to CVE-2026-47883. An application is affected if it uses UrlHandlerFilter to redirect requests to remov…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 02 Dec 2026 07:11:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59393 · 4.3 MEDIUM — Spring Framework maxInMemorySize Bypassed in Jaxb2Decoder</title>
-      <link>https://vulnogram.org/CVE-2026-59393</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59393</guid>
-      <description>Spring Framework&apos;s WebFlux XML decoding can exceed the configured maxInMemorySize limit. This is a follow-up to CVE-2026-47891. An application is affected if it decodes XML request or response bodies with WebFlux using the Aalto XML parser. In that c…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 02 Dec 2026 07:11:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59392 · 5.7 MEDIUM — Spring Framework STOMP Message Disclosure with SockJS Transport</title>
-      <link>https://vulnogram.org/CVE-2026-59392</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59392</guid>
-      <description>Spring Framework&apos;s STOMP over SockJS support can expose messages intended for one user to another user. An application is affected if it uses STOMP messaging with the SockJS transport and sends messages to specific users, for example, with SimpMessag…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 02 Dec 2026 07:11:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59391 · 5.9 MEDIUM — Spring Framework Message Smuggling with External STOMP Broker</title>
-      <link>https://vulnogram.org/CVE-2026-59391</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59391</guid>
-      <description>Spring Framework&apos;s STOMP broker relay can allow an authenticated user to bypass message authorization rules when an external STOMP broker is used. An application is affected if it uses the STOMP broker relay with an external broker and relies on Spri…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 02 Dec 2026 07:11:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59390 · 5.9 MEDIUM 🌩️ — Spring Framework No Origin Validation If WebSocket Handling Configured Directly</title>
-      <link>https://vulnogram.org/CVE-2026-59390</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59390</guid>
-      <description>Spring Framework&apos;s WebSocket support does not validate the Origin header by default if WebSocketHttpRequestHandler is configured directly by the application, rather than through the WebSocket config via WebSocketHandlerRegistry . An application is af…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 02 Dec 2026 07:11:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59389 · 5.3 MEDIUM 🌩️ — Spring Framework multipart part smuggling vulnerability</title>
-      <link>https://vulnogram.org/CVE-2026-59389</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59389</guid>
-      <description>Spring WebFlux applications that parse multipart request are vulnerable to part smuggling when relaying multipart to downstream services. Specifically, an application is vulnerable when all the following conditions are met: The application is using S…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 02 Dec 2026 07:10:57 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59383 · 8 HIGH — Spring Integration JdbcMessageStore Allow-List Bypass Leading to Unsafe Deserialization</title>
-      <link>https://vulnogram.org/CVE-2026-59383</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59383</guid>
-      <description>The fix for CVE-2026-59307 introduced a regression in JdbcMessageStore . When the store is configured as a &lt;bean&gt; or via @Bean , the Spring container populates properties (including addAllowedPatterns() ) before invoking the BeanClassLoaderAware call…</description>
-      <category>High</category>
-      <pubDate>Wed, 02 Dec 2026 07:10:54 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59382 · 6.8 MEDIUM — Spring Integration Zip Transformer Default Work Directory Can Be Redirected via Symlink</title>
-      <link>https://vulnogram.org/CVE-2026-59382</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59382</guid>
-      <description>The symbolic link guard in AbstractZipTransformer.onInit() protects an explicitly configured workDirectory , but not the default one. The default work directory, ${java.io.tmpdir}/ziptransformer , is canonicalized when the transformer is constructed,…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 02 Dec 2026 07:10:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59381 · 7.1 HIGH — Spring Integration Remote File MGET Local Directory Path Traversal via Server-Controlled Remote Directory</title>
-      <link>https://vulnogram.org/CVE-2026-59381</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59381</guid>
-      <description>The fix for CVE-2026-40987 validates only the file name against the local directory. For the remote file outbound gateway MGET command, the local directory itself can be derived from the server-controlled listing entry via the documented #remoteDirec…</description>
-      <category>High</category>
-      <pubDate>Wed, 02 Dec 2026 07:10:47 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59379 · 5.3 MEDIUM 🌩️ — Spring WS SSRF via insufficient WS-Addressing destination checks</title>
-      <link>https://vulnogram.org/CVE-2026-59379</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59379</guid>
-      <description>Spring WS added destination checks to each WebServiceMessageSender , see CVE-2026-40999 . Screening a peer-supplied destination for reachability this way cannot be made correct. A remote attacker who controls a wsa:ReplyTo or wsa:FaultTo address can…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 02 Dec 2026 07:10:42 GMT</pubDate>
     </item>
   </channel>
 </rss>
