@@ -11,7 +11,39 @@
       <title>Erlang Ecosystem Foundation — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Thu, 03 Dec 2026 14:22:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:50:54 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-139967 · 6.7 MEDIUM — Plaintext API keys stored in AshAuthentication audit log entries</title>
+      <link>https://vulnogram.org/CVE-2026-139967</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-139967</guid>
+      <description>Insertion of Sensitive Information into Log File vulnerability in team-alembic ash_authentication allows a reader of the audit log to sign in as any user who has signed in with an API key. The audit_log add-on records every public argument of an audi…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 04 Dec 2026 06:38:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-140436 · 6.9 MEDIUM — yaml_elixir: exponential alias expansion in YamlElixir.Mapper allows memory exhaustion</title>
+      <link>https://vulnogram.org/CVE-2026-140436</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140436</guid>
+      <description>Improper Restriction of Recursive Entity References vulnerability in YamlElixir.Mapper in KamilLelonek yaml_elixir allows an attacker to exhaust the memory of the BEAM node via a YAML document with nested anchors and aliases. yamerl resolves each ali…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 04 Dec 2026 06:31:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-140867 · 5.9 MEDIUM — Aggregates in Ash skip the read policies of the records they read on several query paths, disclosing counts and values of hidden records</title>
+      <link>https://vulnogram.org/CVE-2026-140867</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140867</guid>
+      <description>Incorrect authorization vulnerability in Ash allows an actor to read counts, sums and attribute values of related records they cannot read via aggregates. Ash.Actions.Read (lib/ash/actions/read/read.ex) authorized an aggregate in two passes. Ash.Filt…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 04 Dec 2026 06:18:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-128360 · 2.1 LOW — Aggregates given a tenant are read in the enclosing query&apos;s tenant, leaking across tenants in AshSql</title>
+      <link>https://vulnogram.org/CVE-2026-128360</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-128360</guid>
+      <description>Incorrect Authorization vulnerability in ash_sql allows a caller in a multitenant application to receive aggregate values computed from another tenant&apos;s rows. An aggregate can be given a tenant with the tenant option of Ash.Query.aggregate/5. AshSql.…</description>
+      <category>Low</category>
+      <pubDate>Fri, 04 Dec 2026 06:17:25 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-137159 · 5.9 MEDIUM — Atomic bulk update and destroy in Ash skip the read policies of related records in the filter, disclosing them through which rows change</title>
       <link>https://vulnogram.org/CVE-2026-137159</link>
@@ -386,39 +418,6 @@
       <description>Relative path traversal in ex_aws allows an attacker who controls an S3 object key to escape the intended bucket or key prefix. When ex_aws builds a path-style S3 request, ExAws.Operation.S3.add_bucket_to_path/2 in lib/ex_aws/operation/s3.ex joins th…</description>
       <category>High</category>
       <pubDate>Tue, 24 Nov 2026 11:45:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-59697 · 7.6 HIGH — IMDSv2 metadata token request follows HTTP redirects in ex_aws</title>
-      <link>https://vulnogram.org/CVE-2026-59697</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59697</guid>
-      <description>Server-Side Request Forgery (SSRF) vulnerability in ex_aws (instance metadata token provider). This vulnerability is associated with program files lib/ex_aws/instance_meta_token_provider.ex and program routines ExAws.InstanceMetaTokenProvider.request…</description>
-      <category>High</category>
-      <pubDate>Tue, 24 Nov 2026 11:43:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-62269 · 5.1 MEDIUM — S3 object key query-string injection and truncation via unencoded reserved characters in ex_aws</title>
-      <link>https://vulnogram.org/CVE-2026-62269</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-62269</guid>
-      <description>Improper Encoding or Escaping of Output vulnerability in ex_aws (S3 request URL construction). This vulnerability is associated with program files lib/ex_aws/request/url.ex and program routines ExAws.Request.Url.build/2, ExAws.Request.Url.sanitize/2…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 24 Nov 2026 11:40:27 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-124283 · 8.9 HIGH — Code execution and SQL injection via struct-wrapped values in a forged keyset pagination cursor in Ash</title>
-      <link>https://vulnogram.org/CVE-2026-124283</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-124283</guid>
-      <description>Deserialization of Untrusted Data vulnerability in ash-project ash allows an unauthenticated attacker to execute arbitrary code or inject SQL through a forged keyset pagination cursor. Ash.Page.Keyset.filter/4 in lib/ash/page/keyset.ex decodes the cl…</description>
-      <category>High</category>
-      <pubDate>Tue, 24 Nov 2026 02:34:31 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-128361 · 8.2 HIGH 🌩️ — Unsanitized presence key crashes Presence tracker</title>
-      <link>https://vulnogram.org/CVE-2026-128361</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-128361</guid>
-      <description>Improper Input Validation vulnerability in phoenixframework phoenix (Phoenix.Presence) allows an attacker who can join a channel to cause a denial of service via a non-string presence key. track/3,4 accepts any term as the presence key, such as a JSO…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Sat, 21 Nov 2026 11:09:51 GMT</pubDate>
     </item>
   </channel>
 </rss>

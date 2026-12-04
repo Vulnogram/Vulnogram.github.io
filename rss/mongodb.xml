@@ -11,7 +11,41 @@
       <title>MongoDB, Inc. — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Thu, 03 Dec 2026 14:22:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:50:53 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-141347 · 7.1 HIGH — Remote code execution via unvalidated discriminator-driven class loading in POJO decoding</title>
+      <link>https://vulnogram.org/CVE-2026-141347</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141347</guid>
+      <description>A deserialization flaw in the BSON object-mapping component of the MongoDB Java Driver allows a type-name value carried inside a document to select which Java class the embedding application loads and builds. A party able to place a document into a c…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 21:26:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144282 · 7.1 HIGH — Insufficiently Protected Credentials in MongoDB Spark Connector Catalog Metadata</title>
+      <link>https://vulnogram.org/CVE-2026-144282</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144282</guid>
+      <description>The MongoDB Spark Connector has an insufficiently protected credentials weakness in its catalog table metadata. When the connection string with embedded credentials is set on the catalog, a Spark SQL user with basic privileges can read table metadata…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 21:24:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144227 · 5.3 MEDIUM 🌩️ — Prototype pollution via malicious connectionStatus response in privilege grouping</title>
+      <link>https://vulnogram.org/CVE-2026-144227</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144227</guid>
+      <description>A prototype pollution weakness in MongoDB Compass&apos;s handling of user privilege information returned by a connected database server lets that server set properties on the shared object prototype in the Compass application process. Any party who contro…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 03 Dec 2026 15:45:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144244 · 5.1 MEDIUM 🌩️ — CSV formula injection via unneutralized cell prefixes in collection export</title>
+      <link>https://vulnogram.org/CVE-2026-144244</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144244</guid>
+      <description>MongoDB Compass desktop contains an improper neutralization of formula elements in its CSV export feature. A party who can store text in a database collection, with no Compass or database credentials needed, may cause spreadsheet formulas to appear i…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 03 Dec 2026 15:43:18 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-143881 · 6.3 MEDIUM 🌩️ — Authentication identity confusion via NUL-byte injection in SASL PLAIN credentials</title>
       <link>https://vulnogram.org/CVE-2026-143881</link>
@@ -396,41 +430,6 @@
       <description>A MongoDB Rust Driver component that holds client-side field level encryption settings includes key management service credential material in its diagnostic formatting output without redaction. An application that records or displays this formatted o…</description>
       <category>Medium</category>
       <pubDate>Thu, 12 Nov 2026 18:46:40 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-126835 · 6.5 MEDIUM 🌩️ — [Node.js Driver] OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens</title>
-      <link>https://vulnogram.org/CVE-2026-126835</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-126835</guid>
-      <description>The MongoDB Node.js driver does not consistently enforce its permitted-host restriction during OIDC authentication. A bearer token produced by the embedding application&apos;s own login callback may therefore be transmitted to a host outside the configure…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 12 Nov 2026 17:06:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-126837 · 9.1 CRITICAL 🌩️ — Attacker able to redirect a client&apos;s database traffic to a host they control via special characters in an SRV target, bypassing the SRV parent-domain guard</title>
-      <link>https://vulnogram.org/CVE-2026-126837</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-126837</guid>
-      <description>A validation flaw in the DNS SRV host discovery of the MongoDB Node.js driver may cause the driver to connect to a host outside the expected domain. For a mongodb+srv:// connection string, the driver checks each host name in the DNS SRV response agai…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 12 Nov 2026 17:00:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-120819 · 5.3 MEDIUM — Use-after-free in Wasm JS-BSON bridge lets read-only users read 24 KiB via $accumulator</title>
-      <link>https://vulnogram.org/CVE-2026-120819</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120819</guid>
-      <description>A memory-management flaw in the server-side JavaScript execution component of MongoDB Server can allow an authenticated user holding only read privileges to cause the server to access memory that has already been released. By submitting a specially c…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 10 Nov 2026 20:24:31 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-118383 · 9.5 CRITICAL 🌩️ — Pre-authentication use-after-free in MongoDB Server replica set primary catch-up</title>
-      <link>https://vulnogram.org/CVE-2026-118383</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-118383</guid>
-      <description>A use-after-free in the replication component of MongoDB Server can occur when a newly elected replica set primary completes catch-up. The condition can be caused by requests that do not require authentication, and may result in the server terminatin…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 10 Nov 2026 20:23:51 GMT</pubDate>
     </item>
   </channel>
 </rss>

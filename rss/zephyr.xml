@@ -11,7 +11,15 @@
       <title>Zephyr Project — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Thu, 03 Dec 2026 14:22:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:50:53 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-86092 · 7 HIGH — Use-after-free in the I2S configure system call when a dynamically allocated memory slab is retained by the driver</title>
+      <link>https://vulnogram.org/CVE-2026-86092</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-86092</guid>
+      <description>The user-mode verifier for the I2S configure system call, z_vrfy_i2s_configure() in drivers/i2s/i2s_handlers.c, validated the caller-supplied struct k_mem_slab * with K_SYSCALL_OBJ(). That is a point-in-time check: it confirms the object type, that t…</description>
+      <category>High</category>
+      <pubDate>Thu, 03 Dec 2026 19:39:23 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-105418 · 5.5 MEDIUM — NULL pointer dereference in SocketCAN getsockopt/setsockopt on an unbound socket</title>
       <link>https://vulnogram.org/CVE-2026-105418</link>
@@ -403,14 +411,6 @@
       <description>The Synopsys DesignWare I3C controller driver (drivers/i3c/i3c_dw.c) tracks free Device Address Table (DAT) slots with get_free_pos(), which signals an exhausted table by returning -1. The helper declared its return type as uint8_t, so the sentinel w…</description>
       <category>Low</category>
       <pubDate>Mon, 16 Nov 2026 21:19:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-93669 · 4.7 MEDIUM — NULL pointer dereference in the ITE IT8xxx2 SHI host-command backend when a host transaction arrives before backend initialization</title>
-      <link>https://vulnogram.org/CVE-2026-93669</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-93669</guid>
-      <description>The ITE IT8xxx2 SHI host-command backend in subsys/mgmt/ec_host_cmd/backends/ec_host_cmd_backend_shi_ite.c arms the SPI peripheral before its receive context exists. shi_ite_init_registers() sets the state machine to SHI_STATE_READY_TO_RECV and calls…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 16 Nov 2026 21:19:17 GMT</pubDate>
     </item>
   </channel>
 </rss>
