@@ -11,7 +11,49 @@
       <title>Red Hat, Inc. — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Fri, 04 Dec 2026 08:50:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:45:34 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-135109 · 7.5 HIGH 🌩️ — Samba: samba4: anonymous changepassworduser4 work stalls the rpc service</title>
+      <link>https://vulnogram.org/CVE-2026-135109</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135109</guid>
+      <description>An **allocation of resources without limits or throttling** issue has been found in the dcesrv_samr_ChangePasswordUser4 function in samr_password.c of the SAMR password-change handling in the **Samba** package. The server has to derive a key from the…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Fri, 04 Dec 2026 16:55:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144907 · 5.9 MEDIUM 🌩️ — Keycloak-services: keycloak-services: padding oracle on encrypted saml assertions in identity brokering</title>
+      <link>https://vulnogram.org/CVE-2026-144907</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144907</guid>
+      <description>A flaw was found in the SAML identity brokering component of Keycloak, which allows the server to act as a service provider for external identity providers. The issue occurs because Keycloak attempts to decrypt encrypted SAML assertions before verify…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Fri, 04 Dec 2026 13:00:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144906 · 5.4 MEDIUM — Keycloak-services: keycloak-services: uma permission grant issues rpts for disabled users or expired sessions</title>
+      <link>https://vulnogram.org/CVE-2026-144906</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144906</guid>
+      <description>A flaw was found in the UMA permission grant implementation of Keycloak, an identity and access management solution. The issue occurs when the server processes an ID token as a claim token but fails to properly verify the current status of the user a…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 04 Dec 2026 13:00:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-119614 · 7.9 HIGH — Criu: criu: external mount key delimiter injection allows host path bind-mount on restore</title>
+      <link>https://vulnogram.org/CVE-2026-119614</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-119614</guid>
+      <description>A flaw was found in CRIU. This vulnerability allows an attacker to break container isolation by supplying a malicious container image. During checkpoint and restore, CRIU stores external mount mappings as a single unescaped mnt[KEY]:VAL string and ma…</description>
+      <category>High</category>
+      <pubDate>Fri, 04 Dec 2026 11:49:09 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-119101 · 7.9 HIGH — Runc: github.com/opencontainers/runc: runc: criu external mount key delimiter injection via symlink allows host path bind-mount on restore</title>
+      <link>https://vulnogram.org/CVE-2026-119101</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-119101</guid>
+      <description>A flaw was found in runc. This vulnerability allows an attacker to break container isolation by supplying a malicious container image. During container checkpoint and restore operations, runc fails to properly sanitize mount destination paths when re…</description>
+      <category>High</category>
+      <pubDate>Fri, 04 Dec 2026 11:45:57 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-120376 · 5.9 MEDIUM 🌩️ — Samba: samba4: samba: nmbd host announcement reads past the packet and can stop the daemon</title>
       <link>https://vulnogram.org/CVE-2026-120376</link>
@@ -399,48 +441,6 @@
       <description>A flaw was found in openpgp-cert-d. When reading a certificate, the component opens and reads the certificate file without verifying whether it is a symbolic link. In an environment where a certificate directory is shared between users, a local attac…</description>
       <category>Low</category>
       <pubDate>Tue, 01 Dec 2026 03:18:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-121476 · 3.8 LOW — Openpgp-cert-d: following symbolic links when updating certificates enables arbitrary file modification</title>
-      <link>https://vulnogram.org/CVE-2026-121476</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-121476</guid>
-      <description>A flaw was found in openpgp-cert-d. When updating a certificate, the application opens the certificate file for writing without checking for symbolic links (symlinks). In environments where a certificate directory is shared between users, a local att…</description>
-      <category>Low</category>
-      <pubDate>Tue, 01 Dec 2026 03:18:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-121475 · 3.8 LOW — Openpgp-cert-d: following a symbolic-linked write lock file enables arbitrary file truncation</title>
-      <link>https://vulnogram.org/CVE-2026-121475</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-121475</guid>
-      <description>A flaw was found in openpgp-cert-d. When acquiring a write lock, the application opens and truncates the lock file without verifying whether it is a symbolic link (a reference pointing to another file). In environments where a certificate directory i…</description>
-      <category>Low</category>
-      <pubDate>Tue, 01 Dec 2026 03:18:27 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-121474 · 3.3 LOW — Sequoia-net: following symbolic links when writing to a wkd enables arbitrary file truncation</title>
-      <link>https://vulnogram.org/CVE-2026-121474</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-121474</guid>
-      <description>A flaw was found in sequoia-net. When inserting a certificate into a Web Key Directory (WKD) or creating a policy file, the application opens and writes to destination files without checking for symbolic links. In environments where certificate direc…</description>
-      <category>Low</category>
-      <pubDate>Tue, 01 Dec 2026 03:18:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-140330 · 7.4 HIGH 🌩️ — Oauth-proxy: oauth-proxy: authentication bypass via percent-encoded path traversal in skip-auth-regex matching</title>
-      <link>https://vulnogram.org/CVE-2026-140330</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140330</guid>
-      <description>A flaw was found in oauth-proxy. An unauthenticated remote attacker can bypass authentication to access protected resources by sending a crafted HTTP request containing percent-encoded path traversal sequences. This issue occurs because the proxy eva…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 01 Dec 2026 02:46:58 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-140124 · 6.5 MEDIUM 🌩️ — Glib2: unbounded authentication line read in gdbus client enables memory exhaustion denial of service</title>
-      <link>https://vulnogram.org/CVE-2026-140124</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140124</guid>
-      <description>A flaw was found in glib2. When an application initiates a connection to an untrusted D-Bus endpoint, a malicious peer can transmit an excessively long authentication line without a terminating newline. Because the GDBus client does not enforce a max…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 01 Dec 2026 02:23:33 GMT</pubDate>
     </item>
   </channel>
 </rss>
