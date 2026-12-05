@@ -11,7 +11,69 @@
       <title>Apache Software Foundation — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Fri, 04 Dec 2026 17:45:34 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:32:04 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-130019 · 8.7 HIGH — Apache Polaris: Improper verification of table metadata</title>
+      <link>https://vulnogram.org/CVE-2026-130019</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-130019</guid>
+      <description>When a table is loaded or committed, Polaris read the table metadata file from the table&apos;s own storage and used the location and the write.data.path / write.metadata.path values it contained, without comparing them to the locations recorded for the t…</description>
+      <category>High</category>
+      <pubDate>Fri, 04 Dec 2026 20:59:33 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-130017 · 6.1 MEDIUM — Apache Polaris: Improper validation of file paths in cleanup operations</title>
+      <link>https://vulnogram.org/CVE-2026-130017</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-130017</guid>
+      <description>When a table is dropped with purge, and when old metadata files are deleted after a commit (write.metadata.delete-after-commit.enabled), Polaris deleted file paths that it read from files stored in the table&apos;s own storage (the table metadata file, ma…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 04 Dec 2026 20:58:09 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-130015 · 2.3 LOW — Apache Polaris: Incorrect authorization in location overlap validation</title>
+      <link>https://vulnogram.org/CVE-2026-130015</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-130015</guid>
+      <description>An Iceberg table may keep data or metadata outside its base location through the write.data.path and write.metadata.path properties, and storage credentials vended for the table cover those paths. The overlap checks that run when a table or namespace…</description>
+      <category>Low</category>
+      <pubDate>Fri, 04 Dec 2026 20:55:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-129974 · 7.7 HIGH — Apache Polaris: Incorrect authorization in table rename operation</title>
+      <link>https://vulnogram.org/CVE-2026-129974</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129974</guid>
+      <description>When a table was renamed into a different namespace, Polaris did not validate the table&apos;s stored locations against the destination namespace, as it does when a table is created: neither the catalog&apos;s allowed locations, nor the namespace boundary (unl…</description>
+      <category>High</category>
+      <pubDate>Fri, 04 Dec 2026 20:46:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-129962 · 2.1 LOW — Apache Polaris: Incorrect validation in handling of catalog allowed locations</title>
+      <link>https://vulnogram.org/CVE-2026-129962</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129962</guid>
+      <description>When a catalog is created or updated, Polaris rejects allowed locations that overlap those of another catalog, comparing them as supplied. When a table location is later validated against the catalog&apos;s allowed locations, Polaris removed one trailing…</description>
+      <category>Low</category>
+      <pubDate>Fri, 04 Dec 2026 20:40:23 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-129921 · 2.3 LOW — Apache Polaris: Incorrect authorization in location-overlap validation</title>
+      <link>https://vulnogram.org/CVE-2026-129921</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129921</guid>
+      <description>When creating or updating a table or namespace, the default (list-based) sibling check skipped any sibling whose name equaled the entity being validated, regardless of whether the sibling was a table or a namespace. Because a table and a namespace ma…</description>
+      <category>Low</category>
+      <pubDate>Fri, 04 Dec 2026 20:36:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-55109 — Apache Ozone: Missing Authorization on some Ozone Recon endpoints</title>
+      <link>https://vulnogram.org/CVE-2026-55109</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-55109</guid>
+      <description>Missing Authorization vulnerability in Apache Ozone Recon. Recon exposes a state-changing administrative endpoint, PUT /api/v1/datanodes/remove, to any authenticated but non-administrative user. This issue affects Apache Ozone: 2.0.0, from 2.1.0 thro…</description>
+      <pubDate>Fri, 04 Dec 2026 20:34:10 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144427 — Apache ActiveMQ Client, Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: CVE-2026-39304: Correction to affected versions</title>
+      <link>https://vulnogram.org/CVE-2026-144427</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144427</guid>
+      <description>Note: CVE-2026-144427 corrects the affected versions in the original advisory for CVE-2026-39304. That advisory incorrectly listed the affected Apache ActiveMQ Classic 5.x versions as &quot;before 5.19.4&quot;. Version 5.19.4 is affected. The fix was released…</description>
+      <pubDate>Fri, 04 Dec 2026 20:30:51 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-137442 · 5.4 MEDIUM — Apache OFBiz: Direct Request in Order Confirmation Email Enables System Property Tampering and SMTP Credential Disclosure</title>
       <link>https://vulnogram.org/CVE-2026-137442</link>
@@ -319,75 +381,6 @@
       <category>High</category>
       <category>Network Exploitable</category>
       <pubDate>Thu, 03 Dec 2026 12:17:21 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129902 · 7.1 HIGH — Apache Camel: Camel-FTP command injection - a CR or LF in a file or directory name sends an extra FTP command</title>
-      <link>https://vulnogram.org/CVE-2026-129902</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129902</guid>
-      <description>Improper Neutralization of CRLF Sequences (&apos;CRLF Injection&apos;) vulnerability in Apache Camel FTP component. This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0. camel-ftp passed file and direc…</description>
-      <category>High</category>
-      <pubDate>Thu, 03 Dec 2026 12:17:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129893 · 5.5 MEDIUM — Apache Camel: Camel-Main logs secret jwtKeystorePassword and camel.vault options unmasked in the startup summary</title>
-      <link>https://vulnogram.org/CVE-2026-129893</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129893</guid>
-      <description>Insertion of Sensitive Information into Log File vulnerability in Apache Camel Main component. This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0. Several secret camel-main options, includi…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 03 Dec 2026 12:16:56 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-128984 · 6.5 MEDIUM 🌩️ — Apache Camel: Camel-SFTP passes file names to JSch as glob patterns, so wildcards act on other files in the directory</title>
-      <link>https://vulnogram.org/CVE-2026-128984</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-128984</guid>
-      <description>Improper Limitation of a Pathname to a Restricted Directory (&apos;Path Traversal&apos;) vulnerability in Apache Camel SFTP component. This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0. camel-sftp (…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 03 Dec 2026 12:16:35 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-128982 · 4.2 MEDIUM — Apache Camel: Camel-WordPress keeps site credentials in JVM-wide shared state, so one endpoint can use another endpoint&apos;s site or credentials</title>
-      <link>https://vulnogram.org/CVE-2026-128982</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-128982</guid>
-      <description>Exposure of Resource to Wrong Sphere vulnerability in Apache Camel WordPress component. This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0. camel-wordpress kept the site&apos;s API base and cred…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 03 Dec 2026 12:16:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-126635 · 7.5 HIGH 🌩️ — Apache Camel: Camel-OData can disclose configured backend authentication in HTTP response headers</title>
-      <link>https://vulnogram.org/CVE-2026-126635</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-126635</guid>
-      <description>Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Apache Camel OData component. This issue affects Apache Camel: from 4.23.0 before 4.24.0. In an integration returning an OData result through the default servlet HTTP binding…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 03 Dec 2026 12:16:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-122029 · 8.1 HIGH 🌩️ — Apache Camel: Camel-Hazelcast hazelcast-seda consumer unmarshals a DefaultExchangeHolder without the transferExchange gate</title>
-      <link>https://vulnogram.org/CVE-2026-122029</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-122029</guid>
-      <description>Deserialization of Untrusted Data vulnerability in Apache Camel Hazelcast component. This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0. The camel-hazelcast hazelcast-seda consumer unmarsha…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 03 Dec 2026 12:15:55 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-121883 · 8.1 HIGH 🌩️ — Apache Camel: Camel-Netty unmarshalls DefaultExchangeHolder without the transferExchange gate when using ObjectDecoder</title>
-      <link>https://vulnogram.org/CVE-2026-121883</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-121883</guid>
-      <description>Deserialization of Untrusted Data vulnerability in Apache Camel Netty component. This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0. In Apache Camel camel-netty, when using Netty&apos;s object c…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 03 Dec 2026 12:15:40 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-121149 · 4.8 MEDIUM 🌩️ — Apache Camel: Camel-JPA: String values of CamelJpaParameters header are evaluated as Simple expressions</title>
-      <link>https://vulnogram.org/CVE-2026-121149</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-121149</guid>
-      <description>Improper Neutralization of Special Elements used in an Expression Language Statement (&apos;Expression Language Injection&apos;) vulnerability in Apache Camel JPA component. This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3,…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 03 Dec 2026 12:15:08 GMT</pubDate>
     </item>
   </channel>
 </rss>

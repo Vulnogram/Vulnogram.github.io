@@ -11,7 +11,39 @@
       <title>Red Hat, Inc. — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Fri, 04 Dec 2026 17:45:34 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:32:03 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-133516 · 6.3 MEDIUM — Openshift-clients: openshift-clients: oc rsync pod-to-local copy can write outside the intended local destination directory</title>
+      <link>https://vulnogram.org/CVE-2026-133516</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133516</guid>
+      <description>A flaw was found in the OpenShift oc client. When using oc rsync to copy files from a pod to a local directory, the tar-based fallback extraction path does not properly ensure that archive entries remain confined to the requested destination director…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 04 Dec 2026 22:19:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-115521 · 5.5 MEDIUM — Github.com/containers/crun: crun: malicious image can bind-mount an arbitrary host directory into a container across checkpoint/restore</title>
+      <link>https://vulnogram.org/CVE-2026-115521</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115521</guid>
+      <description>A flaw was found in crun. When configuring container storage, crun&apos;s fallback remount mechanism can resolve paths inside the container&apos;s environment after changing the root directory. A malicious container image or volume configuration can redirect r…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 04 Dec 2026 19:59:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-115520 · 7.9 HIGH — Github.com/containers/crun: crun: container image can bypass the read-only rootfs remount via a volume over /proc/1</title>
+      <link>https://vulnogram.org/CVE-2026-115520</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115520</guid>
+      <description>A flaw was found in crun. This vulnerability allows an attacker to achieve privilege escalation by supplying a malicious container image. During container checkpoint and restore operations, crun fails to properly sanitize mount destination paths when…</description>
+      <category>High</category>
+      <pubDate>Fri, 04 Dec 2026 19:15:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-92728 · 8.1 HIGH — Grub2: heap out-of-bounds write in grub2 dns response parsing due to reparse accumulation in recv_hook</title>
+      <link>https://vulnogram.org/CVE-2026-92728</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-92728</guid>
+      <description>A heap out-of-bounds write flaw was found in GRUB2&apos;s DNS response parser. In recv_hook() (grub-core/net/dns.c), the address array is allocated from the DNS answer count (ancount), but A/AAAA appends across CNAME-triggered reparses do not check that c…</description>
+      <category>High</category>
+      <pubDate>Fri, 04 Dec 2026 18:40:00 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-135109 · 7.5 HIGH 🌩️ — Samba: samba4: anonymous changepassworduser4 work stalls the rpc service</title>
       <link>https://vulnogram.org/CVE-2026-135109</link>
@@ -407,40 +439,6 @@
       <category>Medium</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 01 Dec 2026 11:49:20 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-140884 · 6.4 MEDIUM — Keycloak-services: keycloak-services: second review profile submission clears email edited marker</title>
-      <link>https://vulnogram.org/CVE-2026-140884</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140884</guid>
-      <description>A flaw was found in the first broker login flow of Keycloak, an identity and access management solution. The issue occurs when a user submits the Review profile page multiple times, which causes the system to lose track of whether the email address w…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 01 Dec 2026 09:37:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-115837 · 4.3 MEDIUM 🌩️ — Sequoia-openpgp: sequoia-openpgp: argon2 string-to-key parameters are not limited by standardpolicy</title>
-      <link>https://vulnogram.org/CVE-2026-115837</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115837</guid>
-      <description>A flaw was found in sequoia-openpgp. Argon2 string-to-key parameters supplied by the sender are used without a cost limit when a recipient decrypts a password-protected message or unlocks a password-protected secret key. A failed allocation returns a…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 01 Dec 2026 07:32:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-115838 · 5.3 MEDIUM 🌩️ — Sequoia-openpgp: sequoia-openpgp: ed25519 identity and other low-order public keys are accepted for signature verification</title>
-      <link>https://vulnogram.org/CVE-2026-115838</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115838</guid>
-      <description>A flaw was found in sequoia-openpgp. Ed25519 signature verification accepts the identity public key and other low-order public keys, on both native Ed25519 and legacy EdDSA. Under such a key, a signature can verify without the private key. Ordinary E…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 01 Dec 2026 07:31:59 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-121477 · 3.8 LOW — Openpgp-cert-d: following symbolic links when reading certificates enables information disclosure</title>
-      <link>https://vulnogram.org/CVE-2026-121477</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-121477</guid>
-      <description>A flaw was found in openpgp-cert-d. When reading a certificate, the component opens and reads the certificate file without verifying whether it is a symbolic link. In an environment where a certificate directory is shared between users, a local attac…</description>
-      <category>Low</category>
-      <pubDate>Tue, 01 Dec 2026 03:18:30 GMT</pubDate>
     </item>
   </channel>
 </rss>
