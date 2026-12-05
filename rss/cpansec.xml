@@ -11,7 +11,56 @@
       <title>CPAN Security Group — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Sat, 05 Dec 2026 17:52:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:44:13 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-134725 — Crypt::OpenPGP versions before 1.22 for Perl die on malformed messages in verify and decrypt instead of returning an error</title>
+      <link>https://vulnogram.org/CVE-2026-134725</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134725</guid>
+      <description>Crypt::OpenPGP versions before 1.22 for Perl die on malformed messages in verify and decrypt instead of returning an error. verify and decrypt, and handle which calls them, use packets from the message and from the decrypted content as the expected k…</description>
+      <pubDate>Sat, 05 Dec 2026 23:23:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-134729 — Crypt::OpenPGP versions before 1.22 for Perl accept a signature over text to which trailing whitespace has been added, as verify tries the hash with and without it</title>
+      <link>https://vulnogram.org/CVE-2026-134729</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134729</guid>
+      <description>Crypt::OpenPGP versions before 1.22 for Perl accept a signature over text to which trailing whitespace has been added, as verify tries the hash with and without it. For a text signature, verify hashes the data twice, with and without whitespace at th…</description>
+      <pubDate>Sat, 05 Dec 2026 23:16:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-134622 — Crypt::OpenPGP versions before 1.22 for Perl let a key with a colliding short key ID stand in for the intended key in encrypt and verify</title>
+      <link>https://vulnogram.org/CVE-2026-134622</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134622</guid>
+      <description>Crypt::OpenPGP versions before 1.22 for Perl let a key with a colliding short key ID stand in for the intended key in encrypt and verify. find_keyblock_by_keyid matches a key when the trailing bytes of its key ID equal the ID given, however short. ke…</description>
+      <pubDate>Sat, 05 Dec 2026 23:09:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-134728 — Crypt::OpenPGP versions before 1.22 for Perl use a subkey without checking its binding signature, so a signature by a subkey added to a key block verifies as the key&apos;s owner</title>
+      <link>https://vulnogram.org/CVE-2026-134728</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134728</guid>
+      <description>Crypt::OpenPGP versions before 1.22 for Perl use a subkey without checking its binding signature, so a signature by a subkey added to a key block verifies as the key&apos;s owner. A key block takes every subkey packet that follows its primary key as one o…</description>
+      <pubDate>Sat, 05 Dec 2026 23:05:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-134727 — Crypt::OpenPGP versions before 1.22 for Perl decrypt messages that carry no modification detection code, so changes an attacker makes to the ciphertext alter the plaintext undetected</title>
+      <link>https://vulnogram.org/CVE-2026-134727</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134727</guid>
+      <description>Crypt::OpenPGP versions before 1.22 for Perl decrypt messages that carry no modification detection code, so changes an attacker makes to the ciphertext alter the plaintext undetected. Whether the plaintext is checked against a modification detection…</description>
+      <pubDate>Sat, 05 Dec 2026 22:52:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-125429 — Crypt::OpenPGP versions before 1.22 for Perl accept any signature type as a document signature in verify</title>
+      <link>https://vulnogram.org/CVE-2026-125429</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-125429</guid>
+      <description>Crypt::OpenPGP versions before 1.22 for Perl accept any signature type as a document signature in verify. The signature packet&apos;s type is read only to decide whether the data is canonicalised as text and is never checked against the document signature…</description>
+      <pubDate>Sat, 05 Dec 2026 22:46:08 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-107442 — Crypt::OpenPGP versions before 1.22 for Perl allow memory exhaustion via unbounded inflation of compressed data packets in decompress</title>
+      <link>https://vulnogram.org/CVE-2026-107442</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-107442</guid>
+      <description>Crypt::OpenPGP versions before 1.22 for Perl allow memory exhaustion via unbounded inflation of compressed data packets in decompress. A compressed data packet is inflated in a single Compress::Zlib call with no limit on the output size, and the whol…</description>
+      <pubDate>Sat, 05 Dec 2026 22:40:50 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-129980 · 6.5 MEDIUM — Net::PublicSuffixList versions before 0.99_03 for Perl allow CPU and memory exhaustion via hosts with many labels in suffixes_in</title>
       <link>https://vulnogram.org/CVE-2026-129980</link>
@@ -388,69 +437,6 @@
       <category>High</category>
       <category>Network Exploitable</category>
       <pubDate>Fri, 20 Nov 2026 00:29:24 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-126819 · 7.5 HIGH 🌩️ — Convert::ASN1 versions before 0.37 for Perl allow memory exhaustion via zero-length BIT STRING content</title>
-      <link>https://vulnogram.org/CVE-2026-126819</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-126819</guid>
-      <description>Convert::ASN1 versions before 0.37 for Perl allow memory exhaustion via zero-length BIT STRING content. A BIT STRING with zero content octets passes -1 to substr as the length. Perl reads a negative length as an offset from the end of the string, so…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Fri, 20 Nov 2026 00:28:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-126682 · 7.5 HIGH 🌩️ — Convert::ASN1 versions before 0.37 for Perl allow CPU exhaustion via exponent-notation string in INTEGER encoding</title>
-      <link>https://vulnogram.org/CVE-2026-126682</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-126682</guid>
-      <description>Convert::ASN1 versions before 0.37 for Perl allow CPU exhaustion via exponent-notation string in INTEGER encoding. The encoder routes any value with abs &gt;= 2**31 to i2osp without validating that it is an integer. A string in exponent notation such as…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Fri, 20 Nov 2026 00:26:35 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-126576 · 7.5 HIGH 🌩️ — Convert::ASN1 versions before 0.37 for Perl allow CPU exhaustion via unchecked exponent length in binary REAL decoding</title>
-      <link>https://vulnogram.org/CVE-2026-126576</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-126576</guid>
-      <description>Convert::ASN1 versions before 0.37 for Perl allow CPU exhaustion via unchecked exponent length in binary REAL decoding. Binary REAL decoding never bounds-checks the exponent length against the available content. For a minimal one-byte binary REAL, th…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Fri, 20 Nov 2026 00:24:54 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-126568 · 7.5 HIGH 🌩️ — Convert::ASN1 versions before 0.37 for Perl allow memory exhaustion via unbounded MSG_PEEK buffer doubling in asn_recv</title>
-      <link>https://vulnogram.org/CVE-2026-126568</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-126568</guid>
-      <description>Convert::ASN1 versions before 0.37 for Perl allow memory exhaustion via unbounded MSG_PEEK buffer doubling in asn_recv. asn_recv peeks the socket in a loop, doubling the buffer size on each pass until a tag and length can be decoded. An inverted bool…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Fri, 20 Nov 2026 00:23:24 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-126540 · 7.5 HIGH 🌩️ — Convert::ASN1 versions before 0.37 for Perl allow CPU exhaustion via quadratic bigint loop in os2ip</title>
-      <link>https://vulnogram.org/CVE-2026-126540</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-126540</guid>
-      <description>Convert::ASN1 versions before 0.37 for Perl allow CPU exhaustion via quadratic bigint loop in os2ip. Every INTEGER or ENUMERATED longer than four content octets reaches os2ip, which iterates over each content octet with $result = ($result * 256) + $o…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Fri, 20 Nov 2026 00:22:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129892 · 9.8 CRITICAL 🌩️ — IO::Socket::SSL::PublicSuffix versions through 2.099 for Perl allow code injection via a fetched list line that closes the built-in data heredoc when update_self_from_url rewrites the module&apos;s source</title>
-      <link>https://vulnogram.org/CVE-2026-129892</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129892</guid>
-      <description>IO::Socket::SSL::PublicSuffix versions through 2.099 for Perl allow code injection via a fetched list line that closes the built-in data heredoc when update_self_from_url rewrites the module&apos;s source. The rewrite copies the module&apos;s source down to th…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 17 Nov 2026 23:39:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129891 · 7.5 HIGH 🌩️ — IO::Socket::SSL::PublicSuffix versions through 2.099 for Perl let an on-path attacker choose the installed public suffix list because update_self_from_url fetches it over cleartext HTTP with no integrity check</title>
-      <link>https://vulnogram.org/CVE-2026-129891</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129891</guid>
-      <description>IO::Socket::SSL::PublicSuffix versions through 2.099 for Perl let an on-path attacker choose the installed public suffix list because update_self_from_url fetches it over cleartext HTTP with no integrity check. Called with no argument, as the module&apos;…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 17 Nov 2026 23:39:01 GMT</pubDate>
     </item>
   </channel>
 </rss>
