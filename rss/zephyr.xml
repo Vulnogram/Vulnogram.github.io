@@ -11,7 +11,47 @@
       <title>Zephyr Project — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Sun, 06 Dec 2026 14:14:32 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 22:26:21 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-107470 · 6.5 MEDIUM — Out-of-bounds write in WINC1500 Wi-Fi offload driver via firmware-reported socket IDs on accept</title>
+      <link>https://vulnogram.org/CVE-2026-107470</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-107470</guid>
+      <description>The WINC1500 Wi-Fi offload driver (drivers/wifi/winc1500/wifi_winc1500.c) keeps per-socket state in w1500_data.socket_data[], sized by CONFIG_WIFI_WINC1500_OFFLOAD_MAX_SOCKETS (default 2). The socket event callback winc1500_socket_cb() and the accept…</description>
+      <category>Medium</category>
+      <pubDate>Sun, 06 Dec 2026 15:16:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-107469 · 7.2 HIGH — LwM2M client write handlers skip access checks for payload-supplied paths, allowing servers to write the Security object</title>
+      <link>https://vulnogram.org/CVE-2026-107469</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-107469</guid>
+      <description>The LwM2M client in subsys/net/lib/lwm2m enforces authorization in handle_request() only against the path in the CoAP request URI: the per-server access control list (CONFIG_LWM2M_ACCESS_CONTROL_ENABLE) and the LwM2M rule that a non-bootstrap server…</description>
+      <category>High</category>
+      <pubDate>Sun, 06 Dec 2026 15:16:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-93466 · 7.8 HIGH — Integer wraparound in bbram_read and bbram_write syscalls allows user threads to read and overwrite kernel memory below the BBRAM region</title>
+      <link>https://vulnogram.org/CVE-2026-93466</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-93466</guid>
+      <description>The BBRAM system call verifiers z_vrfy_bbram_read() and z_vrfy_bbram_write() in drivers/bbram/bbram_handlers.c validated the device object and the user buffer but never validated the caller-supplied offset and size. Range checking was left to the ind…</description>
+      <category>High</category>
+      <pubDate>Sun, 06 Dec 2026 15:16:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-107468 · 4.8 MEDIUM — Predictable TCP initial sequence numbers in Zephyr TCP stack due to undersized RFC 6528 hash buffer</title>
+      <link>https://vulnogram.org/CVE-2026-107468</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-107468</guid>
+      <description>The RFC 6528 initial sequence number (ISN) generator in the Zephyr TCP stack (subsys/net/ip/tcp.c, tcpv4_init_isn() / tcpv6_init_isn()) asked psa_hash_compute() for a SHA-256 digest into a 16-byte buffer and ignored the return status. SHA-256 needs 3…</description>
+      <category>Medium</category>
+      <pubDate>Sun, 06 Dec 2026 15:16:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-107467 · 6.3 MEDIUM — Out-of-bounds read in Bluetooth Mesh Firmware Distribution Server Receivers Get handler</title>
+      <link>https://vulnogram.org/CVE-2026-107467</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-107467</guid>
+      <description>The Bluetooth Mesh Firmware Distribution Server handles Receivers Get in handle_receivers_get() (subsys/bluetooth/mesh/dfd_srv.c). This handler limits the number of returned entries with MIN(cnt, srv-&gt;target_cnt - first), where first is the First Ind…</description>
+      <category>Medium</category>
+      <pubDate>Sun, 06 Dec 2026 15:16:26 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-86092 · 7 HIGH — Use-after-free in the I2S configure system call when a dynamically allocated memory slab is retained by the driver</title>
       <link>https://vulnogram.org/CVE-2026-86092</link>
@@ -371,46 +411,6 @@
       <description>tcp_pkt_linearize() in subsys/net/ip/tcp.c is used by th_get() whenever a received TCP header is not contiguous in a single net_buf. While pulling the header bytes out of the following fragments, the loop called net_buf_unref() on an emptied fragment…</description>
       <category>High</category>
       <pubDate>Wed, 18 Nov 2026 14:23:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-95822 · 3.3 LOW — Out-of-bounds read and kernel stack disclosure in the SOCKS5 client when the destination address family differs from the proxy address family</title>
-      <link>https://vulnogram.org/CVE-2026-95822</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-95822</guid>
-      <description>The SOCKS5 client in subsys/net/lib/socks/socks.c built the CONNECT request in socks5_tcp_connect() by choosing the SOCKS5 address type from the address family of the proxy (proxy-&gt;sa_family) while reading the bytes out of the destination address sup…</description>
-      <category>Low</category>
-      <pubDate>Tue, 17 Nov 2026 19:39:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-93673 · 4.8 MEDIUM — WebSocket client accepts a handshake without verifying the full Sec-WebSocket-Accept value</title>
-      <link>https://vulnogram.org/CVE-2026-93673</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-93673</guid>
-      <description>The Zephyr WebSocket client validates the server&apos;s handshake response in on_header_value() in subsys/net/lib/websocket/websocket.c. The comparison was performed as strncmp(at, str, length), where length is the length of the value the server sent rath…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 16 Nov 2026 21:19:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-93672 · 5.3 MEDIUM — NULL pointer dereference in the Bluetooth host ATT request lookup (bt_att_find_req_by_user_data)</title>
-      <link>https://vulnogram.org/CVE-2026-93672</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-93672</guid>
-      <description>bt_att_find_req_by_user_data() in subsys/bluetooth/host/att.c walks every ATT channel attached to a connection and dereferences chan-&gt;req-&gt;user_data without checking chan-&gt;req. An ATT channel with no client request in flight holds chan-&gt;req == NULL —…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 16 Nov 2026 21:19:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-93671 · 3.7 LOW — Out-of-bounds read logging a mismatched Sec-WebSocket-Accept header in the Zephyr websocket client</title>
-      <link>https://vulnogram.org/CVE-2026-93671</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-93671</guid>
-      <description>The websocket client&apos;s HTTP header callback on_header_value() in subsys/net/lib/websocket/websocket.c receives the Sec-WebSocket-Accept header value as a pointer/length pair from the HTTP parser. The referenced bytes live inside the application-suppl…</description>
-      <category>Low</category>
-      <pubDate>Mon, 16 Nov 2026 21:19:21 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-93670 · 3.5 LOW — Out-of-bounds write in the DesignWare I3C driver when the device address table is full</title>
-      <link>https://vulnogram.org/CVE-2026-93670</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-93670</guid>
-      <description>The Synopsys DesignWare I3C controller driver (drivers/i3c/i3c_dw.c) tracks free Device Address Table (DAT) slots with get_free_pos(), which signals an exhausted table by returning -1. The helper declared its return type as uint8_t, so the sentinel w…</description>
-      <category>Low</category>
-      <pubDate>Mon, 16 Nov 2026 21:19:19 GMT</pubDate>
     </item>
   </channel>
 </rss>
