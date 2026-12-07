@@ -11,7 +11,75 @@
       <title>Austin Hackers Anonymous — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Mon, 07 Dec 2026 04:10:32 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:43:42 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-133546 · 4.3 MEDIUM — Komodo Disabled User Can Perform Account Management via /auth</title>
+      <link>https://vulnogram.org/CVE-2026-133546</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133546</guid>
+      <description>Mogh Tech&apos;s Komodo v2.3.4 and earlier versions do not apply the enabled-user check to the account-management API (CWE-863). A user whose account is disabled, or not yet enabled, but who holds a valid login token can still create API keys, change thei…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 07 Dec 2026 12:37:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-133544 · 4.8 MEDIUM 🌩️ — Komodo No Server-Side Session or JWT Revocation</title>
+      <link>https://vulnogram.org/CVE-2026-133544</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133544</guid>
+      <description>Mogh Tech&apos;s Komodo v2.3.4 and earlier versions have no way to revoke an individual login token or session (CWE-613). Changing a user&apos;s password does not invalidate tokens that were already issued, so a stolen token remains usable until it expires, by…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Mon, 07 Dec 2026 12:37:04 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-133543 · 6.8 MEDIUM — Komodo Cleartext JWT Transport and One-Day Token Lifetime</title>
+      <link>https://vulnogram.org/CVE-2026-133543</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133543</guid>
+      <description>Mogh Tech&apos;s Komodo v2.3.4 and earlier versions send login tokens in cleartext (CWE-319) when Core is exposed over plain HTTP without a proxy that enforces HTTPS. Komodo does not enforce TLS at the Core level itself, and the shipped example configurat…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 07 Dec 2026 12:36:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-133542 · 6.1 MEDIUM 🌩️ — Komodo DOM-Based XSS via /login?backto= (Session Hijack)</title>
+      <link>https://vulnogram.org/CVE-2026-133542</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133542</guid>
+      <description>Mogh Tech&apos;s Komodo v2.3.4 and earlier versions contain a DOM-based cross-site scripting vulnerability on the login page (CWE-79). After login, the page redirects to a destination taken from the URL without checking it, so a crafted login link can run…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Mon, 07 Dec 2026 12:36:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-133541 · 8.8 HIGH — Komodo Git Branch Argument Injection</title>
+      <link>https://vulnogram.org/CVE-2026-133541</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133541</guid>
+      <description>Mogh Tech&apos;s Komodo v2.3.4 and earlier versions do not properly validate the branch name passed to git when cloning a Repo, Stack, or Build (CWE-88). A user who can set a malicious branch and execute the clone can add git options to the command. That…</description>
+      <category>High</category>
+      <pubDate>Mon, 07 Dec 2026 12:36:10 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-133540 · 8.8 HIGH — Komodo Deployment docker run Shell Injection (multiple fields)</title>
+      <link>https://vulnogram.org/CVE-2026-133540</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133540</guid>
+      <description>Mogh Tech&apos;s Komodo v2.3.4 and earlier versions do not properly escape four user-supplied Deployment settings before placing them into a shell command that starts a container (CWE-78). The settings are the extra arguments, the command, the network nam…</description>
+      <category>High</category>
+      <pubDate>Mon, 07 Dec 2026 12:35:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-133539 · 9.8 CRITICAL 🌩️ — Komodo Periphery Unauthenticated HTTP RPC</title>
+      <link>https://vulnogram.org/CVE-2026-133539</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133539</guid>
+      <description>Mogh Tech’s Komodo Periphery v1.19.5 does not require authentication on its HTTP JSON-RPC endpoint when no passkeys are configured, which is the shipped default (CWE-306). An unauthenticated remote attacker can run arbitrary commands as root inside P…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
+      <pubDate>Mon, 07 Dec 2026 12:35:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-133538 · 9.8 CRITICAL 🌩️ — Komodo Default/Placeholder KOMODO_JWT_SECRET Token Forgery</title>
+      <link>https://vulnogram.org/CVE-2026-133538</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133538</guid>
+      <description>Mogh Tech&apos;s Komodo, versions 1.13.0 through 2.3.4, ships with a published default value for the secret used to sign login tokens (CWE-1392). If a deployment keeps that default, an unauthenticated attacker who knows the published value can create vali…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
+      <pubDate>Mon, 07 Dec 2026 12:35:19 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-105040 · 8.8 HIGH ☁️ — EnergizeLab Eilik User-ID Mass Assignment Account Takeover</title>
       <link>https://vulnogram.org/CVE-2026-105040</link>
@@ -365,55 +433,6 @@
       <category>Critical</category>
       <category>Network Exploitable</category>
       <pubDate>Thu, 01 Feb 2024 18:28:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2023-4504 · 7 HIGH — OpenPrinting CUPS/libppd Postscript Parsing Heap Overflow</title>
-      <link>https://vulnogram.org/CVE-2023-4504</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2023-4504</guid>
-      <description>Due to failure in validating the length provided by an attacker-crafted PPD PostScript document, CUPS and libppd are susceptible to a heap-based buffer overflow and possibly code execution. This issue has been fixed in CUPS version 2.4.7, released in…</description>
-      <category>High</category>
-      <pubDate>Thu, 21 Sep 2023 22:47:41 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2023-2906 — Wireshark CP2179 divide by zero</title>
-      <link>https://vulnogram.org/CVE-2023-2906</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2023-2906</guid>
-      <description>Due to a failure in validating the length provided by an attacker-crafted CP2179 packet, Wireshark versions 2.0.0 through 4.0.7 is susceptible to a divide by zero allowing for a denial of service attack.</description>
-      <pubDate>Fri, 25 Aug 2023 20:41:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2023-2905 — Cesanta Mongoose MQTT Message Parsing Heap Overflow</title>
-      <link>https://vulnogram.org/CVE-2023-2905</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2023-2905</guid>
-      <description>Due to a failure in validating the length of a provided MQTT_CMD_PUBLISH parsed message with a variable length header, Cesanta Mongoose, an embeddable web server, version 7.10 is susceptible to a heap-based buffer overflow vulnerability in the defaul…</description>
-      <pubDate>Wed, 09 Aug 2023 04:46:14 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2023-0667 · 6.5 MEDIUM 🌩️ — Wireshark MSMMS parsing buffer overflow</title>
-      <link>https://vulnogram.org/CVE-2023-0667</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2023-0667</guid>
-      <description>Due to failure in validating the length provided by an attacker-crafted MSMMS packet, Wireshark version 4.0.5 and prior, in an unusual configuration, is susceptible to a heap-based buffer overflow, and possibly code execution in the context of the pr…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 07 Jun 2023 02:38:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2023-0668 · 6.5 MEDIUM 🌩️ — Wireshark IEEE-C37.118 parsing buffer overflow</title>
-      <link>https://vulnogram.org/CVE-2023-0668</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2023-0668</guid>
-      <description>Due to failure in validating the length provided by an attacker-crafted IEEE-C37.118 packet, Wireshark version 4.0.5 and prior, by default, is susceptible to a heap-based buffer overflow, and possibly code execution in the context of the process runn…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 07 Jun 2023 02:32:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2023-0666 · 6.5 MEDIUM 🌩️ — Wireshark RTPS Parsing Buffer Overflow</title>
-      <link>https://vulnogram.org/CVE-2023-0666</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2023-0666</guid>
-      <description>Due to failure in validating the length provided by an attacker-crafted RTPS packet, Wireshark version 4.0.5 and prior, by default, is susceptible to a heap-based buffer overflow, and possibly code execution in the context of the process running Wire…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 07 Jun 2023 02:25:27 GMT</pubDate>
     </item>
   </channel>
 </rss>

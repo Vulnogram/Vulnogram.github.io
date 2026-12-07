@@ -11,7 +11,60 @@
       <title>Computer Incident Response Center Luxembourg (CIRCL) — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Mon, 07 Dec 2026 04:10:30 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:43:43 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-146630 · 6.9 MEDIUM 🌩️ — Pandora: unthrottled credential checks on the admin login form and /api/get_token allow online password guessing and username enumeration</title>
+      <link>https://vulnogram.org/CVE-2026-146630</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146630</guid>
+      <description>Pandora exposes two unauthenticated credential-checking paths in its web interface: the admin login form handled by POST /admin (website/web/__init__.py) and the token endpoint GET /api/get_token (website/web/generic_api.py). Both validate credential…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Mon, 07 Dec 2026 13:58:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146443 · 6.9 MEDIUM 🌩️ — Lookyloo CapturePrivate Admin API Endpoint Missing Authorization Enables Unauthenticated Private-Capture Seed Disclosure and Index Manipulation</title>
+      <link>https://vulnogram.org/CVE-2026-146443</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146443</guid>
+      <description>The Lookyloo web API endpoint POST /admin/{capture_uuid}/private (class CapturePrivate in website/web/genericapi.py) is missing the method_decorators = [api_auth_check] authorization guard that protects all sibling admin routes on the same /admin/ ca…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Mon, 07 Dec 2026 07:28:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146441 · 8.3 HIGH — Lookyloo Server-Side Request Forgery via Unrestricted Remote Lookyloo Push Endpoint</title>
+      <link>https://vulnogram.org/CVE-2026-146441</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146441</guid>
+      <description>A Server-Side Request Forgery (SSRF) vulnerability exists in Lookyloo&apos;s web interface in the web_lookyloo_push_view route handler (website/web/__init__.py), accessible via POST to /tree/{tree_uuid}/lookyloo_push. The route accepts a user-supplied rem…</description>
+      <category>High</category>
+      <pubDate>Mon, 07 Dec 2026 07:20:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146439 · 6.9 MEDIUM 🌩️ — Missing Authorization in Pandora Task Routes Allows Unauthenticated Access to Observables and Extracted File Information</title>
+      <link>https://vulnogram.org/CVE-2026-146439</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146439</guid>
+      <description>Pandora&apos;s web interface exposes two task-scoped routes, /observables/{task_id} and /extracted/{task_id}, that render sensitive analysis data without performing any authorization check. The html_observables handler renders every observable extracted f…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Mon, 07 Dec 2026 07:09:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146432 · 8.7 HIGH 🌩️ — Pandora Missing Authorization Checks Allow Unauthenticated Access to Submission Data via Task UUID</title>
+      <link>https://vulnogram.org/CVE-2026-146432</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146432</guid>
+      <description>Pandora&apos;s web application fails to enforce authorization checks on several routes that serve submission data. The api_task_download route in website/web/__init__.py does not verify that the requesting user holds the read_analysis permission before se…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Mon, 07 Dec 2026 07:01:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146430 · 9.2 CRITICAL 🌩️ — Lookyloo CapturePrivate endpoint re-issues access seeds for already-private captures without authorization</title>
+      <link>https://vulnogram.org/CVE-2026-146430</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146430</guid>
+      <description>The CapturePrivate resource in website/web/genericapi.py handles POST requests to make a capture private and return an access seed. Prior to this patch, the handler unconditionally called lookyloo.change_visibility(capture_uuid, visibility=&apos;private&apos;)…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
+      <pubDate>Mon, 07 Dec 2026 06:48:20 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-145249 · 5.1 MEDIUM 🌩️ — vulnerability-lookup API self-registration returns unconfirmed account API key enabling authentication bypass after email confirmation</title>
       <link>https://vulnogram.org/CVE-2026-145249</link>
@@ -373,54 +426,6 @@
       <description>flowintel contains an authorization flaw in its user deletion functionality. Organization-scoped administrators (org admins) are able to delete platform-level administrator accounts through both the browser-based admin interface and the REST API. The…</description>
       <category>High</category>
       <pubDate>Fri, 20 Nov 2026 14:39:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133847 · 8.4 HIGH — flowintel: Missing Authorization Check Allows Organization Admin to Edit Platform Admin Accounts via Browser Interface</title>
-      <link>https://vulnogram.org/CVE-2026-133847</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133847</guid>
-      <description>flowintel contains an authorization bypass in the browser-based admin user editing interface. The edit_user view in the admin panel verified that a non-platform-admin user could only edit accounts belonging to their own organization, but it did not v…</description>
-      <category>High</category>
-      <pubDate>Fri, 20 Nov 2026 14:38:50 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133846 · 5.3 MEDIUM — FlowIntel Missing Authorization Check Allows Unauthorized Revival of Completed Privileged Cases via Task Reopening</title>
-      <link>https://vulnogram.org/CVE-2026-133846</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133846</guid>
-      <description>FlowIntel contains an authorization bypass in its task management workflow. When a user reopens a completed task (by toggling its completion state or changing its status to a non-finished value) or creates a new task within a completed privileged cas…</description>
-      <category>Medium</category>
-      <pubDate>Fri, 20 Nov 2026 14:38:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133844 · 5.3 MEDIUM — FlowIntel Case Serialization Exposes Unauthorized Connector Metadata to Authenticated Users</title>
-      <link>https://vulnogram.org/CVE-2026-133844</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133844</guid>
-      <description>FlowIntel, a threat intelligence case management platform, contains an information disclosure vulnerability in its case serialization logic. When a case is rendered via the REST API or browser views, all connector instances associated with that case…</description>
-      <category>Medium</category>
-      <pubDate>Fri, 20 Nov 2026 14:38:14 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133843 · 5.3 MEDIUM — flowintel: Insecure Direct Object Reference in MISP Correlation Feature</title>
-      <link>https://vulnogram.org/CVE-2026-133843</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133843</guid>
-      <description>flowintel contains a vulnerability in the MISP correlation feature that allows unauthorized disclosure of case identifiers. The application failed to enforce proper access controls when generating correlation lists for MISP attributes. Specifically,…</description>
-      <category>Medium</category>
-      <pubDate>Fri, 20 Nov 2026 14:37:56 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133841 · 5.3 MEDIUM — FlowIntel Information Disclosure of Linked Private Case Metadata via Unfiltered Case Serialization</title>
-      <link>https://vulnogram.org/CVE-2026-133841</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133841</guid>
-      <description>FlowIntel contains an authorization bypass in its case serialization logic that allows an authenticated user to view metadata of private cases they do not have access to. When a case is linked to another case, the JSON representation of the source ca…</description>
-      <category>Medium</category>
-      <pubDate>Fri, 20 Nov 2026 14:37:27 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133840 · 5.3 MEDIUM — flowintel Missing Authorization Check Allows Unauthorized File-to-Note Conversion on Restricted Tasks</title>
-      <link>https://vulnogram.org/CVE-2026-133840</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133840</guid>
-      <description>flowintel contains an authorization bypass in the file-to-note conversion feature for case tasks. When a task is in a restricted workflow state (Requested, Rejected, or Request Review) within a privileged case, the conversion endpoint did not enforce…</description>
-      <category>Medium</category>
-      <pubDate>Fri, 20 Nov 2026 14:36:59 GMT</pubDate>
     </item>
   </channel>
 </rss>
