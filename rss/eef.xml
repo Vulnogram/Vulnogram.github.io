@@ -11,7 +11,33 @@
       <title>Erlang Ecosystem Foundation — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Mon, 07 Dec 2026 14:43:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:11:12 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-141127 · 5.9 MEDIUM — A bulk update in Ash that falls back from atomic to stream skips the read policies, updating and returning records the actor cannot read</title>
+      <link>https://vulnogram.org/CVE-2026-141127</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141127</guid>
+      <description>Incorrect Authorization vulnerability in ash-project ash allows an actor to update, and with return_records?: true to read, records that the read policies hide from them. When a bulk update on a query allows both the :atomic and the :stream strategy…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 03:22:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-140445 · 6.3 MEDIUM 🌩️ — AshAuthentication audit log brute_force_strategy never locks out TOTP, OTP and recovery code attempts</title>
+      <link>https://vulnogram.org/CVE-2026-140445</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140445</guid>
+      <description>Improper Restriction of Excessive Authentication Attempts vulnerability in team-alembic ash_authentication allows an attacker to guess TOTP codes, one-time passwords and recovery codes without limit. With brute_force_strategy {:audit_log, name}, the…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 02:25:52 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142372 · 9.1 CRITICAL 🌩️ — OAuth2 sign-in falls back to matching an account by its upsert identity when a user lookup returns nothing in AshAuthentication</title>
+      <link>https://vulnogram.org/CVE-2026-142372</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142372</guid>
+      <description>Authentication Bypass by Primary Weakness vulnerability in team-alembic ash_authentication allows an attacker who controls an identity provider account to be signed in as another local user. AshAuthentication.Strategy.OAuth2.UserResolver.resolve/3 de…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 02:24:04 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-141260 · 7.7 HIGH 🌩️ — Hex runs commands from a server-supplied URL when opening the browser on Windows</title>
       <link>https://vulnogram.org/CVE-2026-141260</link>
@@ -398,30 +424,6 @@
       <description>ExAws.S3.Utils.build_lifecycle_rule/1 in ex_aws_s3 interpolates caller-supplied lifecycle rule fields (the rule id, filter prefix, tag key and value, storage class, and noncurrent-version count) directly into the PutBucketLifecycleConfiguration XML b…</description>
       <category>High</category>
       <pubDate>Tue, 24 Nov 2026 14:14:58 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-131902 · 5.9 MEDIUM — XML injection via unescaped VersionId in ExAws.S3.delete_multiple_objects/3</title>
-      <link>https://vulnogram.org/CVE-2026-131902</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-131902</guid>
-      <description>XML Injection vulnerability in ex-aws ex_aws_s3 allows an attacker who controls an object version id passed to ExAws.S3.delete_multiple_objects/3 to add objects to the batch delete. delete_multiple_objects/3 in lib/ex_aws/s3.ex builds the &lt;Delete&gt; re…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 24 Nov 2026 14:13:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-63582 · 5.8 MEDIUM — S3 bucket name controls the host of presigned URLs in ex_aws_s3</title>
-      <link>https://vulnogram.org/CVE-2026-63582</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-63582</guid>
-      <description>Externally Controlled Reference to a Resource in Another Sphere vulnerability in ex-aws ex_aws_s3 allows an attacker who controls an S3 bucket name to make presigned URLs and presigned POST forms point at a host of their choice. With virtual_host: tr…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 24 Nov 2026 14:13:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-63585 · 4.8 MEDIUM — ExAws.S3 ACL grantee injection via unescaped grant headers in format_grant_header/1</title>
-      <link>https://vulnogram.org/CVE-2026-63585</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-63585</guid>
-      <description>ExAws.S3 constructs S3 ACL grant headers (such as x-amz-grant-read and x-amz-grant-full-control) in format_grant_header/1 by interpolating grantee identifiers into a quoted, comma-separated list without escaping. Grantee email and id values are wrapp…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 24 Nov 2026 14:13:11 GMT</pubDate>
     </item>
   </channel>
 </rss>
