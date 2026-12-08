@@ -11,7 +11,321 @@
       <title>Computer Incident Response Center Luxembourg (CIRCL) — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Tue, 08 Dec 2026 04:11:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:18:35 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-147348 · 5.3 MEDIUM — MISP freetext import authorization bypass via client-controlled sharing group and object references</title>
+      <link>https://vulnogram.org/CVE-2026-147348</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147348</guid>
+      <description>MISP&apos;s freetext import feature accepts user-supplied attribute rows that include access-control-relevant fields such as sharing group and object references. Prior to the fix, the application trusted these client-supplied values without server-side va…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 13:43:05 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147345 · 5.3 MEDIUM — MISP sharing group authorization bypass allows writing objects, analyst data and collections to unauthorized sharing groups</title>
+      <link>https://vulnogram.org/CVE-2026-147345</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147345</guid>
+      <description>MISP did not consistently enforce sharing group membership when storing objects, analyst data and collections. The sharing group authorization check was applied to an object&apos;s flat fields, but a nested Object block supplied alongside it was persisted…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 13:40:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147344 · 4.8 MEDIUM — MISP stored cross-site scripting via popover content in feed preview and correlation views</title>
+      <link>https://vulnogram.org/CVE-2026-147344</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147344</guid>
+      <description>MISP is vulnerable to stored cross-site scripting in the web interface&apos;s hover popover content. Popover content is rendered as HTML by the client-side script, but user-controlled values displayed in these popovers were escaped only once, so markup co…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 13:30:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147343 · 6.9 MEDIUM 🌩️ — MISP Unbounded Input Storage via Anonymous Failed Login and Self-Registration Endpoints</title>
+      <link>https://vulnogram.org/CVE-2026-147343</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147343</guid>
+      <description>MISP&apos;s anonymous endpoints for failed login attempts and self-registration stored user-supplied data without adequate bounds checking. Failed login attempts wrote the submitted username into the log title without length validation, allowing whitespac…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 13:21:33 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147324 · 5.3 MEDIUM — MISP authorisation bypass allowing cross-organisation record modification via digit-led UUID identifier confusion</title>
+      <link>https://vulnogram.org/CVE-2026-147324</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147324</guid>
+      <description>In affected versions, several actions that identify an event or attribute by its UUID authorised the request against the record named by that UUID, but then reused the raw caller-supplied reference in later database queries. The database engine impli…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 13:07:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147321 · 5.3 MEDIUM — MISP: external authentication key, TOTP seed and OIDC refresh token exposed in clear to organisation admins, API key holders and in audit/legacy logs</title>
+      <link>https://vulnogram.org/CVE-2026-147321</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147321</guid>
+      <description>MISP disclosed user credential material in clear to actors who should not see it. A user record carries an external authentication key (typically the SSO identity of that user), a TOTP seed and, for federated users, a stored OIDC refresh token. Befor…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 12:54:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147294 · 7.2 HIGH — MISP: user external authentication key exposed in clear to org admins, API keys and all log engines</title>
+      <link>https://vulnogram.org/CVE-2026-147294</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147294</guid>
+      <description>MISP deployments that use the CustomAuth external authentication front end store, per user, an external authentication key that the front end sends in order to log that user in. The value therefore behaves as a bearer credential for the account it be…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 12:49:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147266 · 5.3 MEDIUM — MISP exposes a user&apos;s external authentication key and other stored secrets to organisation administrators and writes them in clear text to the logs</title>
+      <link>https://vulnogram.org/CVE-2026-147266</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147266</guid>
+      <description>A user&apos;s external authentication key (typically the identifier used for external / single-sign-on authentication) was returned in clear text by the user view and by the administrative user view, add and edit endpoints to organisation administrators a…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 12:32:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147264 · 8.7 HIGH 🌩️ — MISP Denial of Service via Memory Safety Vulnerability in simdjson_plus JSON Decoder Fork</title>
+      <link>https://vulnogram.org/CVE-2026-147264</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147264</guid>
+      <description>MISP contains a denial of service vulnerability caused by a memory safety bug in the simdjson_plus JSON decoder (version 1.0.0) and the fork it derives from (JakubOnderka/simdjson_php). The decoder resolves object keys using a hand-written hash chain…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 12:22:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147170 · 9.4 CRITICAL — MISP Heap Buffer Overflow via simdjson PHP Extension Forks When Decoding Crafted JSON Request Bodies</title>
+      <link>https://vulnogram.org/CVE-2026-147170</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147170</guid>
+      <description>MISP decodes JSON request bodies using the simdjson PHP extension whenever a simdjson decoder function is present. The simdjson_plus build (1.0.0, shipped on stock misp-docker images) and the fork it derives from size an object&apos;s PHP table from simdj…</description>
+      <category>Critical</category>
+      <pubDate>Tue, 08 Dec 2026 10:54:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147168 · 5.3 MEDIUM — MISP Galaxy Cluster Relation Authorization Bypass Allows Cross-Organization Cluster Modification</title>
+      <link>https://vulnogram.org/CVE-2026-147168</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147168</guid>
+      <description>MISP contains an authorization bypass in the handling of galaxy cluster relations that allows an authenticated user with galaxy editor privileges to modify galaxy clusters belonging to other organisations. When creating a galaxy cluster relation, the…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 10:41:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147023 · 5.3 MEDIUM 🌩️ — MISP state-changing administrative and feed actions reachable over HTTP GET enabling Cross-Site Request Forgery</title>
+      <link>https://vulnogram.org/CVE-2026-147023</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147023</guid>
+      <description>MISP exposed several state-changing operations as HTTP GET endpoints, leaving them vulnerable to Cross-Site Request Forgery. The affected operations included updating the object template and taxonomy libraries, starting and stopping the ZeroMQ publis…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 09:44:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147022 · 8.2 HIGH — MISP Galaxy Update Writes Bundled Clusters into Custom Galaxies of Matching Type</title>
+      <link>https://vulnogram.org/CVE-2026-147022</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147022</guid>
+      <description>MISP&apos;s bundled galaxy update mechanism identified target galaxies by type rather than by UUID. When a user with galaxy editor permissions created a custom galaxy using the same type as a bundled galaxy, the update would write bundled clusters into th…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 09:44:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147021 · 5.3 MEDIUM — MISP event import-module and module-result actions missing add-permission authorization check</title>
+      <link>https://vulnogram.org/CVE-2026-147021</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147021</guid>
+      <description>MISP is an open source platform for sharing threat intelligence. In affected versions the access-control configuration for the events controller marked the import-module and module-result-handling actions as open to every role and authentication key…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 09:44:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147020 · 4.8 MEDIUM — MISP ObjectsController get_row Reflected Cross-Site Scripting via Unescaped Script Context</title>
+      <link>https://vulnogram.org/CVE-2026-147020</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147020</guid>
+      <description>MISP contains a reflected cross-site scripting vulnerability in the object row retrieval endpoint. A user-supplied route parameter is embedded into an inline script block using only HTML escaping, which does not neutralize JavaScript-significant char…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 09:44:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147019 · 5.3 MEDIUM — MISP Galaxy cluster and galaxy edit authorization bypass allowing modification of unauthorized records</title>
+      <link>https://vulnogram.org/CVE-2026-147019</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147019</guid>
+      <description>MISP&apos;s galaxy cluster and galaxy edit endpoints authorized the record identified in the request URL but then saved the record named by the UUID supplied in the request body. The body UUID was resolved by the underlying model without any visibility or…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 09:44:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147018 · 8.6 HIGH — MISP Event Edit Authorization Bypass via Request Body UUID Mismatch</title>
+      <link>https://vulnogram.org/CVE-2026-147018</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147018</guid>
+      <description>MISP&apos;s REST API event editing endpoint performs authorization checks against the event identified in the URL path but uses the UUID from the request body to determine which event record to actually modify. This mismatch between the authorized object…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 09:43:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147017 · 9.2 CRITICAL 🌩️ — MISP Feed Update Could Bypass Protected Event Signature Validation</title>
+      <link>https://vulnogram.org/CVE-2026-147017</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147017</guid>
+      <description>MISP feed event fetching trusted the protection flag supplied by the incoming feed copy rather than the state of the locally stored event. When a feed delivered an event copy marked as unprotected, the signature check was skipped even if the correspo…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 09:43:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147016 · 5.1 MEDIUM 🌩️ — MISP event view filter builder reflected cross-site scripting via query-string array keys</title>
+      <link>https://vulnogram.org/CVE-2026-147016</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147016</guid>
+      <description>MISP&apos;s event view filter builder copies query-string filter parameters into the page, including their array keys. When filter parameters are supplied as arrays (for example searchFor[KEY]=value), the array keys are preserved through the escaping and…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 09:43:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147015 · 5.3 MEDIUM — MISP Bulk Galaxy Element Deletion Authorization Bypass Allows Unauthorised Cross-Organisation Deletion</title>
+      <link>https://vulnogram.org/CVE-2026-147015</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147015</guid>
+      <description>MISP&apos;s bulk galaxy element deletion functionality improperly enforces authorization when processing user-supplied selections. When a bulk deletion request contains a nested list of element identifiers, the application authorizes the request based on…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 09:43:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147014 · 5.3 MEDIUM — MISP attributes/removeTag Authorization Bypass Allows Cross-Organization Tag Removal</title>
+      <link>https://vulnogram.org/CVE-2026-147014</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147014</guid>
+      <description>The attributes/removeTag endpoint in MISP contains an authorization bypass that allows an authenticated user with tagger privileges to remove tags from attributes belonging to other organizations, including hidden attributes. The endpoint authorizes…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 09:43:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147013 · 5.3 MEDIUM — MISP Object Reference Information Disclosure via Unscoped Attribute ID Lookup in groupAttributesIntoObject</title>
+      <link>https://vulnogram.org/CVE-2026-147013</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147013</guid>
+      <description>MISP contains an authorization flaw in the object grouping workflow that allows an authenticated user with permission to modify one event to read attribute data belonging to other organizations or events on the same instance. When converting selected…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 09:42:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147012 · 7.1 HIGH — MISP organisation admins could view log values belonging to other organisations</title>
+      <link>https://vulnogram.org/CVE-2026-147012</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147012</guid>
+      <description>MISP contains an authorization weakness in its audit log and legacy log viewing functionality that allows organisation admins to view sensitive values belonging to other organisations. In a multi-organisation deployment, organisation admins are inten…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 09:42:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147011 · 7.1 HIGH — MISP Protected Events Accept Expired or Revoked OpenPGP Signatures</title>
+      <link>https://vulnogram.org/CVE-2026-147011</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147011</guid>
+      <description>MISP uses OpenPGP signatures to authenticate protected events and verify the identity of the submitting party. The underlying GnuPG verification path treated signatures produced by an expired key, by a key that has been revoked in OpenPGP, or by a si…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 09:42:10 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147010 · 6.9 MEDIUM 🌩️ — MISP protected event PGP signature omits whitespace, allowing undetected tampering by a relay</title>
+      <link>https://vulnogram.org/CVE-2026-147010</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147010</guid>
+      <description>MISP marks certain events as protected and signs them with PGP to provide integrity and authenticity. The legacy signature scheme signs the event data after removing all whitespace, so whitespace inside string values is not covered by the signature.…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 09:41:59 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147009 · 5.3 MEDIUM — MISP: galaxy cluster relation views and listings disclose target clusters the requesting user is not authorised to see</title>
+      <link>https://vulnogram.org/CVE-2026-147009</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147009</guid>
+      <description>MISP does not consistently apply the requesting user&apos;s access control to the cluster that a galaxy cluster relation points at. A relation between two clusters can be readable by a user who is not permitted to see the cluster the relation references.…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 09:41:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147008 · 5.1 MEDIUM — Stored Cross-Site Scripting via Galaxy Cluster Fork Preview in MISP</title>
+      <link>https://vulnogram.org/CVE-2026-147008</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147008</guid>
+      <description>MISP contains a stored cross-site scripting vulnerability in the galaxy cluster fork form. When a user forks a galaxy cluster, the fork preview page renders array-valued metadata fields belonging to the source cluster. The preview logic escaped the v…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 09:41:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147007 · 5.3 MEDIUM 🌩️ — MISP CSRF and Password-Confirmation Bypass via Unvalidated API Key Detection</title>
+      <link>https://vulnogram.org/CVE-2026-147007</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147007</guid>
+      <description>MISP contained a vulnerability where form security (CSRF protection) and current-password confirmation were waived based on request characteristics that an attacker could control, rather than on whether an API key had actually authenticated the reque…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 09:41:19 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147006 · 6.9 MEDIUM 🌩️ — MISP Anonymous CSP Report Endpoint Memory Amplification Leading to Denial of Service</title>
+      <link>https://vulnogram.org/CVE-2026-147006</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147006</guid>
+      <description>The servers/cspReport endpoint in MISP accepts Content Security Policy violation reports from unauthenticated clients. The endpoint decoded and pretty-printed the submitted JSON body before applying a 1 kB truncation to the logged output. A remote un…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 09:41:04 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147005 · 5.3 MEDIUM — MISP Module Results Could Attach Attributes and References to Objects of Other Events</title>
+      <link>https://vulnogram.org/CVE-2026-147005</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147005</guid>
+      <description>MISP&apos;s processing of module results data failed to validate that object identifiers supplied by the client or an enrichment module referred to an undeleted object belonging to the target event. An authenticated user with permission to submit module r…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 09:40:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147003 · 5.3 MEDIUM — MISP Sharing Group Authorization Bypass via Fractional ID and Unchecked Module Results</title>
+      <link>https://vulnogram.org/CVE-2026-147003</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147003</guid>
+      <description>MISP contains an authorization vulnerability in its sharing group access control. When a sharing group identifier is supplied as a fractional (floating-point) value in request data, the authorization cache is consulted using the truncated integer por…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 09:40:25 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147001 · 5.3 MEDIUM — MISP Sharing Group Authorization Bypass via Event Import</title>
+      <link>https://vulnogram.org/CVE-2026-147001</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147001</guid>
+      <description>MISP contains an authorization weakness in the check applied when an existing sharing group is updated. The check verified only that the acting user belonged to the organization that owns the sharing group, without requiring the dedicated sharing-gro…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 09:40:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147000 · 5.3 MEDIUM — MISP Read-Only API Key Can Modify Account Recovery Fields</title>
+      <link>https://vulnogram.org/CVE-2026-147000</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147000</guid>
+      <description>MISP is an open-source threat intelligence platform. A vulnerability exists where a read-only API key is not restricted from modifying account recovery fields, specifically the email address, GPG public key, and S/MIME certificate. These fields contr…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 09:40:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146999 · 5.3 MEDIUM — MISP Tag Restriction Bypass Allows Attaching Organization-Restricted Tags via Direct ID Submission</title>
+      <link>https://vulnogram.org/CVE-2026-146999</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146999</guid>
+      <description>MISP contained an authorization bypass in its tag attachment mechanism for attributes. When tags were attached to attributes by numeric ID (through tag_ids, an AttributeTag list, or a Tag.id field in request data), the organization-level tag restrict…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 09:39:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146998 · 10 CRITICAL 🌩️ — MISP Unauthenticated Memory Corruption via simdjson_plus JSON Encoder Buffer Overflow</title>
+      <link>https://vulnogram.org/CVE-2026-146998</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146998</guid>
+      <description>MISP delegates JSON encoding to the simdjson_plus PHP extension (version 1.0.0) when it is installed. That extension&apos;s encoder contains a buffer overflow: it writes past its allocated buffer when encoding certain double-precision floating-point value…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 09:39:33 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146997 · 5.1 MEDIUM — MISP Server-Side Request Forgery via Sync Server and Webhook URLs</title>
+      <link>https://vulnogram.org/CVE-2026-146997</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146997</guid>
+      <description>MISP contains a server-side request forgery weakness in how it handles administrator-supplied outbound request destinations for server synchronization and workflow webhooks. Outbound requests are built from these destinations without sufficiently con…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 09:39:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146996 · 9.4 CRITICAL — MISP SQL Injection via JSON-decoded objects interpreted as raw SQL fragments in bulk edit and tag endpoints</title>
+      <link>https://vulnogram.org/CVE-2026-146996</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146996</guid>
+      <description>MISP contains a SQL injection vulnerability affecting several endpoints that accept JSON-encoded lists of identifiers. When JSON input is decoded without the associative flag, it produces PHP objects rather than arrays. If an attacker supplies a JSON…</description>
+      <category>Critical</category>
+      <pubDate>Tue, 08 Dec 2026 09:38:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146939 · 6.9 MEDIUM 🌩️ — MISP objectTemplates/update and taxonomies/update perform state-changing library updates over GET, enabling CSRF</title>
+      <link>https://vulnogram.org/CVE-2026-146939</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146939</guid>
+      <description>The MISP web application exposes controller endpoints that perform state-changing library update operations. Before this patch, the objectTemplates/update and taxonomies/update endpoints executed their update logic in response to HTTP GET requests. P…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 08:48:23 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-146818 · 5.3 MEDIUM — MISP Galaxy Update Misattributes Bundled Clusters to Custom Galaxies Sharing a Bundled Type</title>
       <link>https://vulnogram.org/CVE-2026-146818</link>
@@ -114,319 +428,6 @@
       <description>Flowintel contains a Server-Side Request Forgery (SSRF) vulnerability in its HedgeDoc case-notes integration. When a user with editor or administrator privileges associates a HedgeDoc URL with a case, the application later issues a server-side HTTP G…</description>
       <category>Medium</category>
       <pubDate>Fri, 27 Nov 2026 11:04:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-137826 · 6.9 MEDIUM 🌩️ — Lookyloo: Unrestricted Remote Instance Pull Allows Anonymous SSRF to Internal Lookyloo Instances</title>
-      <link>https://vulnogram.org/CVE-2026-137826</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-137826</guid>
-      <description>Lookyloo is a web-based malware analysis and sandboxing platform. The pull-from-remote-instance feature allows a user to request a previously captured sample from another Lookyloo instance by specifying the target instance&apos;s URL and a capture UUID. P…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Fri, 27 Nov 2026 10:22:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-137594 · 5.3 MEDIUM — MISP: Sync user authorization bypass allows modification of locally-created sharing group membership</title>
-      <link>https://vulnogram.org/CVE-2026-137594</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-137594</guid>
-      <description>MISP contains an authorization flaw in the SharingGroup model&apos;s checkIfAuthorisedExtend method. The method grants sync users (those with the perm_sync role) an exemption from the extend flag requirement when modifying sharing group membership. Howeve…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 26 Nov 2026 13:16:24 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135617 · 6.9 MEDIUM 🌩️ — Lookyloo Inconsistent Authorization Enforcement for Private Captures Allows Unauthorized Data Access</title>
-      <link>https://vulnogram.org/CVE-2026-135617</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135617</guid>
-      <description>Lookyloo is a web-based URL capture and analysis platform. Prior to the fix, the authorization mechanism for private captures (seed-based access control) was not consistently enforced at the data access layer. The capture_cache method and numerous in…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 23 Nov 2026 20:34:44 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135301 · 5.1 MEDIUM — Stored Cross-Site Scripting (XSS) in AIL Framework Dashboard Object Tooltips via Unescaped GID in Inline Event Handlers</title>
-      <link>https://vulnogram.org/CVE-2026-135301</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135301</guid>
-      <description>The AIL Framework web application contains a stored cross-site scripting (XSS) vulnerability in its dashboard templates. In the home dashboard (dashboard.html), the hunter trackers dashboard (trackers_dashboard.html), and the objects dashboard (objs_…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 16:36:56 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135262 · 6.2 MEDIUM — MISP Pivot Explorer DOM-Based Cross-Site Scripting via Unsanitized Attribute Data Rendering</title>
-      <link>https://vulnogram.org/CVE-2026-135262</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135262</guid>
-      <description>MISP contains a DOM-based cross-site scripting (XSS) vulnerability in the Pivot Explorer component. The bundled pivotick visualization library (version 1.2.0) rendered all string values it received as HTML markup rather than as plain text. As a resul…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 15:46:15 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135261 · 6.9 MEDIUM 🌩️ — MISP Login and OTP Lockout Bypass via Unicode Case-Folding and NUL-Byte Password Enumeration</title>
-      <link>https://vulnogram.org/CVE-2026-135261</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135261</guid>
-      <description>MISP&apos;s brute-force lockout mechanism for login and one-time-password (OTP) authentication is susceptible to bypass through Unicode case-folding inconsistencies and input handling flaws. - Email addresses containing non-ASCII capital letters are not c…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 23 Nov 2026 15:45:55 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135260 · 6.9 MEDIUM 🌩️ — MISP Login and OTP Lockout Bypass via Unicode Case Folding and NUL-Byte Password Enumeration</title>
-      <link>https://vulnogram.org/CVE-2026-135260</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135260</guid>
-      <description>MISP contains multiple flaws in its login and one-time-password (OTP) brute-force lockout mechanism that collectively weaken authentication protection. - Lockout counter bypass: the lockout stored and matched usernames using a single-byte case-fold f…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 23 Nov 2026 15:45:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135259 · 5.3 MEDIUM — MISP Auth Key Creation Type Confusion Allows Unauthorized Key for Adjacent User</title>
-      <link>https://vulnogram.org/CVE-2026-135259</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135259</guid>
-      <description>MISP contains a type confusion vulnerability in the authentication key creation endpoint. When a user submits a floating-point value as the target user identifier, the authorization check truncates the value to an integer (matching the attacker&apos;s own…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 15:45:27 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135258 · 7.1 HIGH — MISP Cross-Tenant Attribute Modification via Object Revision and Attachment Path Traversal</title>
-      <link>https://vulnogram.org/CVE-2026-135258</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135258</guid>
-      <description>MISP contains multiple related authorization and input-validation flaws in its object editing and attachment handling workflows. - A user with permission to edit their own object could inject a foreign attribute identifier into the object revision fo…</description>
-      <category>High</category>
-      <pubDate>Mon, 23 Nov 2026 15:45:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135257 · 5.3 MEDIUM — MISP Zeek/Bro Intelligence Export Line Injection via HTML Entity Decoding</title>
-      <link>https://vulnogram.org/CVE-2026-135257</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135257</guid>
-      <description>MISP contains an improper output sanitization vulnerability in the Zeek (Bro) intelligence export functionality. The export module constructs tab-separated lines for downstream Zeek/Bro intelligence feeds. The sanitization routine was intended to str…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 15:44:44 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135256 · 7.1 HIGH — MISP Warninglist ReDoS via Unbounded Regex Backtracking</title>
-      <link>https://vulnogram.org/CVE-2026-135256</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135256</guid>
-      <description>MISP contains a Regular Expression Denial of Service (ReDoS) vulnerability in its Warninglist feature. Warninglist entries of type &quot;regex&quot; are evaluated against attribute values without any backtracking limit. An authenticated user with permission to…</description>
-      <category>High</category>
-      <pubDate>Mon, 23 Nov 2026 15:44:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135254 · 5.1 MEDIUM 🌩️ — MISP Cross-Site Request Forgery in Correlation Cache and Occurrence Regeneration</title>
-      <link>https://vulnogram.org/CVE-2026-135254</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135254</guid>
-      <description>MISP is vulnerable to Cross-Site Request Forgery (CSRF) in its correlation management functionality. The top-correlation cache regeneration and occurrence count regeneration actions were accessible via bodyless GET requests and were triggered from th…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 23 Nov 2026 15:44:14 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135253 · 5.3 MEDIUM — MISP NIDS Rule Export Injection via Unescaped Attribute Values and Tags</title>
-      <link>https://vulnogram.org/CVE-2026-135253</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135253</guid>
-      <description>MISP&apos;s NIDS rule export functionality for Snort and Suricata formats does not properly escape user-controlled data before embedding it into generated rule text. Attribute values, tag names, and URL paths are inserted directly into rule options (msg,…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 15:43:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135252 · 7.1 HIGH — MISP SSRF via Unvalidated libcurl Redirect Following in Feed and Sync Requests</title>
-      <link>https://vulnogram.org/CVE-2026-135252</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135252</guid>
-      <description>MISP contains a Server-Side Request Forgery (SSRF) vulnerability in its feed and sync HTTP request handling. When the application uses libcurl as the HTTP transport, the CURLOPT_FOLLOWLOCATION option was enabled by default, causing the library to aut…</description>
-      <category>High</category>
-      <pubDate>Mon, 23 Nov 2026 15:43:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135250 · 7.1 HIGH — MISP: Denial of Service via Unbounded Image Decoding in Attachment Thumbnails and Event Graphs</title>
-      <link>https://vulnogram.org/CVE-2026-135250</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135250</guid>
-      <description>MISP contains a denial-of-service vulnerability in its image processing pipeline. When generating attachment thumbnails or rendering event graph preview images, the application decodes user-supplied image data using the GD library without first valid…</description>
-      <category>High</category>
-      <pubDate>Mon, 23 Nov 2026 15:43:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135249 · 8.7 HIGH 🌩️ — MISP Unauthenticated Decompression Bomb via Compressed Request Bodies</title>
-      <link>https://vulnogram.org/CVE-2026-135249</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135249</guid>
-      <description>MISP accepted compressed HTTP request bodies (gzip, brotli, zstd) and decompressed them before authentication was performed, with no limit on the size of the resulting decompressed data. An unauthenticated attacker could send a small compressed paylo…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 23 Nov 2026 15:42:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135248 · 5.1 MEDIUM 🌩️ — MISP Password Reset Link Host Header Injection Enables Phishing via Untrusted Base URL</title>
-      <link>https://vulnogram.org/CVE-2026-135248</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135248</guid>
-      <description>MISP contains a vulnerability in its password reset (forgot password) functionality where the base URL used to construct the reset link sent by email could be derived from the HTTP request&apos;s Host header rather than from an explicitly configured value…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 23 Nov 2026 15:42:34 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135247 · 6.3 MEDIUM 🌩️ — MISP LinOTPAuth Plugin: TLS Certificate Verification Disabled by Default When verifyssl Setting Is Missing</title>
-      <link>https://vulnogram.org/CVE-2026-135247</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135247</guid>
-      <description>MISP&apos;s LinOTPAuth plugin, used for one-time-password authentication against a LinOTP server, did not enforce TLS server certificate verification when the LinOTPAuth.verifyssl configuration option was not explicitly set. In a default or minimally conf…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 23 Nov 2026 15:42:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135245 · 5.3 MEDIUM — MISP LDAP Authentication Bypasses Disabled User Status on Login</title>
-      <link>https://vulnogram.org/CVE-2026-135245</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135245</guid>
-      <description>MISP&apos;s LDAP authentication components (LdapAuth plugin and Apache LDAP authentication) unconditionally re-enabled user accounts that had been disabled by an administrator. During the user provisioning or update step of an LDAP login, the disabled fla…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 15:41:50 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135244 · 6.9 MEDIUM 🌩️ — MISP: Client IP Spoofing via Unvalidated Forwarded Header Bypasses IP Restrictions and Brute-Force Protection</title>
-      <link>https://vulnogram.org/CVE-2026-135244</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135244</guid>
-      <description>MISP trusted client-supplied forwarded IP headers (such as X-Forwarded-For) without verifying that the request originated from a known proxy or that the value was a valid IP address. The configured header value was accepted as the authoritative clien…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 23 Nov 2026 15:41:34 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135243 · 5.3 MEDIUM — MISP: Insecure Direct Object Reference in Sighting Pull and Bulk Save</title>
-      <link>https://vulnogram.org/CVE-2026-135243</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135243</guid>
-      <description>MISP contains an authorization bypass vulnerability in the handling of sightings during server synchronization and bulk operations. The vulnerability allows a remote attacker with access to a synchronized MISP instance to pull sightings for events th…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 15:41:18 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135242 · 6.3 MEDIUM — MISP Sharing Group Blueprint Authorization Bypass Allows Roster Modification After Privilege Revocation</title>
-      <link>https://vulnogram.org/CVE-2026-135242</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135242</guid>
-      <description>MISP contains an authorization flaw in the Sharing Group Blueprint execution path. When a blueprint is executed, it rewrites the organisation roster of the associated sharing group. The check verifying that the blueprint&apos;s owning organisation still h…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 15:41:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135241 · 5.3 MEDIUM — MISP: Insufficient Authorization Check Allows Unauthorized Unpublishing of Galaxy Clusters</title>
-      <link>https://vulnogram.org/CVE-2026-135241</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135241</guid>
-      <description>MISP contains an authorization bypass vulnerability in the handling of Galaxy and Galaxy Cluster publish/unpublish operations. The application failed to enforce consistent permission checks when users attempted to unpublish a Galaxy or Galaxy Cluster…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 15:40:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135240 · 5.3 MEDIUM — MISP: Missing Authorization on Tag Attachment Endpoints Allows Attaching Restricted Tags by ID</title>
-      <link>https://vulnogram.org/CVE-2026-135240</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135240</guid>
-      <description>MISP contains an authorization bypass in its tag attachment functionality. The endpoints responsible for editing event tags, editing attribute tags, and adding tags to event reports accepted arbitrary tag IDs without verifying whether the authenticat…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 15:40:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135239 · 8.3 HIGH — MISP Authorization Bypass Allows Non-Privileged Users to Attribute Data to Arbitrary Organisations</title>
-      <link>https://vulnogram.org/CVE-2026-135239</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135239</guid>
-      <description>MISP contains an authorization flaw in the data capture and import paths for events, galaxies, galaxy clusters, analyst data, and sightings. A user who is neither a sync user nor a site admin could create or import records attributed to an organisati…</description>
-      <category>High</category>
-      <pubDate>Mon, 23 Nov 2026 15:40:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135238 · 4.8 MEDIUM — MISP Overmind Remote Event Preview: Insufficient Escaping of Remote UUID in Inline JavaScript Handler Enables Cross-Site Scripting</title>
-      <link>https://vulnogram.org/CVE-2026-135238</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135238</guid>
-      <description>MISP contains a cross-site scripting (XSS) vulnerability in the Overmind server preview&apos;s analyst data badge component. When rendering the analyst data link for a remote attribute, the remote server&apos;s UUID value was inserted into an inline JavaScript…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 15:39:53 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135237 · 6.2 MEDIUM — MISP DOM-based Cross-Site Scripting via Incomplete Quote Escaping in Event Report Element Templates</title>
-      <link>https://vulnogram.org/CVE-2026-135237</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135237</guid>
-      <description>MISP contains a DOM-based Cross-Site Scripting (XSS) vulnerability in the event report element rendering pipeline. The client-side sanitization function used to prepare values for doT templates only escaped ampersand, less-than, and greater-than char…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 15:39:34 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135236 · 6.2 MEDIUM — MISP Stored Cross-Site Scripting via Unescaped GPX and GeoJSON Attachment Text in Map Popups</title>
-      <link>https://vulnogram.org/CVE-2026-135236</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135236</guid>
-      <description>MISP contains a stored cross-site scripting (XSS) vulnerability in its map attachment rendering. When a GPX or GeoJSON file is uploaded as an attachment to a MISP event, the waypoint names (GPX) and property names and values (GeoJSON) are inserted in…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 15:39:25 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135235 · 4.8 MEDIUM — MISP Stored Cross-Site Scripting via Unescaped Object Reference Targets in Review Page</title>
-      <link>https://vulnogram.org/CVE-2026-135235</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135235</guid>
-      <description>MISP contains a stored cross-site script (XSS) vulnerability in the event review page used for merge, import, and enrichment workflows. Object references displayed on this page include the UUID, name, and meta-category of the referenced object. These…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 15:38:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135234 · 4.8 MEDIUM — MISP Cross-Site Scripting via Unescaped Remote UUIDs and IDs in Event Previews</title>
-      <link>https://vulnogram.org/CVE-2026-135234</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135234</guid>
-      <description>MISP contains a cross-site scripting (XSS) vulnerability in the feed and server event preview pages. When a remote MISP instance (configured as a feed source or connected server) supplies object or reference UUIDs and IDs containing special character…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 15:38:47 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135233 · 5.3 MEDIUM — MISP CLI User Edit and Disable Do Not Invalidate Existing Open Sessions</title>
-      <link>https://vulnogram.org/CVE-2026-135233</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135233</guid>
-      <description>MISP&apos;s interactive CLI shell, when used to edit or disable a user account, did not update the user record&apos;s modification timestamp. The application&apos;s session validation mechanism relies on this timestamp to detect that a user&apos;s record has changed and…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 15:38:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135232 · 5.3 MEDIUM — MISP Collections Expose Sharing Group Name to Users Outside the Group</title>
-      <link>https://vulnogram.org/CVE-2026-135232</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135232</guid>
-      <description>MISP Collections retained a sharing group reference (sharing_group_id) even when the collection&apos;s distribution level was below 4 (i.e., not restricted to a sharing group). As a result, the sharing group name and UUID were displayed in the collection…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 15:37:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135231 · 5.3 MEDIUM — MISP: Sync Users Can Bypass Organisation Authorization to Detach Galaxy Clusters from Other Organisations&apos; Events</title>
-      <link>https://vulnogram.org/CVE-2026-135231</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135231</guid>
-      <description>MISP contains an authorization bypass in the galaxy cluster detachment functionality. Users holding the sync role permission were incorrectly exempted from the tagger and organisation ownership checks when detaching galaxy clusters from events or att…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 15:37:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133855 · 5.3 MEDIUM — flowintel: Unauthorized Disclosure of Linked Case References in Case History</title>
-      <link>https://vulnogram.org/CVE-2026-133855</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133855</guid>
-      <description>flowintel contains an information disclosure vulnerability in its case history feature. When a user views the history of a case they are authorized to access, the history output includes references to other cases (linked, unlinked, or forked) without…</description>
-      <category>Medium</category>
-      <pubDate>Fri, 20 Nov 2026 14:44:59 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133854 · 7.1 HIGH — flowintel: Information Disclosure of Classification Usage via Missing Access Control</title>
-      <link>https://vulnogram.org/CVE-2026-133854</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133854</guid>
-      <description>flowintel contains a vulnerability in the case and task classification usage endpoints that allows authenticated users to view classification data associated with cases they do not have permission to access. The affected endpoints, which provide list…</description>
-      <category>High</category>
-      <pubDate>Fri, 20 Nov 2026 14:44:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133853 · 6 MEDIUM — FlowIntel Chatbot Shared MCP Session Allows Cross-User API Identity Confusion</title>
-      <link>https://vulnogram.org/CVE-2026-133853</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133853</guid>
-      <description>FlowIntel&apos;s chatbot component used a single shared MCP (Model Context Protocol) session and process-wide environment variable to pass per-user API credentials to a child process. Because the session and the ambient FLOWINTEL_API_KEY environment varia…</description>
-      <category>Medium</category>
-      <pubDate>Fri, 20 Nov 2026 14:44:31 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133852 · 5.3 MEDIUM — flowintel Privileged Case Task Approval Bypass via Missing User Context and Template Creation</title>
-      <link>https://vulnogram.org/CVE-2026-133852</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133852</guid>
-      <description>flowintel is a case management application that enforces an approval workflow for tasks in privileged cases. Tasks in such cases are required to start in a Requested status, meaning they must receive explicit approval before becoming active. A logic…</description>
-      <category>Medium</category>
-      <pubDate>Fri, 20 Nov 2026 14:40:25 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133851 · 5.3 MEDIUM — FlowIntel Alerting: Missing Private Case Authorization Check Allows Connector Owners to Access Revoked Case Data</title>
-      <link>https://vulnogram.org/CVE-2026-133851</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133851</guid>
-      <description>FlowIntel&apos;s alerting module contained an authorization bypass in the alert access control logic. When an alert was linked to a private case, the system relied solely on connector ownership (user or organization) to determine access, without verifying…</description>
-      <category>Medium</category>
-      <pubDate>Fri, 20 Nov 2026 14:40:10 GMT</pubDate>
     </item>
   </channel>
 </rss>

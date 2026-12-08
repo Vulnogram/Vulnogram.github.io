@@ -11,7 +11,157 @@
       <title>Ribose Limited — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Tue, 08 Dec 2026 04:11:13 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:18:35 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-146401 · 5.3 MEDIUM 🌩️ — RNP: crafted ECDH session key aborts decryption with an uncaught length error</title>
+      <link>https://vulnogram.org/CVE-2026-146401</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146401</guid>
+      <description>In `pgp::ecdh::unpad_pkcs7()` (`src/lib/crypto/ecdh_utils.cpp`), RNP takes the PKCS#7 padding length from the last octet of the session key unwrapped from an ECDH encrypted session key packet and subtracts it from the buffer length before checking it…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 11:06:56 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145535 · 5.3 MEDIUM 🌩️ — RNP: heap buffer overflow in ElGamal padding with the OpenSSL backend</title>
+      <link>https://vulnogram.org/CVE-2026-145535</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145535</guid>
+      <description>A heap-based buffer overflow exists in the ElGamal encryption of RNP when it is built with the OpenSSL backend. The function that builds the PKCS#1 v1.5 padding in `src/lib/crypto/elgamal_ossl.cpp` writes the key material into a buffer sized from the…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 11:06:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144706 · 5.3 MEDIUM 🌩️ — RNP: cleartext signatures with malformed dash-escaped lines are accepted</title>
+      <link>https://vulnogram.org/CVE-2026-144706</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144706</guid>
+      <description>When RNP processes the body of a cleartext signed message, `cleartext_process_line()` in `src/librepgp/stream-parse.cpp` only logs a line that begins with a dash and is neither dash-escaped nor the signature delimiter, although RFC 4880 and RFC 9580…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 11:06:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144705 · 3.7 LOW 🌩️ — RNP: missing check of the parsed signature material in signature validation</title>
+      <link>https://vulnogram.org/CVE-2026-144705</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144705</guid>
+      <description>The function `signature_validate()` in `src/lib/crypto/signatures.cpp` checks the result of parsing the signature material with a C `assert()` and then dereferences it. Release builds define `NDEBUG`, so the assertion is compiled out and no runtime c…</description>
+      <category>Low</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 11:06:52 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144704 · 3.7 LOW 🌩️ — RNP: out-of-bounds read in User Attribute photo parsing through an integer wrap on 32-bit builds</title>
+      <link>https://vulnogram.org/CVE-2026-144704</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144704</guid>
+      <description>The function `rnp::parse_photo_attribute()` in `src/lib/userid.cpp` walks the subpackets of a User Attribute and bounds-checks each with the expression `pos + sub_len &gt; uid.size()`, in which both operands have type `size_t`. On 32-bit builds the addi…</description>
+      <category>Low</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 11:06:51 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144703 · 2.5 LOW — RNP: secret key material in the OpenSSL backend and in SecureBytes released without being wiped</title>
+      <link>https://vulnogram.org/CVE-2026-144703</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144703</guid>
+      <description>The OpenSSL backend of RNP releases buffers that hold secret key material to the heap without clearing them: decrypted session keys, key-encryption keys, ECDH and KEM shared secrets and freshly generated private scalars are kept in ordinary `std::vec…</description>
+      <category>Low</category>
+      <pubDate>Tue, 08 Dec 2026 11:06:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144702 · 5.3 MEDIUM 🌩️ — RNP: back-signature requirement bypassed for subkeys without Key Flags</title>
+      <link>https://vulnogram.org/CVE-2026-144702</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144702</guid>
+      <description>RNP decides whether the binding signature of a subkey must carry a primary-key binding (back-)signature by reading the raw Key Flags subpacket of the subkey, which reads as zero when the subpacket is absent. The same code elsewhere falls back to the…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 11:06:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144698 · 5.3 MEDIUM 🌩️ — RNP: out-of-bounds read in the Base64 armor decoder through a signed character index</title>
+      <link>https://vulnogram.org/CVE-2026-144698</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144698</guid>
+      <description>The function `base64_read_padding()` in `src/librepgp/stream-armor.cpp` skips the whitespace that follows the Base64 padding by indexing the 256-entry `B64DEC` lookup table with a plain `char`. On the common toolchains, where `char` is signed, an inp…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 11:06:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144697 · 7.5 HIGH 🌩️ — RNP: unbounded decompression of Compressed Data packets (decompression bomb)</title>
+      <link>https://vulnogram.org/CVE-2026-144697</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144697</guid>
+      <description>The streaming decompressor `compressed_src_read()` in `src/librepgp/stream-parse.cpp` inflates Compressed Data packets (ZIP, ZLIB and BZIP2) without any limit on the total decompressed output or on the compression ratio. When RNP verifies or decrypts…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 11:06:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144696 · 2.5 LOW — RNP: further releases of unwiped secret key material in raw packets, composite keys and the G10 key store</title>
+      <link>https://vulnogram.org/CVE-2026-144696</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144696</guid>
+      <description>Three further paths in RNP free heap buffers that hold cleartext secret key material without wiping them, besides the ones fixed earlier. `RawPacket` keeps the bytes of a parsed or generated key packet in a plain `std::vector&lt;uint8_t&gt;` and releases t…</description>
+      <category>Low</category>
+      <pubDate>Tue, 08 Dec 2026 11:06:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144695 · 2.5 LOW — RNP: secret key material released to the heap without being wiped</title>
+      <link>https://vulnogram.org/CVE-2026-144695</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144695</guid>
+      <description>RNP frees heap buffers that hold cleartext secret key material without wiping them. The packet body type `pgp_packet_body_t` (`src/librepgp/stream-packet.h` and `stream-packet.cpp`) keeps its bytes in a plain `std::vector&lt;uint8_t&gt;` and wipes them in…</description>
+      <category>Low</category>
+      <pubDate>Tue, 08 Dec 2026 11:06:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144694 · 5.3 MEDIUM 🌩️ — RNP: unbounded recursion on nested EmbeddedSignature subpackets</title>
+      <link>https://vulnogram.org/CVE-2026-144694</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144694</guid>
+      <description>The OpenPGP signature parser of RNP does not limit the nesting depth of EmbeddedSignature subpackets (subpacket type 32). A signature of about 64 KiB can carry a chain of several thousand nested signatures, and parsing each embedded signature recurse…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 11:06:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144693 · 5.3 MEDIUM 🌩️ — RNP: unauthenticated AEAD chunk size drives the plaintext buffer allocation</title>
+      <link>https://vulnogram.org/CVE-2026-144693</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144693</guid>
+      <description>In development versions of RNP after 0.18.1, `encrypted_src_read_aead_part()` in `src/librepgp/stream-parse.cpp` sizes the plaintext buffer of an AEAD-encrypted packet from the chunk size octet of the unauthenticated packet header, and the resize zer…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 11:06:42 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144692 · 5.3 MEDIUM 🌩️ — RNP: out-of-bounds access on an empty decrypted session key</title>
+      <link>https://vulnogram.org/CVE-2026-144692</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144692</guid>
+      <description>In `encrypted_try_key()` in `src/librepgp/stream-parse.cpp`, RNP uses the session key decrypted from a Public-Key Encrypted Session Key packet without checking that the decrypted key is not empty. On the path that stores the algorithm identifier toge…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 11:06:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144691 · 5.3 MEDIUM 🌩️ — RNP: key validation honours revocation and binding signatures from unauthorised signers</title>
+      <link>https://vulnogram.org/CVE-2026-144691</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144691</guid>
+      <description>RNP derives the validity of a key, of its user IDs and of its subkeys from the signatures stored on the key (`src/lib/key.cpp`). When a key is revalidated, a key revocation, a certification revocation, or a subkey binding or subkey revocation counts…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 11:06:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144690 · 7.5 HIGH 🌩️ — RNP: CFB quick-check failure reported before the integrity check of an encrypted message</title>
+      <link>https://vulnogram.org/CVE-2026-144690</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144690</guid>
+      <description>When RNP decrypts a message whose session key is encrypted to a public key (a version 3 PKESK packet) and whose data uses the legacy CFB encryption with a Modification Detection Code, it compares the two quick-check bytes of the decrypted session key…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 11:06:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144689 · 7.5 HIGH 🌩️ — RNP: heap buffer overflow in DSA signature verification with the OpenSSL backend</title>
+      <link>https://vulnogram.org/CVE-2026-144689</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144689</guid>
+      <description>A heap-based buffer overflow exists in the DSA signature verification of RNP when it is built with the OpenSSL backend (`pgp::dsa::Key::verify()` in `src/lib/crypto/dsa_ossl.cpp`). The function encodes the signature values r and s into a heap buffer…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 11:06:38 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2025-13470 · 7.7 HIGH 🌩️ — RNP 0.18.0 Vulnerable PKESK session keys</title>
       <link>https://vulnogram.org/CVE-2025-13470</link>

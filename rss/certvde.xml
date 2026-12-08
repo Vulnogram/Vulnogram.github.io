@@ -11,7 +11,85 @@
       <title>CERT@VDE — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Tue, 08 Dec 2026 04:11:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:18:35 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-143944 · 9.8 CRITICAL 🌩️ — Missing authenticity verification of the root filesystem in HEOS (AIOS-6) firmware updates</title>
+      <link>https://vulnogram.org/CVE-2026-143944</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143944</guid>
+      <description>HEOS (AIOS-6) firmware before 3.139.175 does not verify the authenticity of the root filesystem contained in firmware update packages. An unauthenticated attacker with network access to the device can install a modified firmware package and execute a…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 11:16:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-137830 · 9.8 CRITICAL 🌩️ — Missing authentication of the firmware update interface in HEOS (AIOS-6) devices</title>
+      <link>https://vulnogram.org/CVE-2026-137830</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-137830</guid>
+      <description>HEOS (AIOS-6) firmware before 3.139.175 exposes a firmware update interface that does not require authentication. An unauthenticated attacker with network access to the device can upload a firmware package without any password, PIN, pairing step or o…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 11:16:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-113479 · 9.8 CRITICAL 🌩️ — Loose comparison of authentication hashes</title>
+      <link>https://vulnogram.org/CVE-2026-113479</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-113479</guid>
+      <description>The API compares an authentication hash using the loose equality operator instead of a strict, constant-time comparison. If the computed hash takes a specially formatted numeric-string form, which is not under the attacker&apos;s control, an unauthenticat…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 10:51:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-113478 · 6.5 MEDIUM 🌩️ — Use of predictable pseudo-random numbers for API TAN generation</title>
+      <link>https://vulnogram.org/CVE-2026-113478</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-113478</guid>
+      <description>The API generates authentication TAN values with mt_rand(), a non-cryptographic pseudo-random number generator, with a limited output range. An unauthenticated remote attacker who is able to reconstruct the generator state may predict TAN values and…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 10:51:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-113477 · 8.8 HIGH — Weak and recoverable storage of user passwords</title>
+      <link>https://vulnogram.org/CVE-2026-113477</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-113477</guid>
+      <description>The device database stores user passwords in a recoverable format encrypted with AES-128-ECB in addition to an unsalted single-round SHA-256 hash. A remote attacker with low privileges who obtains the database, e.g. via the database export or a devic…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 10:50:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-113476 · 9.1 CRITICAL 🌩️ — Sensitive API credentials transmitted without enforced HTTPS</title>
+      <link>https://vulnogram.org/CVE-2026-113476</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-113476</guid>
+      <description>The API accepts unencrypted HTTP connections and does not enforce HTTPS by default. An unauthenticated remote attacker in a man-in-the-middle position, e.g. via a mirror port of a network switch, can read and modify API traffic including authenticati…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 10:50:37 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-113475 · 5.3 MEDIUM — API credential exposed in a URL query string</title>
+      <link>https://vulnogram.org/CVE-2026-113475</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-113475</guid>
+      <description>The API transmits the authentication credential in the query string of HTTP GET requests, which is recorded in the web server log files. A remote attacker with low privileges can download these log files via the API and extract the credentials of oth…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 10:50:23 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-113474 · 5.3 MEDIUM — Unsalted MD5 password hash used as API credential</title>
+      <link>https://vulnogram.org/CVE-2026-113474</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-113474</guid>
+      <description>The API uses an unsalted MD5 hash of the user&apos;s password as authentication credential instead of the password itself. A remote attacker with low privileges can extract the hashes of other API users, e.g. from a database export, and reuse them to auth…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 10:49:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-113473 · 9.8 CRITICAL 🌩️ — Unauthenticated SQL injection in websocket session-token validation</title>
+      <link>https://vulnogram.org/CVE-2026-113473</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-113473</guid>
+      <description>An SQL injection in the session-token validation of the websocket control back ends allows an unauthenticated remote attacker to bypass the session check with a crafted session token and inject authorization data. This results in unauthorized access…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 10:49:37 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-60052 · 7.1 HIGH 🌩️ — CSRF in backend</title>
       <link>https://vulnogram.org/CVE-2026-60052</link>
@@ -362,83 +440,6 @@
       <description>A high privileged remote attacker can exploit an unauthenticated SQL Injection vulnerability in the getVpnData function due to improper neutralization of special elements in a SQL SELECT command. This can result in a total loss of confidentiality.</description>
       <category>Medium</category>
       <pubDate>Thu, 12 Nov 2026 07:41:47 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-18769 · 8.5 HIGH — Insufficient IOCTL access control allows local relocation of arbitrary physical memory</title>
-      <link>https://vulnogram.org/CVE-2026-18769</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-18769</guid>
-      <description>A local low privileged attacker can move arbitrary physical memory content via TcRouter.sys because of exposed IOCTL function calls resulting in a full compromise of the affected devices.</description>
-      <category>High</category>
-      <pubDate>Wed, 11 Nov 2026 08:20:24 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-18768 · 8.5 HIGH — Insufficient IOCTL access control allows local access to arbitrary physical memory</title>
-      <link>https://vulnogram.org/CVE-2026-18768</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-18768</guid>
-      <description>A local low privileged attacker can access arbitrary physical memory or define its mapping via TcRouter.sys because of exposed IOCTL function calls resulting in a full compromise of the affected devices.</description>
-      <category>High</category>
-      <pubDate>Wed, 11 Nov 2026 08:19:58 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-18767 · 8.5 HIGH — Insufficient IOCTL access control allows local access to I/O ports</title>
-      <link>https://vulnogram.org/CVE-2026-18767</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-18767</guid>
-      <description>A local low privileged attacker or process can access I/O ports via TcRouter.sys because of exposed IOCTL function calls resulting in a full compromise of the affected devices.</description>
-      <category>High</category>
-      <pubDate>Wed, 11 Nov 2026 08:19:35 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-60046 · 8.7 HIGH 🌩️ — DoS via password reset</title>
-      <link>https://vulnogram.org/CVE-2026-60046</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-60046</guid>
-      <description>An unauthenticated remote attacker can perform password resets for any user with known username and email without rate limiting. This can result in a total loss of availabilit since the password will be reseted.</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 10 Nov 2026 08:38:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-60045 · 6.9 MEDIUM — Arbitrary file upload</title>
-      <link>https://vulnogram.org/CVE-2026-60045</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-60045</guid>
-      <description>A high privileged remote attacker can upload arbitrary files to a guessable location. This can result in a loss of availability and might be chained with other vulnerabilities.</description>
-      <category>Medium</category>
-      <pubDate>Tue, 10 Nov 2026 08:38:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-60044 · 8.7 HIGH 🌩️ — Static backup password</title>
-      <link>https://vulnogram.org/CVE-2026-60044</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-60044</guid>
-      <description>The backups created by the application use a weak static password allowing an unauthenticated remote attacker to access their content. This can result in a total loss of confidentiality.</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 10 Nov 2026 08:37:50 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-60043 · 9.3 CRITICAL 🌩️ — XSS in backend</title>
-      <link>https://vulnogram.org/CVE-2026-60043</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-60043</guid>
-      <description>An unauthenticated remote attacker can perform a XSS attack on a logged in backend user allowing for execution of multiple critical system actions. This could allow an attacker to shutdown the server or restore an uploaded backup. This can result in…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 10 Nov 2026 08:37:34 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-60042 · 6.9 MEDIUM 🌩️ — Authentication bypass in com_check</title>
-      <link>https://vulnogram.org/CVE-2026-60042</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-60042</guid>
-      <description>An unauthenticated remote attacker can perform an authentication bypass on the com_check function, potentially triggering traffic on other systems and email alerts. This can result in some loss of availability due to higher system loads.</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 10 Nov 2026 08:37:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-60041 · 8.1 HIGH 🌩️ — CSRF in backend</title>
-      <link>https://vulnogram.org/CVE-2026-60041</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-60041</guid>
-      <description>An unauthenticated remote attacker can perform a CSRF attack on a logged in backend user allowing for execution of multiple critical system actions. This could allow an attacker to shutdown the server or restore an uploaded backup. This can result in…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 10 Nov 2026 08:36:51 GMT</pubDate>
     </item>
   </channel>
 </rss>
