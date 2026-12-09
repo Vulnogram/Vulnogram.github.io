@@ -11,12 +11,63 @@
       <title>Mozilla Corporation — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Tue, 08 Dec 2026 15:18:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:54:40 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-147717 — Denial-of-service via malformed S/MIME message</title>
+      <link>https://vulnogram.org/CVE-2026-147717</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147717</guid>
+      <description>Processing a malformed S/MIME message whose multipart/signed body contained no child parts caused a null pointer dereference in the MIME processing code, leading to an unexploitable crash without user interaction. This could have been used as a denia…</description>
+      <pubDate>Tue, 08 Dec 2026 19:43:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147707 — Content injection through a quoted VALUE parameter in calendar invitations</title>
+      <link>https://vulnogram.org/CVE-2026-147707</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147707</guid>
+      <description>A calendar invitation could use a quoted VALUE parameter to inject iCalendar content lines, which were written into the event when the user added it to a calendar. An event that showed no organizer or attendees could be saved with an organizer and at…</description>
+      <pubDate>Tue, 08 Dec 2026 19:23:05 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147706 · 4.3 MEDIUM 🌩️ — Responses to encrypted calendar invitations were sent unencrypted</title>
+      <link>https://vulnogram.org/CVE-2026-147706</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147706</guid>
+      <description>When the user responded to a calendar invitation received in an OpenPGP or S/MIME encrypted email, Thunderbird sent the response without encryption. The response contained details of the event, such as its title, description, location and time, expos…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 19:23:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147705 — Incorrect &quot;From &quot; escaping when writing messages to local mbox folders</title>
+      <link>https://vulnogram.org/CVE-2026-147705</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147705</guid>
+      <description>When Thunderbird wrote a message with LF line endings to a local mbox folder, for example during folder compaction, a body line beginning with &quot;From &quot; could be stored without escaping. After the folder was later reindexed, the rest of the message was…</description>
+      <pubDate>Tue, 08 Dec 2026 19:23:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147704 — S/MIME certificate e-mail addresses not covered by name constraints</title>
+      <link>https://vulnogram.org/CVE-2026-147704</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147704</guid>
+      <description>Thunderbird treated e-mail addresses in parts of an S/MIME certificate that name constraints do not cover as belonging to the certificate&apos;s owner. The holder of a name-constrained intermediate certificate could use this to make signed messages appear…</description>
+      <pubDate>Tue, 08 Dec 2026 19:23:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147703 — Sender spoofing through a bare carriage return in message headers</title>
+      <link>https://vulnogram.org/CVE-2026-147703</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147703</guid>
+      <description>Thunderbird treated a bare carriage return (CR) inside an email header as a line break. A sender could use this to hide a second From header inside another header. Thunderbird displayed that From in the message list and the message header, and used i…</description>
+      <pubDate>Tue, 08 Dec 2026 19:23:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147702 — Crash when classifying a crafted email with the junk mail filter</title>
+      <link>https://vulnogram.org/CVE-2026-147702</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147702</guid>
+      <description>When the adaptive junk mail filter was in use, a crafted email with a very long word of punctuation characters could exhaust the stack during classification and crash Thunderbird. A long word in some scripts, such as Thai, could also make classificat…</description>
+      <pubDate>Tue, 08 Dec 2026 19:22:59 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-147141 · 6.5 MEDIUM 🌩️ — Information disclosure in the Toolkit component</title>
       <link>https://vulnogram.org/CVE-2026-147141</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147141</guid>
-      <description>Information disclosure in the Toolkit component. This vulnerability was fixed in Firefox ESR 153.9 and Firefox 161.0.1.</description>
+      <description>Information disclosure in the Toolkit component. This vulnerability was fixed in Firefox ESR 153.9, Firefox 161.0.1, Thunderbird 162, and Thunderbird 153.9.</description>
       <category>Medium</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 08 Dec 2026 13:35:43 GMT</pubDate>
@@ -25,7 +76,7 @@
       <title>CVE-2026-147140 · 8.8 HIGH 🌩️ — Use-after-free in the Audio/Video: cubeb component</title>
       <link>https://vulnogram.org/CVE-2026-147140</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147140</guid>
-      <description>Use-after-free in the Audio/Video: cubeb component. This vulnerability was fixed in Firefox ESR 153.9.</description>
+      <description>Use-after-free in the Audio/Video: cubeb component. This vulnerability was fixed in Firefox ESR 153.9 and Thunderbird 153.9.</description>
       <category>High</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 08 Dec 2026 13:35:43 GMT</pubDate>
@@ -34,7 +85,7 @@
       <title>CVE-2026-147139 · 8.8 HIGH 🌩️ — Privilege escalation in the Machine Learning: General component</title>
       <link>https://vulnogram.org/CVE-2026-147139</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147139</guid>
-      <description>Privilege escalation in the Machine Learning: General component. This vulnerability was fixed in Firefox ESR 153.9.</description>
+      <description>Privilege escalation in the Machine Learning: General component. This vulnerability was fixed in Firefox ESR 153.9 and Thunderbird 153.9.</description>
       <category>High</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 08 Dec 2026 13:35:42 GMT</pubDate>
@@ -43,7 +94,7 @@
       <title>CVE-2026-147138 · 6.5 MEDIUM 🌩️ — Denial-of-service in the Networking: HTTP component</title>
       <link>https://vulnogram.org/CVE-2026-147138</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147138</guid>
-      <description>Denial-of-service in the Networking: HTTP component. This vulnerability was fixed in Firefox 162.</description>
+      <description>Denial-of-service in the Networking: HTTP component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.</description>
       <category>Medium</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 08 Dec 2026 13:35:39 GMT</pubDate>
@@ -52,7 +103,7 @@
       <title>CVE-2026-147137 · 8.8 HIGH 🌩️ — Privilege escalation in the Request Handling component</title>
       <link>https://vulnogram.org/CVE-2026-147137</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147137</guid>
-      <description>Privilege escalation in the Request Handling component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Privilege escalation in the Request Handling component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <category>High</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 08 Dec 2026 13:35:39 GMT</pubDate>
@@ -61,63 +112,63 @@
       <title>CVE-2026-147136 — Frame poisoning due to invalid pointer in the Layout component</title>
       <link>https://vulnogram.org/CVE-2026-147136</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147136</guid>
-      <description>Frame poisoning due to invalid pointer in the Layout component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Frame poisoning due to invalid pointer in the Layout component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:38 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147135 — Frame poisoning in the Layout: Flexbox component</title>
       <link>https://vulnogram.org/CVE-2026-147135</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147135</guid>
-      <description>Frame poisoning in the Layout: Flexbox component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Frame poisoning in the Layout: Flexbox component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:38 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147134 — Other issue in the CSS Parsing and Computation component</title>
       <link>https://vulnogram.org/CVE-2026-147134</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147134</guid>
-      <description>Other issue in the CSS Parsing and Computation component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Other issue in the CSS Parsing and Computation component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:38 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147133 — Mitigation bypass in the DOM: Security component</title>
       <link>https://vulnogram.org/CVE-2026-147133</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147133</guid>
-      <description>Mitigation bypass in the DOM: Security component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Mitigation bypass in the DOM: Security component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:38 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147132 — Mitigation bypass in the DOM: Networking component</title>
       <link>https://vulnogram.org/CVE-2026-147132</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147132</guid>
-      <description>Mitigation bypass in the DOM: Networking component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Mitigation bypass in the DOM: Networking component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:37 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147131 — Mitigation bypass in the DOM: Core &amp; HTML component</title>
       <link>https://vulnogram.org/CVE-2026-147131</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147131</guid>
-      <description>Mitigation bypass in the DOM: Core &amp; HTML component. This vulnerability was fixed in Firefox 162.</description>
+      <description>Mitigation bypass in the DOM: Core &amp; HTML component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:37 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147130 — Mitigation bypass in the CSS Parsing and Computation component</title>
       <link>https://vulnogram.org/CVE-2026-147130</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147130</guid>
-      <description>Mitigation bypass in the CSS Parsing and Computation component. This vulnerability was fixed in Firefox 162.</description>
+      <description>Mitigation bypass in the CSS Parsing and Computation component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:37 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147129 — Other issue in the DOM: Credential Management component</title>
       <link>https://vulnogram.org/CVE-2026-147129</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147129</guid>
-      <description>Other issue in the DOM: Credential Management component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Other issue in the DOM: Credential Management component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:37 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147128 · 6.5 MEDIUM 🌩️ — Information disclosure in the DOM: Push Subscriptions component</title>
       <link>https://vulnogram.org/CVE-2026-147128</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147128</guid>
-      <description>Information disclosure in the DOM: Push Subscriptions component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Information disclosure in the DOM: Push Subscriptions component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <category>Medium</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 08 Dec 2026 13:35:36 GMT</pubDate>
@@ -126,7 +177,7 @@
       <title>CVE-2026-147127 · 4.2 MEDIUM 🌩️ — Race condition in the Networking: Cache component</title>
       <link>https://vulnogram.org/CVE-2026-147127</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147127</guid>
-      <description>Race condition in the Networking: Cache component. This vulnerability was fixed in Firefox 162.</description>
+      <description>Race condition in the Networking: Cache component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.</description>
       <category>Medium</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 08 Dec 2026 13:35:36 GMT</pubDate>
@@ -135,7 +186,7 @@
       <title>CVE-2026-147126 · 4.2 MEDIUM 🌩️ — Race condition in the Networking: Cache component</title>
       <link>https://vulnogram.org/CVE-2026-147126</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147126</guid>
-      <description>Race condition in the Networking: Cache component. This vulnerability was fixed in Firefox 162.</description>
+      <description>Race condition in the Networking: Cache component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.</description>
       <category>Medium</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 08 Dec 2026 13:35:36 GMT</pubDate>
@@ -144,28 +195,28 @@
       <title>CVE-2026-147125 — Incorrect boundary conditions in the Web Audio component</title>
       <link>https://vulnogram.org/CVE-2026-147125</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147125</guid>
-      <description>Incorrect boundary conditions in the Web Audio component. This vulnerability was fixed in Firefox 162.</description>
+      <description>Incorrect boundary conditions in the Web Audio component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:36 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147124 — Mitigation bypass in the DOM: Web Authentication component</title>
       <link>https://vulnogram.org/CVE-2026-147124</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147124</guid>
-      <description>Mitigation bypass in the DOM: Web Authentication component. This vulnerability was fixed in Firefox 162.</description>
+      <description>Mitigation bypass in the DOM: Web Authentication component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:35 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147123 — Mitigation bypass in the DOM: Networking component</title>
       <link>https://vulnogram.org/CVE-2026-147123</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147123</guid>
-      <description>Mitigation bypass in the DOM: Networking component. This vulnerability was fixed in Firefox 162.</description>
+      <description>Mitigation bypass in the DOM: Networking component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:35 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147122 · 6.5 MEDIUM 🌩️ — Information disclosure in the Networking: Cookies component</title>
       <link>https://vulnogram.org/CVE-2026-147122</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147122</guid>
-      <description>Information disclosure in the Networking: Cookies component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Information disclosure in the Networking: Cookies component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <category>Medium</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 08 Dec 2026 13:35:35 GMT</pubDate>
@@ -174,28 +225,28 @@
       <title>CVE-2026-147121 — Mitigation bypass in the DOM: Web Authentication component</title>
       <link>https://vulnogram.org/CVE-2026-147121</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147121</guid>
-      <description>Mitigation bypass in the DOM: Web Authentication component. This vulnerability was fixed in Firefox 162.</description>
+      <description>Mitigation bypass in the DOM: Web Authentication component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:35 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147120 — Frame poisoning in the Layout: Ruby component</title>
       <link>https://vulnogram.org/CVE-2026-147120</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147120</guid>
-      <description>Frame poisoning in the Layout: Ruby component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Frame poisoning in the Layout: Ruby component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:34 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147119 — Invalid pointer in the JavaScript Engine component</title>
       <link>https://vulnogram.org/CVE-2026-147119</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147119</guid>
-      <description>Invalid pointer in the JavaScript Engine component. This vulnerability was fixed in Firefox 162.</description>
+      <description>Invalid pointer in the JavaScript Engine component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:34 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147118 · 8.8 HIGH 🌩️ — Use-after-free in the CSS Parsing and Computation component</title>
       <link>https://vulnogram.org/CVE-2026-147118</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147118</guid>
-      <description>Use-after-free in the CSS Parsing and Computation component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Use-after-free in the CSS Parsing and Computation component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <category>High</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 08 Dec 2026 13:35:34 GMT</pubDate>
@@ -204,14 +255,14 @@
       <title>CVE-2026-147117 — Site isolation issue in the Graphics: WebRender component</title>
       <link>https://vulnogram.org/CVE-2026-147117</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147117</guid>
-      <description>Site isolation issue in the Graphics: WebRender component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Site isolation issue in the Graphics: WebRender component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:34 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147060 · 8.8 HIGH 🌩️ — Use-after-free in the Graphics: WebRender component</title>
       <link>https://vulnogram.org/CVE-2026-147060</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147060</guid>
-      <description>Use-after-free in the Graphics: WebRender component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, and Firefox ESR 153.9.</description>
+      <description>Use-after-free in the Graphics: WebRender component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <category>High</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 08 Dec 2026 13:35:33 GMT</pubDate>
@@ -220,7 +271,7 @@
       <title>CVE-2026-147116 · 8.8 HIGH 🌩️ — Use-after-free in the JavaScript Engine component</title>
       <link>https://vulnogram.org/CVE-2026-147116</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147116</guid>
-      <description>Use-after-free in the JavaScript Engine component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Use-after-free in the JavaScript Engine component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <category>High</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 08 Dec 2026 13:35:33 GMT</pubDate>
@@ -229,14 +280,14 @@
       <title>CVE-2026-147115 — Incorrect boundary conditions, invalid pointer in the WebRTC: Networking component</title>
       <link>https://vulnogram.org/CVE-2026-147115</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147115</guid>
-      <description>Incorrect boundary conditions, invalid pointer in the WebRTC: Networking component. This vulnerability was fixed in Firefox 162.</description>
+      <description>Incorrect boundary conditions, invalid pointer in the WebRTC: Networking component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:33 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147114 · 6.5 MEDIUM 🌩️ — Information disclosure in the Networking: HTTP component</title>
       <link>https://vulnogram.org/CVE-2026-147114</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147114</guid>
-      <description>Information disclosure in the Networking: HTTP component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Information disclosure in the Networking: HTTP component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <category>Medium</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 08 Dec 2026 13:35:32 GMT</pubDate>
@@ -245,35 +296,35 @@
       <title>CVE-2026-147113 — Site isolation issue in the WebExtensions component</title>
       <link>https://vulnogram.org/CVE-2026-147113</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147113</guid>
-      <description>Site isolation issue in the WebExtensions component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Site isolation issue in the WebExtensions component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:32 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147112 — Same-origin policy bypass in the Networking: HTTP component</title>
       <link>https://vulnogram.org/CVE-2026-147112</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147112</guid>
-      <description>Same-origin policy bypass in the Networking: HTTP component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Same-origin policy bypass in the Networking: HTTP component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:32 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147111 — Site isolation issue in the DOM: Navigation component</title>
       <link>https://vulnogram.org/CVE-2026-147111</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147111</guid>
-      <description>Site isolation issue in the DOM: Navigation component. This vulnerability was fixed in Firefox 162.</description>
+      <description>Site isolation issue in the DOM: Navigation component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:32 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147110 — Incorrect boundary conditions in the JavaScript Engine: JIT component</title>
       <link>https://vulnogram.org/CVE-2026-147110</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147110</guid>
-      <description>Incorrect boundary conditions in the JavaScript Engine: JIT component. This vulnerability was fixed in Firefox 162.</description>
+      <description>Incorrect boundary conditions in the JavaScript Engine: JIT component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:31 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147109 · 8.8 HIGH 🌩️ — Use-after-free in the Audio/Video component</title>
       <link>https://vulnogram.org/CVE-2026-147109</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147109</guid>
-      <description>Use-after-free in the Audio/Video component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Use-after-free in the Audio/Video component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <category>High</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 08 Dec 2026 13:35:31 GMT</pubDate>
@@ -282,21 +333,21 @@
       <title>CVE-2026-147108 — Incorrect boundary conditions in the JavaScript Engine: JIT component</title>
       <link>https://vulnogram.org/CVE-2026-147108</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147108</guid>
-      <description>Incorrect boundary conditions in the JavaScript Engine: JIT component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Incorrect boundary conditions in the JavaScript Engine: JIT component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:31 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147107 — Incorrect boundary conditions in the Networking: Cache component</title>
       <link>https://vulnogram.org/CVE-2026-147107</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147107</guid>
-      <description>Incorrect boundary conditions in the Networking: Cache component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Incorrect boundary conditions in the Networking: Cache component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:31 GMT</pubDate>
     </item>
     <item>
       <title>CVE-2026-147106 · 6.5 MEDIUM 🌩️ — Information disclosure in the Crash Reporting component</title>
       <link>https://vulnogram.org/CVE-2026-147106</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147106</guid>
-      <description>Information disclosure in the Crash Reporting component. This vulnerability was fixed in Firefox 162.</description>
+      <description>Information disclosure in the Crash Reporting component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.</description>
       <category>Medium</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 08 Dec 2026 13:35:30 GMT</pubDate>
@@ -312,7 +363,7 @@
       <title>CVE-2026-147104 · 6.5 MEDIUM 🌩️ — Information disclosure in the Layout: Form Controls component</title>
       <link>https://vulnogram.org/CVE-2026-147104</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147104</guid>
-      <description>Information disclosure in the Layout: Form Controls component. This vulnerability was fixed in Firefox 162.</description>
+      <description>Information disclosure in the Layout: Form Controls component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.</description>
       <category>Medium</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 08 Dec 2026 13:35:30 GMT</pubDate>
@@ -321,7 +372,7 @@
       <title>CVE-2026-147103 · 6.5 MEDIUM 🌩️ — Information disclosure in the Session Restore component</title>
       <link>https://vulnogram.org/CVE-2026-147103</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147103</guid>
-      <description>Information disclosure in the Session Restore component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Information disclosure in the Session Restore component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <category>Medium</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 08 Dec 2026 13:35:30 GMT</pubDate>
@@ -330,7 +381,7 @@
       <title>CVE-2026-147102 · 6.5 MEDIUM 🌩️ — Information disclosure in the Crash Reporting component</title>
       <link>https://vulnogram.org/CVE-2026-147102</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147102</guid>
-      <description>Information disclosure in the Crash Reporting component. This vulnerability was fixed in Firefox 162.</description>
+      <description>Information disclosure in the Crash Reporting component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.</description>
       <category>Medium</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 08 Dec 2026 13:35:29 GMT</pubDate>
@@ -339,7 +390,7 @@
       <title>CVE-2026-147101 · 6.5 MEDIUM 🌩️ — Information disclosure in the Machine Learning: Frontend component</title>
       <link>https://vulnogram.org/CVE-2026-147101</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147101</guid>
-      <description>Information disclosure in the Machine Learning: Frontend component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Information disclosure in the Machine Learning: Frontend component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <category>Medium</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 08 Dec 2026 13:35:29 GMT</pubDate>
@@ -348,63 +399,8 @@
       <title>CVE-2026-147100 — Incorrect boundary conditions in the DOM: Editor component</title>
       <link>https://vulnogram.org/CVE-2026-147100</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147100</guid>
-      <description>Incorrect boundary conditions in the DOM: Editor component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
+      <description>Incorrect boundary conditions in the DOM: Editor component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.</description>
       <pubDate>Tue, 08 Dec 2026 13:35:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-147099 — Sandbox escape due to incorrect boundary conditions in the Graphics: CanvasWebGL component</title>
-      <link>https://vulnogram.org/CVE-2026-147099</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147099</guid>
-      <description>Sandbox escape due to incorrect boundary conditions in the Graphics: CanvasWebGL component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
-      <pubDate>Tue, 08 Dec 2026 13:35:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-147098 — Sandbox escape due to incorrect boundary conditions in the Graphics: WebGPU component</title>
-      <link>https://vulnogram.org/CVE-2026-147098</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147098</guid>
-      <description>Sandbox escape due to incorrect boundary conditions in the Graphics: WebGPU component. This vulnerability was fixed in Firefox 162.</description>
-      <pubDate>Tue, 08 Dec 2026 13:35:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-147097 — Incorrect boundary conditions in the Audio/Video: Playback component</title>
-      <link>https://vulnogram.org/CVE-2026-147097</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147097</guid>
-      <description>Incorrect boundary conditions in the Audio/Video: Playback component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
-      <pubDate>Tue, 08 Dec 2026 13:35:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-147096 · 6.5 MEDIUM 🌩️ — Information disclosure, site isolation issue in the Networking: Cookies component</title>
-      <link>https://vulnogram.org/CVE-2026-147096</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147096</guid>
-      <description>Information disclosure, site isolation issue in the Networking: Cookies component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 08 Dec 2026 13:35:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-147095 · 8.8 HIGH 🌩️ — Privilege escalation due to use-after-free in the Machine Learning: On Device component</title>
-      <link>https://vulnogram.org/CVE-2026-147095</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147095</guid>
-      <description>Privilege escalation due to use-after-free in the Machine Learning: On Device component. This vulnerability was fixed in Firefox 162.</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 08 Dec 2026 13:35:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-147094 · 8.8 HIGH 🌩️ — Privilege escalation due to incorrect boundary conditions in the Audio/Video component</title>
-      <link>https://vulnogram.org/CVE-2026-147094</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147094</guid>
-      <description>Privilege escalation due to incorrect boundary conditions in the Audio/Video component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 08 Dec 2026 13:35:27 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-147093 — Site isolation issue in the Networking: HTTP component</title>
-      <link>https://vulnogram.org/CVE-2026-147093</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147093</guid>
-      <description>Site isolation issue in the Networking: HTTP component. This vulnerability was fixed in Firefox 162 and Firefox ESR 153.9.</description>
-      <pubDate>Tue, 08 Dec 2026 13:35:27 GMT</pubDate>
     </item>
   </channel>
 </rss>

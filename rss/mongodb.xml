@@ -11,7 +11,331 @@
       <title>MongoDB, Inc. — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Tue, 08 Dec 2026 15:18:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:54:40 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-147583 · 8.7 HIGH 🌩️ — Pre-auth remote crash of MongoDB Server mongod</title>
+      <link>https://vulnogram.org/CVE-2026-147583</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147583</guid>
+      <description>A NULL pointer dereference in the MongoDB Server command reply handling can be triggered by an unauthenticated network client on a mongod node where sharding is not initialized, such as a standalone or replica-set member. This may cause the server pr…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:51 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147582 · 8.7 HIGH 🌩️ — Unauthenticated logical time updates can make MongoDB Server sharded clusters unavailable</title>
+      <link>https://vulnogram.org/CVE-2026-147582</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147582</guid>
+      <description>A missing authentication check in the sharding component of MongoDB Server lets an unauthenticated client set internal logical time values that only cluster members should set. A client with network access to a shard or config server can send these v…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147581 · 8.7 HIGH 🌩️ — Missing authentication for a diagnostic command in MongoDB Server</title>
+      <link>https://vulnogram.org/CVE-2026-147581</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147581</guid>
+      <description>A missing authentication check for a diagnostic command in MongoDB Server lets an unauthenticated party with network access to the server tie up server threads and connection slots for a duration it chooses. The tied-up resources stay held after the…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147580 · 6.5 MEDIUM — Incorrect authorization in aggregation view handling in MongoDB Server</title>
+      <link>https://vulnogram.org/CVE-2026-147580</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147580</guid>
+      <description>An incorrect authorization issue in the aggregation framework of MongoDB Server may allow a user holding only read access to a restricted view of a collection to receive data the view is defined to withhold. The issue arises when certain nested sub-p…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141647 · 6 MEDIUM — Use-after-free heap write via interrupted document lookup in search aggregation</title>
+      <link>https://vulnogram.org/CVE-2026-141647</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141647</guid>
+      <description>A use-after-free in the search aggregation document lookup component of MongoDB Server may allow an authenticated user with read access to a view to cause the server process to terminate when a query is interrupted. This requires a deployment with se…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141646 · 7.1 HIGH — Time series create with collation {locale: &quot;simple&quot;} segfaults in Collation::toBSON</title>
+      <link>https://vulnogram.org/CVE-2026-141646</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141646</guid>
+      <description>A NULL pointer dereference in the MongoDB Server time series collection creation path allows an authenticated user with permission to create or insert into a collection to crash the server process. This may cause the server to become unavailable to a…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141645 · 7.1 HIGH — BSONColumn negative-length integer wraparound leads to heap buffer overflow and server crash</title>
+      <link>https://vulnogram.org/CVE-2026-141645</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141645</guid>
+      <description>A heap buffer overflow caused by integer wraparound in the MongoDB Server&apos;s decompression of compressed time-series column data may allow an authenticated user with basic read-write privileges on a database to overwrite server heap memory. The server…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141644 · 8.7 HIGH 🌩️ — Unauthenticated remote crash via unchecked return value in X.509 distinguished-name parsing</title>
+      <link>https://vulnogram.org/CVE-2026-141644</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141644</guid>
+      <description>An unchecked return value in the server&apos;s X.509 distinguished-name parsing, reached during X.509 certificate authentication, lets an unauthenticated party with network access cause the server process to terminate. This affects servers that use X.509-…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141643 · 6 MEDIUM — Heap use-after-free when serializing $collStats inside a $unionWith sub-pipeline defined in a view</title>
+      <link>https://vulnogram.org/CVE-2026-141643</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141643</guid>
+      <description>A use-after-free in the MongoDB Server aggregation pipeline lets an authenticated user with basic read privileges make the server read memory that has already been freed. This may cause the mongod process to terminate unexpectedly, making the server…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141642 · 7.1 HIGH — $lookup into a view whose definition $unionWith&apos;s another view does not apply the inner view</title>
+      <link>https://vulnogram.org/CVE-2026-141642</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141642</guid>
+      <description>An incorrect authorization issue in the MongoDB Server aggregation engine can cause a view&apos;s filtering stages to be skipped when the view is reached indirectly through another view. An authenticated user with basic read privileges on such a view may…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141641 · 7.1 HIGH — $rankFusion with several inputs in a localField/foreignField $lookup on a view skips the view for all but the first input</title>
+      <link>https://vulnogram.org/CVE-2026-141641</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141641</guid>
+      <description>An authorization flaw in the MongoDB Server aggregation framework can let an authenticated user who may read only a view also read documents and fields that the view is set up to hide in its underlying collection. This may result in unintended access…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:37 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141640 · 6.5 MEDIUM — Wrong query results via collator-less rewrite of $expr/$in under non-simple collation</title>
+      <link>https://vulnogram.org/CVE-2026-141640</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141640</guid>
+      <description>MongoDB Server may apply incorrect string comparison semantics when the query optimizer internally rewrites a filter, so the rewritten form ignores the collation that the request or the collection specified. An authenticated user with basic read priv…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141639 · 7.1 HIGH — Server crash via validate collHash and verify-override combination in WiredTiger validation</title>
+      <link>https://vulnogram.org/CVE-2026-141639</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141639</guid>
+      <description>A combination of options accepted by a database maintenance command in MongoDB Server is not consistently checked against the validation behaviour that is finally selected, allowing an internal consistency check in the storage engine layer to be reac…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141638 · 2.2 LOW — Sensitive plaintext sent to server via benign dollar-expr resetting the intent-to-encrypt flag</title>
+      <link>https://vulnogram.org/CVE-2026-141638</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141638</guid>
+      <description>A logic error in the query analysis component used for automatic client-side field level encryption and Queryable Encryption can cause some queries on encrypted fields to be reported as needing no encryption. As a result, the value of an encrypted fi…</description>
+      <category>Low</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:33 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141637 · 5.3 MEDIUM — Server-wide CPU-exhaustion DoS via colliding session IDs flooding the logical session cache</title>
+      <link>https://vulnogram.org/CVE-2026-141637</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141637</guid>
+      <description>A weakness in how MongoDB Server derives lookup keys for client-supplied session identifiers allows a user with only an authenticated connection, and no assigned privileges, to cause disproportionate processing cost in a shared server-side cache. Thi…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141636 · 7.1 HIGH — Server-wide memory exhaustion via unbounded session array in endSessions</title>
+      <link>https://vulnogram.org/CVE-2026-141636</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141636</guid>
+      <description>A missing limit on the size of client-supplied input to a server session management component may allow a user with basic database access, after authenticating, to cause the server to retain an ever-growing amount of data in memory and to perform unb…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141635 · 6.5 MEDIUM — User able to read every row a view&apos;s $match excludes, with every field, holding one find grant on that view</title>
+      <link>https://vulnogram.org/CVE-2026-141635</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141635</guid>
+      <description>An incorrect authorization weakness in the MongoDB Server query planner may allow a user who holds only read access to a restricted, filtered result definition to receive records that the definition was configured to omit. Specific, supported, non-de…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141634 · 7.1 HIGH — `indexStats`-only user reads protected documents through `$facet` fusion</title>
+      <link>https://vulnogram.org/CVE-2026-141634</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141634</guid>
+      <description>MongoDB Server may incorrectly compute the privileges required by certain aggregation pipelines, so that a read of collection data performed by a later stage of the pipeline is never covered by an authorization check. An authenticated user holding on…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141633 · 7.1 HIGH — Double free in document validator expression handling can corrupt server memory</title>
+      <link>https://vulnogram.org/CVE-2026-141633</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141633</guid>
+      <description>A race condition in the MongoDB Server document validation and aggregation expression handling may allow a user with basic database write privileges to cause memory to be released more than once when concurrent write operations are processed. This ma…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:26 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141631 · 4.2 MEDIUM — Heap address recoverable through nondeterministic ICU collation index keys</title>
+      <link>https://vulnogram.org/CVE-2026-141631</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141631</guid>
+      <description>A flaw in the ICU collation code included in MongoDB Server can cause bytes from adjacent heap memory to be stored in collated index keys. This occurs only for certain strings and depends on the heap layout of the server process. An authenticated use…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:25 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141630 · 5.9 MEDIUM — $merge interprets operator-shaped source values as query operators, allowing unintended writes to a target collection</title>
+      <link>https://vulnogram.org/CVE-2026-141630</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141630</guid>
+      <description>MongoDB Server does not neutralize special elements in document values that are used to build the record-matching filter of an aggregation write stage. A user who holds write access only to a source collection may be able to influence which records a…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141629 · 5.3 MEDIUM — CPU exhaustion via quadratic JSON-pointer unescaping in encrypt-schema keyId</title>
+      <link>https://vulnogram.org/CVE-2026-141629</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141629</guid>
+      <description>An inefficient algorithmic complexity issue in the query filter parsing path of MongoDB Server may allow a user authenticated with only basic read privileges to cause excessive CPU consumption by submitting a specially formed query. The resulting wor…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141628 · 7.1 HIGH — Server crash via $function in profile filter triggering null context dereference</title>
+      <link>https://vulnogram.org/CVE-2026-141628</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141628</guid>
+      <description>MongoDB Server may be subject to a null pointer dereference in its database profiling and slow-query filtering component. A user holding profiling-configuration privileges on a single database can store a filter whose later evaluation relies on an in…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141627 · 7.1 HIGH — Full server crash via constant-folded non-string timezone during query plan compilation</title>
+      <link>https://vulnogram.org/CVE-2026-141627</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141627</guid>
+      <description>A flaw in the query engine&apos;s plan compilation for aggregation pipelines allows an unexpected value type to reach an internal consistency check. A user with only basic read privileges can submit a single aggregation request that causes the server proc…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141626 · 7.1 HIGH — Server-wide crash via positional-update ordering mismatch double-applying an array element</title>
+      <link>https://vulnogram.org/CVE-2026-141626</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141626</guid>
+      <description>An inconsistent ordering comparison in the document update execution path of MongoDB Server can cause the same array element to be processed twice, triggering an internal consistency check that terminates the server process. A user authenticated with…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141625 · 7.1 HIGH — Low-privilege collStats roles can read arbitrary protected data and logical-time HMAC keys, enabling unauthenticated signed clock manipulation</title>
+      <link>https://vulnogram.org/CVE-2026-141625</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141625</guid>
+      <description>An inconsistency in how an aggregation stage specification is read by the permission check and by the query execution path may allow a user with only basic monitoring-level database privileges to cause the server to return the contents of collections…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141622 · 7.7 HIGH — Authentication material of other users returned in diagnostic command output</title>
+      <link>https://vulnogram.org/CVE-2026-141622</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141622</guid>
+      <description>MongoDB Server does not mark authentication material carried inside the initial connection handshake as sensitive, so that material can be returned in clear text through diagnostic command output. A user holding a cluster monitoring privilege may obt…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141621 · 8.1 HIGH — Duplicate BSON field names — writer updates one element, oplog applier updates all; replicas diverge or the set loses its primary</title>
+      <link>https://vulnogram.org/CVE-2026-141621</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141621</guid>
+      <description>A document containing repeated top-level field names can be stored by a user holding ordinary write privileges on a replica set. Because the replicated change record identifies the field by name only, the members of the set apply it inconsistently. T…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:15 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141620 · 7 HIGH — applyOps renameCollection with a BinData-UUID `dropTarget` drops any collection in any database, including system collections</title>
+      <link>https://vulnogram.org/CVE-2026-141620</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141620</guid>
+      <description>An incorrect authorization weakness in an administrative database command interface of MongoDB Server may permit a user holding certain cluster-level administrative privileges to remove collections in databases for which they hold no permissions, inc…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141619 · 2.7 LOW — mongot slow query log bypasses redactClientLogData and records content in cleartext</title>
+      <link>https://vulnogram.org/CVE-2026-141619</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141619</guid>
+      <description>A configured log-redaction setting is not applied to one portion of the records written by the server&apos;s slow-operation reporting for search-related operations, so content returned to the server by the search backend is recorded in cleartext while nei…</description>
+      <category>Low</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141618 · 8.6 HIGH — Certificate-embedded X.509 roles bypass inherited authentication restrictions</title>
+      <link>https://vulnogram.org/CVE-2026-141618</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141618</guid>
+      <description>A logic flaw in the MongoDB Server authorization component can cause connection-source restrictions attached to a database role to not be applied when that role is supplied to the server inside a client certificate rather than read from a stored acco…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141617 · 7.1 HIGH — Forged &quot;control.count&quot; with mismatched BSONColumn measurement count crashes mongod</title>
+      <link>https://vulnogram.org/CVE-2026-141617</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141617</guid>
+      <description>A crafted BSON document containing a time-series bucket with a forged control.count field can cause a mongod process crash when processed through the SBE (Slot-Based Execution) time-series decompression path. An authenticated user with basic read-wri…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:09 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141616 · 5.9 MEDIUM — Cross-user $function argument access and result tampering</title>
+      <link>https://vulnogram.org/CVE-2026-141616</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141616</guid>
+      <description>MongoDB Server may not fully isolate the server-side JavaScript environment used by the aggregation framework between operations run on behalf of different users on a shard. A user with basic authenticated access, holding no collection privileges, ma…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:08 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141615 · 7.1 HIGH — splitVector and analyzeShardKey return stored values to roles without find</title>
+      <link>https://vulnogram.org/CVE-2026-141615</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141615</guid>
+      <description>An incorrect authorization weakness in MongoDB Server&apos;s sharding administration commands may allow an authenticated user holding certain cluster- or sharding-management privileges, but no read privilege on the target data, to obtain literal stored fi…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141613 · 7.1 HIGH — Persistent server crash via uncapped multikey index key generation</title>
+      <link>https://vulnogram.org/CVE-2026-141613</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141613</guid>
+      <description>A missing resource-consumption limit in MongoDB Server&apos;s index key generation path allows an authenticated user with ordinary read-write privileges on their own database to cause unbounded memory allocation while an index is being built over data the…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:05 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141609 · 7 HIGH — Use-after-free write via failed shared-cache pool creation in the WiredTiger storage engine</title>
+      <link>https://vulnogram.org/CVE-2026-141609</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141609</guid>
+      <description>A use-after-free flaw exists in the WiredTiger storage engine component of MongoDB Server. An authenticated user with administrative privileges can cause an internal data structure to be freed without clearing a global reference, allowing subsequent…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:04 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141607 · 7.1 HIGH — Type confusion via unguarded receiver in RegExp toJSON of embedded JS engine</title>
+      <link>https://vulnogram.org/CVE-2026-141607</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141607</guid>
+      <description>MongoDB Server contains a type confusion weakness in its embedded JavaScript engine&apos;s handling of method receiver validation. An authenticated user with read access can exercise this weakness through server-side JavaScript evaluation to cause a denia…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141606 · 2.7 LOW — Customer query constants visible via skipped literal redaction in minMaxScaler query-stats shapes</title>
+      <link>https://vulnogram.org/CVE-2026-141606</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141606</guid>
+      <description>A flaw in MongoDB&apos;s $minMaxScaler window function serialization allows user-supplied numeric constants to bypass the literal redaction mechanism used by the query stats subsystem. When query stats collection is active, the ExpressionMinMaxScaler seri…</description>
+      <category>Low</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141605 · 6.5 MEDIUM — Unauthorized data read via reordered hybrid search pipelines bypassing view filters</title>
+      <link>https://vulnogram.org/CVE-2026-141605</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141605</guid>
+      <description>A flaw in MongoDB Server&apos;s aggregation framework allows an authenticated user to bypass view definition filters when using $rankFusion or $scoreFusion pipeline stages. Due to an ordering inconsistency between how sub-pipelines are classified during v…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 08 Dec 2026 20:32:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141604 · 7.1 HIGH — MongoDB $indexOfArray Constant Array Optimization Causes Unbounded Memory Growth and mongod OOM</title>
+      <link>https://vulnogram.org/CVE-2026-141604</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141604</guid>
+      <description>A flaw in MongoDB&apos;s aggregation framework allows an authenticated user to cause unbounded server-side memory growth by sending a crafted aggregation pipeline. Specifically, certain array-processing expressions eagerly build in-memory lookup structure…</description>
+      <category>High</category>
+      <pubDate>Tue, 08 Dec 2026 20:31:59 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-141347 · 7.1 HIGH — Remote code execution via unvalidated discriminator-driven class loading in POJO decoding</title>
       <link>https://vulnogram.org/CVE-2026-141347</link>
@@ -96,340 +420,6 @@
       <description>Mongoid does not consistently apply its read-only attribute protection when attribute names are supplied dynamically by the caller. In an application that forwards caller-supplied attribute names into a document update, a user with basic application…</description>
       <category>Medium</category>
       <pubDate>Wed, 25 Nov 2026 17:45:52 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135139 · 6.5 MEDIUM — Incorrect authorization in has_many delete_all in Mongoid</title>
-      <link>https://vulnogram.org/CVE-2026-135139</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135139</guid>
-      <description>Mongoid contains an incorrect authorization weakness in the handling of caller-supplied filters for bulk removal through a referenced association. Conditions already attached to the association can take precedence over the filter the caller supplied,…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 17:45:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135140 · 5.3 MEDIUM — Cleartext storage of encrypted foreign key fields in Mongoid</title>
-      <link>https://vulnogram.org/CVE-2026-135140</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135140</guid>
-      <description>Mongoid may omit a field from the client-side encryption settings it generates for a collection when that same field is also used as a reference to another record. The value is then stored in readable form instead of encrypted, and the application re…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 17:44:53 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135141 · 8.6 HIGH — Incorrect authorization from a discarded default scope in Mongoid</title>
-      <link>https://vulnogram.org/CVE-2026-135141</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135141</guid>
-      <description>A logic flaw in the query-building layer of the Mongoid object-document mapper causes a model-level default restriction that is meant to return no records to be silently discarded when it is combined into a query. A user with basic application privil…</description>
-      <category>High</category>
-      <pubDate>Wed, 25 Nov 2026 17:44:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135226 · 8.7 HIGH 🌩️ — Type confusion in DBPointer handling in BSON Ruby Extended JSON parsing</title>
-      <link>https://vulnogram.org/CVE-2026-135226</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135226</guid>
-      <description>A type-confusion weakness in the Extended JSON parsing component of BSON for Ruby allows a party who can supply parser input to influence how a serialized document is framed. Content placed in one value may be read back as additional or replacement d…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 25 Nov 2026 17:43:56 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135227 · 8.3 HIGH 🌩️ — Improper restriction of object attributes in Mongoid belongs_to assignment</title>
-      <link>https://vulnogram.org/CVE-2026-135227</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135227</guid>
-      <description>An improper restriction of dynamically determined object attributes in the object-document mapping library&apos;s association handling allows structured input supplied in place of a simple identifier value to be turned into an object that is treated as an…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 25 Nov 2026 17:43:27 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135133 · 8.5 HIGH — Invalid pointer release for non-string option values in the PHP Driver</title>
-      <link>https://vulnogram.org/CVE-2026-135133</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135133</guid>
-      <description>An invalid memory release in the MongoDB PHP Driver extension occurs when certain string-typed options or type-mapping settings are given non-string values. A party who can run PHP code in a process that loads the extension may corrupt process memory…</description>
-      <category>High</category>
-      <pubDate>Wed, 25 Nov 2026 16:53:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135897 · 5.7 MEDIUM — Sensitive information in connection string parse errors in the Rust Driver</title>
-      <link>https://vulnogram.org/CVE-2026-135897</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135897</guid>
-      <description>The MongoDB Rust driver&apos;s connection-string parser can include database password text and authentication property values in the error messages it returns when a connection string is malformed. The optional error-redaction feature does not fully remov…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 16:42:40 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135228 · 7.1 HIGH — Mass assignment guard bypass in the Laravel MongoDB Eloquent integration</title>
-      <link>https://vulnogram.org/CVE-2026-135228</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135228</guid>
-      <description>A vulnerability in the MongoDB integration package for the Laravel framework allows an unauthorized user to bypass mass assignment attribute protections. When an application uses attribute deny-lists to guard sensitive model fields, specially crafted…</description>
-      <category>High</category>
-      <pubDate>Wed, 25 Nov 2026 16:31:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135147 · 8.3 HIGH 🌩️ — Improper neutralization of query expressions in incrementEach() and decrementEach() in Laravel MongoDB</title>
-      <link>https://vulnogram.org/CVE-2026-135147</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135147</guid>
-      <description>A data-query neutralization weakness in the query builder of the MongoDB integration for a PHP web framework allows values supplied to certain bulk counter-update helpers to be interpreted by the database as query expressions rather than stored as pl…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 25 Nov 2026 16:30:22 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135145 · 8.1 HIGH — Incorrect authorization in whereDoesntHave morph-map handling in Laravel MongoDB</title>
-      <link>https://vulnogram.org/CVE-2026-135145</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135145</guid>
-      <description>A polymorphic relationship query helper in the MongoDB Eloquent integration for Laravel resolves a record&apos;s type identifier inconsistently between the code that stores a relationship link and the code that searches for one. An application that relies…</description>
-      <category>High</category>
-      <pubDate>Wed, 25 Nov 2026 16:29:34 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135144 · 8.1 HIGH — Missing authorization when beforeQuery callbacks are skipped in Laravel MongoDB</title>
-      <link>https://vulnogram.org/CVE-2026-135144</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135144</guid>
-      <description>A query builder component in a MongoDB integration library for a PHP web framework does not run the query-modification callbacks that an application registers with the framework before sending read, update, and delete operations to the database. As a…</description>
-      <category>High</category>
-      <pubDate>Wed, 25 Nov 2026 16:29:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135142 · 7.1 HIGH — Incorrect authorization in embedded relation writes in Laravel MongoDB</title>
-      <link>https://vulnogram.org/CVE-2026-135142</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135142</guid>
-      <description>An incorrect authorization weakness in the embedded relation handling of the Laravel MongoDB library may allow a user with basic application privileges to alter records belonging to other users. After an embedded relation is pre-loaded, a routine wri…</description>
-      <category>High</category>
-      <pubDate>Wed, 25 Nov 2026 16:28:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135134 · 8.2 HIGH 🌩️ — NULL pointer dereference when parsing server hello replies in the C Driver</title>
-      <link>https://vulnogram.org/CVE-2026-135134</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135134</guid>
-      <description>A NULL pointer dereference and invalid memory release in the server discovery component of the MongoDB C Driver may allow an unauthenticated party that controls a server endpoint, or that can alter unencrypted network traffic, to cause a client appli…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 25 Nov 2026 16:26:14 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135222 · 3.3 LOW — Incorrect authorization in AWS credential selection in the C Driver</title>
-      <link>https://vulnogram.org/CVE-2026-135222</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135222</guid>
-      <description>MongoDB C Driver contains an incorrect authorization weakness in the credential-selection logic used by its AWS authentication mechanism. A process-wide credential cache can take precedence over the credentials supplied for an individual connection,…</description>
-      <category>Low</category>
-      <pubDate>Wed, 25 Nov 2026 16:26:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135224 · 9.3 CRITICAL 🌩️ — Improper validation of OCSP responder authorization in the C Driver</title>
-      <link>https://vulnogram.org/CVE-2026-135224</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135224</guid>
-      <description>The MongoDB C Driver does not confirm that the party signing a supplied certificate revocation status response is authorized to answer for the certificate being checked. An unauthenticated party that operates the TLS endpoint a client connects to can…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 25 Nov 2026 16:25:14 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135223 · 5.3 MEDIUM — Memory leak on duplicate fields in key vault documents in libmongocrypt</title>
-      <link>https://vulnogram.org/CVE-2026-135223</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135223</guid>
-      <description>An improper handling of repeated fields in encryption key documents in the MongoDB encryption support library may allow memory to be retained without release. A party able to write to the key storage collection, or a database endpoint returning such…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 16:24:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129932 · 9.1 CRITICAL 🌩️ — Attacker able to redirect a Java driver client to a host they own, surviving TLS certificate verification, via an SRV parent-domain bypass</title>
-      <link>https://vulnogram.org/CVE-2026-129932</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129932</guid>
-      <description>The MongoDB Java driver applies its DNS seedlist domain restriction to a record value that is later re-interpreted differently when the connection target is parsed, so the name that is checked and the name that is used can differ. An unauthenticated…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 19 Nov 2026 20:51:24 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129931 · 5.7 MEDIUM — Credential exposure via unmasked connection string in driver parse-error messages for the Java driver</title>
-      <link>https://vulnogram.org/CVE-2026-129931</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129931</guid>
-      <description>A component of the MongoDB Java Driver that processes connection configuration places credential values taken from that configuration into generated text and error output without replacing them with a placeholder, unlike other parts of the driver. A…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 19 Nov 2026 20:23:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129933 · 6.3 MEDIUM 🌩️ — Authentication identity confusion via NUL-byte injection in SASL PLAIN credentials</title>
-      <link>https://vulnogram.org/CVE-2026-129933</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129933</guid>
-      <description>The MongoDB Java Driver does not neutralize NUL characters in the user name and password values it places into the message it builds for SASL PLAIN authentication. A party who can choose the login values that an application passes to the driver can a…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 19 Nov 2026 20:22:22 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129936 · 5.7 MEDIUM — Credential exposure via unmasked connection string in driver parse-error messages</title>
-      <link>https://vulnogram.org/CVE-2026-129936</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129936</guid>
-      <description>A MongoDB C# Driver component that interprets connection configuration supplied by the hosting application can include the caller-supplied configuration value in the text of the error it raises when that value cannot be interpreted. The redaction app…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 19 Nov 2026 19:55:54 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129938 · 9.1 CRITICAL 🌩️ — Attacker able to redirect a client&apos;s database traffic to a host they control via a comma in an SRV target, bypassing the SRV parent-domain guard</title>
-      <link>https://vulnogram.org/CVE-2026-129938</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129938</guid>
-      <description>An improper neutralization of delimiters in the MongoDB C# driver&apos;s DNS SRV connection-string resolution lets an unauthenticated party who can answer the client&apos;s DNS SRV query place a host outside the trusted domain into the client&apos;s server list. Wh…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 19 Nov 2026 19:55:18 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129937 · 6.3 MEDIUM 🌩️ — Authentication identity confusion via NUL-byte injection in SASL PLAIN credentials</title>
-      <link>https://vulnogram.org/CVE-2026-129937</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129937</guid>
-      <description>The MongoDB C# Driver does not neutralize NUL characters in the user name and password values it places into the message it builds for SASL PLAIN authentication. A party who can choose the login values that an application passes to the driver can alt…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 19 Nov 2026 19:54:44 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129926 · 6.3 MEDIUM 🌩️ — Authentication identity confusion via NUL-byte injection in SASL PLAIN credentials</title>
-      <link>https://vulnogram.org/CVE-2026-129926</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129926</guid>
-      <description>The MongoDB Python Driver does not neutralize NUL characters in the user name and password values it places into the message it builds for SASL PLAIN authentication. A party who can choose the login values that an application passes to the driver can…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 19 Nov 2026 19:28:59 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129927 · 5.7 MEDIUM — Credential exposure via unmasked option value in Python driver object text output</title>
-      <link>https://vulnogram.org/CVE-2026-129927</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129927</guid>
-      <description>A credential-handling weakness in the MongoDB Python Driver allows a configuration option value that protects private key material to be written in clear text into the embedding application&apos;s own output and log records when a driver object is convert…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 19 Nov 2026 19:28:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129925 · 6.3 MEDIUM 🌩️ — Authentication identity confusion via NUL-byte injection in SASL PLAIN credentials</title>
-      <link>https://vulnogram.org/CVE-2026-129925</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129925</guid>
-      <description>The MongoDB Ruby Driver does not neutralize NUL characters in the user name and password values it places into the message it builds for SASL PLAIN authentication. A party who can choose the login values that an application passes to the driver can a…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 19 Nov 2026 19:26:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129924 · 6.8 MEDIUM — Credential exposure via unmasked connection string in driver parse-error messages for the Ruby driver</title>
-      <link>https://vulnogram.org/CVE-2026-129924</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129924</guid>
-      <description>The MongoDB Ruby driver can include unmasked connection string content in the error it raises when a connection string cannot be parsed. If that connection string carries a secret, the secret may be disclosed in cleartext through the application&apos;s er…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 19 Nov 2026 19:25:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129923 · 6.3 MEDIUM 🌩️ — Authentication identity confusion via NUL-byte injection in SASL PLAIN credentials</title>
-      <link>https://vulnogram.org/CVE-2026-129923</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129923</guid>
-      <description>The MongoDB Rust Driver does not neutralize NUL characters in the user name and password values it places into the message it builds for SASL PLAIN authentication. A party who can choose the login values that an application passes to the driver can a…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 19 Nov 2026 19:23:41 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129934 · 5.7 MEDIUM — Credential exposure via unmasked option values in Go driver connection string parse errors</title>
-      <link>https://vulnogram.org/CVE-2026-129934</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129934</guid>
-      <description>The MongoDB Go driver&apos;s connection string parser includes the raw, undecoded value of a query option in the error it returns when that value contains invalid percent encodings. When the option holds a secret, such as a TLS key file password or an AWS…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 19 Nov 2026 19:22:31 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129935 · 6.3 MEDIUM 🌩️ — Authentication identity confusion via NUL-byte injection in SASL PLAIN credentials</title>
-      <link>https://vulnogram.org/CVE-2026-129935</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129935</guid>
-      <description>The MongoDB Go Driver does not neutralize NUL characters in the user name and password values it places into the message it builds for SASL PLAIN authentication. A party who can choose the login values that an application passes to the driver can alt…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 19 Nov 2026 19:21:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129930 · 5.7 MEDIUM — Credential exposure via unmasked connection string in driver parse-error messages for the Node driver</title>
-      <link>https://vulnogram.org/CVE-2026-129930</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129930</guid>
-      <description>A weakness in the MongoDB Node.js driver can place sensitive information taken from an application-supplied connection string into the text of an error produced while that connection string is being parsed. The error is generated inside the applicati…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 19 Nov 2026 19:18:22 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129929 · 6.3 MEDIUM 🌩️ — Authentication identity confusion via NUL-byte injection in SASL PLAIN credentials</title>
-      <link>https://vulnogram.org/CVE-2026-129929</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129929</guid>
-      <description>The MongoDB Node.js Driver does not neutralize NUL characters in the user name and password values it places into the message it builds for SASL PLAIN authentication. A party who can choose the login values that an application passes to the driver ca…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 19 Nov 2026 19:16:31 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129928 · 6.8 MEDIUM — Credential exposure via unmasked connection string in driver parse-error messages for the PHP driver</title>
-      <link>https://vulnogram.org/CVE-2026-129928</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129928</guid>
-      <description>The MongoDB PHP extension includes the full connection string it was given in the error it raises when that string cannot be parsed. A party able to influence any part of the connection string, including a part that holds no secret, can cause the res…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 19 Nov 2026 19:15:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129939 · 6.8 MEDIUM — Credential exposure via unmasked connection string in driver parse-error messages for the C driver</title>
-      <link>https://vulnogram.org/CVE-2026-129939</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129939</guid>
-      <description>The MongoDB C Driver places a submitted connection-string option value into a diagnostic message without redaction when that option fails validation. The message is returned to the calling application and is also written to the process&apos;s standard err…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 19 Nov 2026 19:13:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-126818 · 7.1 HIGH — Mongoid 9.1.1 incomplete CVE-2026-93764 fix stores descendant-only encrypted fields in plaintext</title>
-      <link>https://vulnogram.org/CVE-2026-126818</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-126818</guid>
-      <description>A Ruby object-document mapper does not apply its automatic field-level encryption configuration to certain fields when the data model uses class inheritance. Values the application designated for encryption are written to the database in readable for…</description>
-      <category>High</category>
-      <pubDate>Fri, 13 Nov 2026 15:42:15 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-126817 · 6.5 MEDIUM — Mongoid stores encrypted fields in plaintext when two models share a collection</title>
-      <link>https://vulnogram.org/CVE-2026-126817</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-126817</guid>
-      <description>A flaw in the automatic client-side encryption schema generation of the Mongoid ODM may cause values that an application declared for encryption to be written and stored as cleartext when more than one model is mapped onto the same storage location.…</description>
-      <category>Medium</category>
-      <pubDate>Fri, 13 Nov 2026 15:40:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-126982 · 7.7 HIGH — Remote code execution via generic-type allow-list bypass in BSON object deserialization</title>
-      <link>https://vulnogram.org/CVE-2026-126982</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-126982</guid>
-      <description>A type allow-list bypass in the BSON serialization library of the MongoDB C# Driver allows a type-restriction check to be circumvented when polymorphic data is deserialized into loosely typed members. An unauthorized party who can supply or plant BSO…</description>
-      <category>High</category>
-      <pubDate>Fri, 13 Nov 2026 00:00:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-126839 · 4.2 MEDIUM — Deserialization allow-list bypass via anonymous-type misdetection in BSON object deserialization</title>
-      <link>https://vulnogram.org/CVE-2026-126839</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-126839</guid>
-      <description>A deserialization type-restriction control in the BSON serialization component can be bypassed because the check used to recognize a class of compiler-generated types relies on an overly permissive heuristic rather than a precise identification. An u…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 12 Nov 2026 23:58:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-126792 · 5.6 MEDIUM — Heap overflow via oversized RSA signature in GCP KMS signing callback</title>
-      <link>https://vulnogram.org/CVE-2026-126792</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-126792</guid>
-      <description>A memory-safety flaw in the key-management request-building component of the library can lead to an out-of-bounds write on the heap. A fixed-size output buffer is used under an assumption about cryptographic key size that is never validated, so when…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 12 Nov 2026 23:53:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-126823 · 7.3 HIGH — Atlas SQL JDBC driver loads a native library it did not write: NativeLoader tolerates a pre-existing libmongosqltranslate.so in a shared temp dir</title>
-      <link>https://vulnogram.org/CVE-2026-126823</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-126823</guid>
-      <description>A local user with an ordinary account on the same host can place a file in a shared temporary location that the JDBC driver&apos;s native library loading routine will accept and load without verifying its origin. Loading the driver class in a Java applica…</description>
-      <category>High</category>
-      <pubDate>Thu, 12 Nov 2026 21:51:20 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-126838 · 5.7 MEDIUM — Rust Driver public Client Debug output exposes CSFLE KMS master-key material</title>
-      <link>https://vulnogram.org/CVE-2026-126838</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-126838</guid>
-      <description>A MongoDB Rust Driver component that holds client-side field level encryption settings includes key management service credential material in its diagnostic formatting output without redaction. An application that records or displays this formatted o…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 12 Nov 2026 18:46:40 GMT</pubDate>
     </item>
   </channel>
 </rss>
