@@ -11,7 +11,143 @@
       <title>OpenJS Foundation — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Wed, 09 Dec 2026 01:54:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:02:59 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-144283 · 5.9 MEDIUM — Node.js is vulnerable to an authorization bypass via HTTPS and HTTP/2 requests dispatched after socket.destroy() in a &apos;secureConnection&apos; listener</title>
+      <link>https://vulnogram.org/CVE-2026-144283</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144283</guid>
+      <description>An authorization bypass in Node.js HTTPS and HTTP/2 servers lets a client that the application refuses during the TLS handshake still have its requests processed. The server&apos;s own &apos;secureConnection&apos; listener attaches the HTTP parser or the HTTP/2 ses…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 09 Dec 2026 11:21:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-143949 · 4.8 MEDIUM — Node.js is vulnerable to a net.Server blockList bypass via transferring the server to a Worker</title>
+      <link>https://vulnogram.org/CVE-2026-143949</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143949</guid>
+      <description>An authorization bypass in Node.js net lets clients from blocked addresses reach a TCP server whose blockList stops being enforced after the server is transferred to a Worker. A net.Server created with the blockList option rejects listed peers in onc…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 09 Dec 2026 11:19:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-143948 · 7.5 HIGH — Node.js is vulnerable to a denial of service via a PEM public key with encryption headers that makes crypto prompt for a pass phrase</title>
+      <link>https://vulnogram.org/CVE-2026-143948</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143948</guid>
+      <description>A denial of service in Node.js crypto lets a remote attacker block the event loop by supplying a PEM public key that carries Proc-Type: 4,ENCRYPTED and DEK-Info headers. When parsing PUBLIC KEY, RSA PUBLIC KEY and CERTIFICATE PEM data, TryParsePublic…</description>
+      <category>High</category>
+      <pubDate>Wed, 09 Dec 2026 11:18:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-123873 · 3.3 LOW — Node.js is vulnerable to a Permission Model bypass via v8.setHeapSnapshotNearHeapLimit() writing heap snapshots outside --allow-fs-write</title>
+      <link>https://vulnogram.org/CVE-2026-123873</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-123873</guid>
+      <description>A Permission Model bypass in Node.js lets code write a heap snapshot outside the directories granted by --allow-fs-write. v8.setHeapSnapshotNearHeapLimit() registers a callback that writes a .heapsnapshot file into --diagnostic-dir, or the current wo…</description>
+      <category>Low</category>
+      <pubDate>Wed, 09 Dec 2026 11:16:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-143947 · 6.8 MEDIUM — Node.js is vulnerable to an mTLS authorization bypass via external TLS session cache resumption across SNI contexts</title>
+      <link>https://vulnogram.org/CVE-2026-143947</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143947</guid>
+      <description>A client certificate authorization bypass in Node.js TLS lets a client authenticated for one SNI hostname resume its session on another hostname served by the same server that does not trust its certificate. When a server implements the documented ex…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 09 Dec 2026 11:15:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144277 · 6.3 MEDIUM — Node.js is vulnerable to TLS hostname verification bypass via resuming a session from a connection that failed checkServerIdentity</title>
+      <link>https://vulnogram.org/CVE-2026-144277</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144277</guid>
+      <description>An incomplete fix for CVE-2026-48934 in Node.js TLS lets a client skip hostname verification by resuming a session that was obtained from a connection whose server identity check failed. When a client connects with rejectUnauthorized set to false and…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 09 Dec 2026 11:13:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144276 · 6.8 MEDIUM — Node.js is vulnerable to a certificate pinning bypass via http.request() with an https.Agent reusing connections or TLS sessions</title>
+      <link>https://vulnogram.org/CVE-2026-144276</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144276</guid>
+      <description>An incomplete fix for CVE-2026-58040 in Node.js HTTPS lets a server certificate that fails a per-request checkServerIdentity callback be accepted when the request is made through http.request() with an explicit https.Agent. The fix for CVE-2026-58040…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 09 Dec 2026 11:12:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-143946 · 6.3 MEDIUM — Node.js is vulnerable to a Permission Model bypass in fs.readFile() and fs.writeFile() via a Buffer path changed between check and use</title>
+      <link>https://vulnogram.org/CVE-2026-143946</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143946</guid>
+      <description>A time-of-check to time-of-use race in the Node.js Permission Model lets code read and write files outside the paths granted by --allow-fs-read and --allow-fs-write. The one-round-trip fast paths of fs.readFile(), fs.writeFile() and their fs.promises…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 09 Dec 2026 11:10:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-143943 · 7.4 HIGH — Node.js is vulnerable to TLS server identity spoofing via a bracketed IPv6 hostname matched against DNS SANs</title>
+      <link>https://vulnogram.org/CVE-2026-143943</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143943</guid>
+      <description>An incomplete fix for CVE-2026-106072 in Node.js TLS hostname verification lets a certificate that only carries a DNS name authenticate an IPv6 endpoint. tls.checkServerIdentity() classifies a host as an IP address with net.isIP(), but a bracketed IP…</description>
+      <category>High</category>
+      <pubDate>Wed, 09 Dec 2026 11:09:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-143942 · 7.5 HIGH — Node.js is vulnerable to mTLS client identity impersonation via TLS 1.2 renegotiation leaving socket.authorized set</title>
+      <link>https://vulnogram.org/CVE-2026-143942</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143942</guid>
+      <description>A client certificate validation flaw in Node.js TLS lets a client keep socket.authorized set to true after switching to an untrusted certificate. onServerSocketSecure() in lib/internal/tls/wrap.js runs for every server handshake, including TLS 1.2 re…</description>
+      <category>High</category>
+      <pubDate>Wed, 09 Dec 2026 11:07:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-143941 · 7.5 HIGH — Node.js is vulnerable to a use-after-free in HTTP/2 respondWithFD() via a stream reset during an in-flight file read</title>
+      <link>https://vulnogram.org/CVE-2026-143941</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143941</guid>
+      <description>A use-after-free in Node.js HTTP/2 file responses lets a remote, unauthenticated client crash a server that uses stream.respondWithFD(). FileHandle::ReadStart() hands the in-flight read to the libuv thread pool, but the read only refers to its FileHa…</description>
+      <category>High</category>
+      <pubDate>Wed, 09 Dec 2026 11:06:34 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-143940 · 6.8 MEDIUM — Node.js is vulnerable to a client certificate revocation bypass via a certificate-less SNI context that sets only crl</title>
+      <link>https://vulnogram.org/CVE-2026-143940</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143940</guid>
+      <description>A client certificate revocation bypass in Node.js TLS lets a client present a revoked certificate to a hostname whose SNI context is meant to reject it. When a server registers an SNI context without a server certificate that sets only a certificate…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 09 Dec 2026 11:05:08 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-143938 · 6.8 MEDIUM — Node.js is vulnerable to a per-host mTLS authorization bypass via an SNI context with an empty ca list falling back to the default CA</title>
+      <link>https://vulnogram.org/CVE-2026-143938</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143938</guid>
+      <description>An incomplete fix for CVE-2026-123867 in Node.js TLS lets a client authorized for the default hostname complete mutual TLS to a protected hostname that is configured to trust no client CA. The documentation states that a supplied ca option replaces t…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 09 Dec 2026 11:03:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-143937 · 6.8 MEDIUM — Node.js is vulnerable to a TLS-PSK authentication bypass via session resumption across sockets sharing a SecureContext</title>
+      <link>https://vulnogram.org/CVE-2026-143937</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143937</guid>
+      <description>A TLS session resumption flaw in Node.js lets a client authenticated with one TLS-PSK identity resume its session on a different server socket that would reject that identity. The hardening for CVE-2026-123872 disables session resumption on direct se…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 09 Dec 2026 11:02:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144275 · 6.2 MEDIUM — Node.js is vulnerable to proxy credential disclosure via unparsable proxy URLs in ERR_PROXY_INVALID_CONFIG messages</title>
+      <link>https://vulnogram.org/CVE-2026-144275</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144275</guid>
+      <description>An incomplete fix for CVE-2026-123871 in Node.js proxy support lets proxy credentials reach error messages when the proxy URL cannot be parsed. The fallback in redactProxyUrl() only removed credentials found between a literal // and an @ with no / in…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 09 Dec 2026 11:01:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-143936 · 5.9 MEDIUM — Node.js is vulnerable to HTTP/2 memory exhaustion via inbound DATA that bypasses maxSessionMemory</title>
+      <link>https://vulnogram.org/CVE-2026-143936</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143936</guid>
+      <description>An incomplete fix for CVE-2026-123868 in Node.js HTTP/2 session memory accounting lets a remote peer make a single session retain far more inbound data than maxSessionMemory allows. Http2Session::OnStreamAfterWrite restarts reading from the socket af…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 09 Dec 2026 10:59:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-143884 · 5.9 MEDIUM — Node.js is vulnerable to HTTP/2 session and socket exhaustion via a peer protocol error after GOAWAY</title>
+      <link>https://vulnogram.org/CVE-2026-143884</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143884</guid>
+      <description>An incomplete fix for CVE-2026-123865 in Node.js HTTP/2 session handling lets a remote peer keep sessions and their sockets open indefinitely, leading to resource exhaustion. After a GOAWAY has been sent through session.goaway(), session.close() or a…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 09 Dec 2026 10:58:26 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-129981 · 6.5 MEDIUM — undici vulnerable to cross-user cache disclosure via mismatched-ETag 304 revalidation</title>
       <link>https://vulnogram.org/CVE-2026-129981</link>
@@ -275,142 +411,6 @@
       <description>@fastify/http-proxy is a Fastify plugin that proxies HTTP and WebSocket traffic to an upstream server. In versions before 11.6.10, it rejects destinations containing parent-directory path segments by an exact string match, so a segment that carries a…</description>
       <category>Medium</category>
       <pubDate>Thu, 19 Nov 2026 18:18:57 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133111 · 5.9 MEDIUM — @fastify/http-proxy vulnerable to Cross-Site WebSocket Hijacking via dropped Origin header</title>
-      <link>https://vulnogram.org/CVE-2026-133111</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133111</guid>
-      <description>@fastify/http-proxy is a Fastify plugin that proxies HTTP and WebSocket traffic to an upstream server. In versions from 7.1.0 up to but not including 11.6.10, when the plugin is registered with websocket support enabled, it opens the upstream WebSock…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 19 Nov 2026 18:16:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-130647 · 7.5 HIGH — @fastify/http-proxy vulnerable to Denial of Service via a pipelined WebSocket upgrade</title>
-      <link>https://vulnogram.org/CVE-2026-130647</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-130647</guid>
-      <description>@fastify/http-proxy is a Fastify plugin that proxies HTTP and WebSocket traffic to an upstream server. In versions from 9.0.0 up to but not including 11.6.10, when the plugin is registered with websocket support enabled, a WebSocket upgrade that is p…</description>
-      <category>High</category>
-      <pubDate>Thu, 19 Nov 2026 18:14:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-130886 · 8.2 HIGH — @fastify/reply-from vulnerable to path traversal via scheme-prefixed encoded dot-segments</title>
-      <link>https://vulnogram.org/CVE-2026-130886</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-130886</guid>
-      <description>@fastify/reply-from is a Fastify plugin that forwards requests to an upstream HTTP server. In versions 12.8.1 through 12.8.3, its buildURL function checked the attacker-supplied source string for parent-directory segments, but when the source begins…</description>
-      <category>High</category>
-      <pubDate>Thu, 19 Nov 2026 18:06:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-127064 · 8.2 HIGH — @fastify/reply-from vulnerable to path traversal via semicolon path-parameter dot-segments</title>
-      <link>https://vulnogram.org/CVE-2026-127064</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-127064</guid>
-      <description>@fastify/reply-from is a Fastify plugin that forwards requests to an upstream HTTP server. In versions before 12.8.4, its buildURL function rejects parent-directory path segments by an exact string match, so a segment that carries a semicolon path pa…</description>
-      <category>High</category>
-      <pubDate>Thu, 19 Nov 2026 18:03:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-130811 · 5.3 MEDIUM — @fastify/static vulnerable to information disclosure of denied dotfiles via directory listing</title>
-      <link>https://vulnogram.org/CVE-2026-130811</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-130811</guid>
-      <description>@fastify/static is the Fastify plugin for serving static files. In versions up to and including 10.1.11, when it is configured to deny or ignore dotfiles together with directory listing enabled, a request for a denied dot-directory returns its direct…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 19 Nov 2026 17:55:20 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-115515 · 5.3 MEDIUM — @fastify/static vulnerable to route guard bypass via default index and extension resolution</title>
-      <link>https://vulnogram.org/CVE-2026-115515</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115515</guid>
-      <description>@fastify/static is the Fastify plugin for serving static files. In versions before 10.1.8, the allowedPath guard receives only the requested pathname, but the underlying send step selects the file to serve afterwards, so a request for a directory res…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 19 Nov 2026 17:48:22 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-132133 · 4.8 MEDIUM — @fastify/middie vulnerable to path-scoped middleware bypass via duplicate-slash mount path</title>
-      <link>https://vulnogram.org/CVE-2026-132133</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-132133</guid>
-      <description>@fastify/middie is the middleware engine that adds Express and Connect style middleware support to Fastify. In versions up to and including 9.3.6, middie builds the match regular expression for each path-scoped middleware from its mount path without…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 19 Nov 2026 11:36:48 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-132131 · 7.4 HIGH — @fastify/middie vulnerable to path-scoped middleware bypass via array mount-path type confusion</title>
-      <link>https://vulnogram.org/CVE-2026-132131</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-132131</guid>
-      <description>@fastify/middie is the middleware engine that adds Express and Connect style middleware support to Fastify. In versions 8.3.0 through 9.3.6, the internal helper that normalizes a path-scoped middleware&apos;s mount path only handles string inputs, but the…</description>
-      <category>High</category>
-      <pubDate>Thu, 19 Nov 2026 11:33:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-132128 · 7.4 HIGH — @fastify/middie vulnerable to path-scoped middleware bypass via Unicode case folding</title>
-      <link>https://vulnogram.org/CVE-2026-132128</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-132128</guid>
-      <description>@fastify/middie is the middleware engine that adds Express and Connect style middleware support to Fastify. In versions up to and including 9.3.6, middie does not honor the router&apos;s caseSensitive setting and matches path-scoped middleware mount paths…</description>
-      <category>High</category>
-      <pubDate>Thu, 19 Nov 2026 11:29:52 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-124724 · 7.5 HIGH — @fastify/busboy vulnerable to Denial of Service via truncated multipart part past the parts limit</title>
-      <link>https://vulnogram.org/CVE-2026-124724</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-124724</guid>
-      <description>@fastify/busboy is a streaming parser for multipart form data used by Fastify. In versions 1.0.0 through 3.2.5, when a request reaches the configured limit on the number of multipart parts, each further part is skipped without attaching an error list…</description>
-      <category>High</category>
-      <pubDate>Mon, 16 Nov 2026 13:25:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-128846 · 3.7 LOW — @fastify/busboy vulnerable to multipart file/field type confusion via chunk-dependent header parsing</title>
-      <link>https://vulnogram.org/CVE-2026-128846</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-128846</guid>
-      <description>@fastify/busboy is a streaming parser for multipart form data used by Fastify. In versions 3.2.1 through 3.2.5, the parser can interpret the same multipart bytes differently depending on how they are split across socket reads: when the sequence that…</description>
-      <category>Low</category>
-      <pubDate>Mon, 16 Nov 2026 13:21:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-128842 · 5.3 MEDIUM — @fastify/busboy vulnerable to Denial of Service via URL-encoded field size-limit bypass</title>
-      <link>https://vulnogram.org/CVE-2026-128842</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-128842</guid>
-      <description>@fastify/busboy is a streaming parser for multipart and url-encoded form data used by Fastify. In versions 1.0.0 through 3.2.5, the url-encoded parser stops accumulating a field only when the decoded length exactly equals the configured per-field siz…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 16 Nov 2026 13:18:53 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-128835 · 7.5 HIGH — @fastify/busboy vulnerable to Denial of Service via a multipart part with unterminated headers</title>
-      <link>https://vulnogram.org/CVE-2026-128835</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-128835</guid>
-      <description>@fastify/busboy is a streaming parser for multipart form data used by Fastify. In versions 1.0.0 through 3.2.5, a multipart part whose header block is never terminated before the next boundary is counted by the vendored Dicer parser as an open part t…</description>
-      <category>High</category>
-      <pubDate>Mon, 16 Nov 2026 13:16:20 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-124289 · 7.5 HIGH — @fastify/multipart vulnerable to arbitrary file write via type confusion in saveRequestFiles()</title>
-      <link>https://vulnogram.org/CVE-2026-124289</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-124289</guid>
-      <description>@fastify/multipart is the official Fastify plugin for handling multipart/form-data uploads. In versions 7.4.0 through 10.1.8, when the plugin is registered with the attachFieldsToBody option, the saveRequestFiles helper treats any object in the parse…</description>
-      <category>High</category>
-      <pubDate>Mon, 16 Nov 2026 13:09:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-110710 · 7.5 HIGH — @fastify/multipart vulnerable to Denial of Service via temporary file leak after client disconnect</title>
-      <link>https://vulnogram.org/CVE-2026-110710</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-110710</guid>
-      <description>@fastify/multipart is the official Fastify plugin for handling multipart/form-data uploads. In versions 3.0.0 through 10.1.3, temporary files written by the saveRequestFiles helper are removed only by a response hook that runs when the response finis…</description>
-      <category>High</category>
-      <pubDate>Mon, 16 Nov 2026 13:03:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-121192 · 6.8 MEDIUM — @fastify/proxy-addr vulnerable to IP spoofing via ignored IPv6 zone identifier</title>
-      <link>https://vulnogram.org/CVE-2026-121192</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-121192</guid>
-      <description>@fastify/proxy-addr determines which network hops are trusted proxies and backs Fastify&apos;s trustProxy setting, so that forwarded headers can be believed. In versions 3.0.0 through 5.1.2, when trustProxy is configured with a zoned IPv6 link-local addre…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 16 Nov 2026 12:55:59 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-126051 · 7.5 HIGH — Node.js is vulnerable to a remotely triggerable uncaught exception in TLS servers via deferred handshake callbacks</title>
-      <link>https://vulnogram.org/CVE-2026-126051</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-126051</guid>
-      <description>A deferred-callback use-after-destroy in Node.js TLS server handshake handling allows a remote, unauthenticated attacker to terminate the server process. When a TLS server uses any of the SNICallback, OCSPRequest, newSession, or resumeSession hooks,…</description>
-      <category>High</category>
-      <pubDate>Wed, 11 Nov 2026 18:35:45 GMT</pubDate>
     </item>
   </channel>
 </rss>

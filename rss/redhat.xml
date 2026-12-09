@@ -11,7 +11,120 @@
       <title>Red Hat, Inc. — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Wed, 09 Dec 2026 01:54:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:02:58 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-138620 · 8.2 HIGH — Grub2: grub2: theme-controlled viewport integer wrap allows out-of-bounds framebuffer writes via gfxmenu</title>
+      <link>https://vulnogram.org/CVE-2026-138620</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-138620</guid>
+      <description>A flaw was found in grub2. Negative width or height values from an unsigned theme file can be stored in unsigned viewport dimensions. Integer wrap in viewport clamping can leave an oversized viewport, allowing graphical menu drawing to write past the…</description>
+      <category>High</category>
+      <pubDate>Wed, 09 Dec 2026 13:28:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-136678 · 7.5 HIGH — Grub2: grub2: out-of-bounds null write in xfs single-extent directory parsing via untrusted leaf_count</title>
+      <link>https://vulnogram.org/CVE-2026-136678</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136678</guid>
+      <description>A flaw was found in grub2&apos;s XFS filesystem driver. When parsing a single-extent XFS directory, grub2 uses an untrusted on-disk leaf_count to compute the end of directory entries without adequate bounds checks. A local attacker who can present a craft…</description>
+      <category>High</category>
+      <pubDate>Wed, 09 Dec 2026 13:28:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-136524 · 8.2 HIGH — Grub2: grub2: incomplete doubly-linked list repair in read_command_list() leaves stale prev after dyncmd removal</title>
+      <link>https://vulnogram.org/CVE-2026-136524</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136524</guid>
+      <description>A flaw was found in GRUB2. Incomplete repair of the doubly linked command list when removing DYNCMD entries in read_command_list() leaves a successor command&apos;s prev pointer referencing freed memory. An attacker who can modify unsigned ESP files such…</description>
+      <category>High</category>
+      <pubDate>Wed, 09 Dec 2026 13:27:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147431 · 7.5 HIGH 🌩️ — Io.netty/netty-codec-http2: netty: http/2 :authority userinfo is forwarded as http/1 host during downgrade</title>
+      <link>https://vulnogram.org/CVE-2026-147431</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147431</guid>
+      <description>Netty&apos;s HTTP/2 to HTTP/1 request conversion does not validate the `:authority` pseudo-header for userinfo. A request with `:scheme` set to `http` or `https` and an `:authority` value containing the deprecated userinfo subcomponent (for example `trust…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Wed, 09 Dec 2026 07:50:25 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147430 · 7.5 HIGH 🌩️ — Io.netty/netty-codec-http3: netty: http/3 :authority userinfo is forwarded as http/1 host during downgrade</title>
+      <link>https://vulnogram.org/CVE-2026-147430</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147430</guid>
+      <description>Netty&apos;s HTTP/3-to-HTTP/1 conversion in `netty-codec-http3` maps the HTTP/3 `:authority` pseudo-header directly to an HTTP/1 `Host` header without validating it. For `http` and `https` requests, RFC 9114 forbids userinfo in `:authority`, and RFC 9110…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Wed, 09 Dec 2026 07:50:19 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147425 · 7.5 HIGH 🌩️ — Io.netty/netty-codec-mqtt: netty mqtt codec uses attacker-declared remaining length as arraylist capacity in suback/unsuback, enabling heap-exhaustion dos</title>
+      <link>https://vulnogram.org/CVE-2026-147425</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147425</guid>
+      <description>Netty&apos;s MQTT codec trusts the attacker-declared Remaining Length of an inbound `SUBACK` or `UNSUBACK` packet. `MqttDecoder.decodeSubackPayload()` and `MqttDecoder.decodeUnsubAckPayload()` pass the value derived from it (`bytesRemainingInVariablePart`…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Wed, 09 Dec 2026 07:50:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147423 · 7.5 HIGH 🌩️ — Io.netty/netty-codec-http2: netty: http/2 header name used as a format string in hpackdecoder allows cpu and memory amplification</title>
+      <link>https://vulnogram.org/CVE-2026-147423</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147423</guid>
+      <description>`HpackDecoder` in `netty-codec-http2` builds a stream error for failed HPACK header validation by passing the validation exception&apos;s message as the format string to `Http2Exception.streamError(...)`. That message already contains the peer-supplied he…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Wed, 09 Dec 2026 07:50:08 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147420 · 7.5 HIGH 🌩️ — Io.netty/netty-codec-http: netty: http request smuggling in netty-codec-http: the body of a request rejected via expect is re-parsed as a new request</title>
+      <link>https://vulnogram.org/CVE-2026-147420</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147420</guid>
+      <description>When `HttpObjectAggregator` rejects a request that carries an `Expect` header, `HttpObjectDecoder` resets its state without consuming the request body. If the client has already sent the body without waiting for the response, those bytes remain in th…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Wed, 09 Dec 2026 07:50:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147419 · 7.5 HIGH 🌩️ — Io.netty/netty-codec-http: netty: http request-line injection of control characters (htab, nul, vt, ff, del) via httputil.isencodingsafestartlinetoken (incomplete fix of cve-2025-67735)</title>
+      <link>https://vulnogram.org/CVE-2026-147419</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147419</guid>
+      <description>The fix for CVE-2025-67735 in `netty-codec-http` is incomplete. `HttpUtil.isEncodingSafeStartLineToken` rejects only CR, LF and SP in the request-target and in custom method names. It accepts all other control characters (`0x00`-`0x1F`, including HTA…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Wed, 09 Dec 2026 07:49:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147411 · 7.5 HIGH 🌩️ — Io.netty/netty-codec-stomp: netty: repeated stomp header parsing starves event loops</title>
+      <link>https://vulnogram.org/CVE-2026-147411</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147411</guid>
+      <description>Netty&apos;s STOMP codec (netty-codec-stomp) is vulnerable to denial of service through excessive CPU consumption during repeated STOMP header parsing. A remote peer can send crafted STOMP frames such that the time spent parsing headers on the decoding th…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Wed, 09 Dec 2026 07:49:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147406 · 7.5 HIGH 🌩️ — Io.netty/netty-transport-classes-kqueue: netty kqueue transport leaks channels/file descriptors on tcp rst after half-close (allow_half_closure)</title>
+      <link>https://vulnogram.org/CVE-2026-147406</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147406</guid>
+      <description>Netty&apos;s kqueue native transport does not detect a TCP connection reset (RST) that arrives after the remote peer has half-closed the connection. When a channel has `ALLOW_HALF_CLOSURE` enabled, receiving a FIN causes the transport to shut down input,…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Wed, 09 Dec 2026 07:49:23 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147024 · 8 HIGH — Openshift-console: openshift-console: same-site websocket origin bypass can use the visiting user&apos;s console session</title>
+      <link>https://vulnogram.org/CVE-2026-147024</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147024</guid>
+      <description>A flaw was found in the OpenShift Console. WebSocket upgrade requests bypass Origin validation because the CSRF safe-method return occurs before the WebSocket Origin check. A tenant who can publish a Route in the same site as the console can host a p…</description>
+      <category>High</category>
+      <pubDate>Wed, 09 Dec 2026 07:48:19 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-86329 · 9.8 CRITICAL 🌩️ — Noobaa-core: noobaa-core: authentication bypass via unauthenticated account creation in account_api</title>
+      <link>https://vulnogram.org/CVE-2026-86329</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-86329</guid>
+      <description>A flaw was found in the account_api.create_account endpoint of NooBaa, the Multi-Cloud Object Gateway used in OpenShift Data Foundation. The management API fails to require authentication or verify existing administrative state before allowing the cr…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
+      <pubDate>Wed, 09 Dec 2026 07:46:32 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-141373 · 9.9 CRITICAL — Operator-framework-olm, k8s.io/client-go: operator-framework-olm: catalog-operator service account token disclosure via crafted owner references</title>
       <link>https://vulnogram.org/CVE-2026-141373</link>
@@ -321,123 +434,6 @@
       <category>Medium</category>
       <category>Network Exploitable</category>
       <pubDate>Wed, 02 Dec 2026 19:46:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-142441 · 7.5 HIGH 🌩️ — Io.netty/netty-handler: netty: missing rule-type check in sortandfilter() allows ip allow-list bypass via erased reject rules</title>
-      <link>https://vulnogram.org/CVE-2026-142441</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142441</guid>
-      <description>A flaw was found in netty-handler. When processing IP (Internet Protocol) access control rules, the filter improperly de-duplicates nested network ranges without checking whether a rule permits or blocks connections. This flaw allows a remote attacke…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 02 Dec 2026 19:44:58 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-142457 · 5.3 MEDIUM 🌩️ — Io.netty/netty-codec-http: netty: unbounded per-connection queue growth in websocketserverextensionhandler leads to denial of service</title>
-      <link>https://vulnogram.org/CVE-2026-142457</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142457</guid>
-      <description>Netty&apos;s WebSocketServerExtensionHandler keeps a per-connection queue of negotiated WebSocket extensions (validExtensions). An entry is added for every inbound HttpRequest and removed only when the application writes an HttpResponse. The queue has no…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 02 Dec 2026 18:28:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-142455 · 5.3 MEDIUM 🌩️ — Io.netty/netty-codec-http: netty: httpcontentdecompressor brotli maxallocation incomplete fix permits 64 kib output buffers below cap</title>
-      <link>https://vulnogram.org/CVE-2026-142455</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142455</guid>
-      <description>A flaw was found in netty-codec-http. A remote attacker can exploit this vulnerability by sending a Brotli-compressed HTTP request body to an application configured with a custom memory allocation limit. Due to improper buffer size enforcement during…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 02 Dec 2026 18:27:56 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-142454 · 5.3 MEDIUM 🌩️ — Io.netty/netty-codec-http: netty: http/1 request-line http-version boundary control bytes are silently normalized</title>
-      <link>https://vulnogram.org/CVE-2026-142454</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142454</guid>
-      <description>A flaw was found in netty-codec-http. A remote attacker can exploit this issue by sending HTTP (Hypertext Transfer Protocol) requests containing leading control characters in the request line. Because the component improperly trims these control char…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 02 Dec 2026 18:27:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-142453 · 5.3 MEDIUM 🌩️ — Io.netty/netty-codec-http3: netty: abandoned http/3 qpack streams keep blocked-stream slots (incomplete fix for cve-2026-48748)</title>
-      <link>https://vulnogram.org/CVE-2026-142453</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142453</guid>
-      <description>A flaw was found in the Netty HTTP/3 codec component. When a header decoding operation waits for missing table entries and the stream is abandoned, Netty fails to properly release the blocked stream counter. A remote attacker can exploit this issue b…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 02 Dec 2026 18:27:48 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-142452 · 5.3 MEDIUM 🌩️ — Io.netty/netty-codec-http: netty: httppostrequestencoder emits crlf in multipart filename/contenttype as part headers</title>
-      <link>https://vulnogram.org/CVE-2026-142452</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142452</guid>
-      <description>A flaw was found in netty-codec-http. A remote attacker can exploit this issue by providing file upload metadata containing carriage return and line feed (CRLF) sequences. This flaw allows the attacker to inject arbitrary HTTP headers into outbound r…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 02 Dec 2026 18:27:44 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-142451 · 5.3 MEDIUM 🌩️ — Io.netty/netty-codec-http: netty: corshandler omits vary: origin for the null-origin branch</title>
-      <link>https://vulnogram.org/CVE-2026-142451</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142451</guid>
-      <description>A flaw was found in netty-codec-http. When handling HTTP requests with a null origin value, the component fails to include the Vary: Origin response header. An unauthenticated remote attacker can exploit this vulnerability by submitting requests with…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 02 Dec 2026 18:27:42 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-142442 · 5.3 MEDIUM 🌩️ — Io.netty/netty-codec-socks: netty: signed/unsigned conversion in socksinitrequestdecoder leads to auth-scheme bypass</title>
-      <link>https://vulnogram.org/CVE-2026-142442</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142442</guid>
-      <description>A flaw was found in netty-codec-socks. A remote attacker can exploit this issue by sending a Socket Secure 5 (SOCKS5) handshake request specifying 128 or more authentication methods, causing the server to misinterpret the method count as a negative v…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 02 Dec 2026 18:27:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-142439 · 5.3 MEDIUM 🌩️ — Io.netty/netty-transport-classes-io_uring: netty: iouringbufferring.nextbid() predicts wrong buffer id under recvsend_bundle</title>
-      <link>https://vulnogram.org/CVE-2026-142439</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142439</guid>
-      <description>A flaw was found in Netty&apos;s io_uring (a Linux asynchronous input/output framework) transport component. A remote attacker could exploit this vulnerability by sending specific network data patterns when receive/send buffer bundling is enabled, causing…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 02 Dec 2026 18:27:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-142456 · 8.2 HIGH 🌩️ — Io.netty/netty-codec-haproxy: netty: nested haproxy ssl tlvs re-encode with inconsistent proxy v2 length (tlv injection/desync)</title>
-      <link>https://vulnogram.org/CVE-2026-142456</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142456</guid>
-      <description>A flaw was found in netty-codec-haproxy. When processing PROXY v2 header messages containing nested Secure Sockets Layer (SSL) Type-Length-Value (TLV) entries, the encoder incorrectly calculates message length fields. A remote attacker can exploit th…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 02 Dec 2026 18:27:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-142450 · 7.5 HIGH 🌩️ — Io.netty/netty-codec-http2: netty: netty-codec-http2 unbounded growth of pending hpack dynamic-table-size-update buffer</title>
-      <link>https://vulnogram.org/CVE-2026-142450</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142450</guid>
-      <description>A flaw was found in Netty&apos;s HTTP/2 codec (netty-codec-http2). An unauthenticated remote attacker could exploit this vulnerability by sending numerous HTTP/2 settings frames with header table size updates while keeping connections open without sending…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 02 Dec 2026 18:27:18 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-142445 · 7.5 HIGH 🌩️ — Io.netty/netty-codec-xml: netty: xmlframedecoder quadratic cpu exhaustion via trickled unbalanced element (incomplete fix of cve-2026-73507)</title>
-      <link>https://vulnogram.org/CVE-2026-142445</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142445</guid>
-      <description>A flaw was found in the XmlFrameDecoder component of netty-codec-xml. An unauthenticated remote attacker can exploit this issue by sending incomplete XML data in small, slow transmissions. Because the application rescans the entire data buffer upon r…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 02 Dec 2026 18:27:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-142444 · 7.5 HIGH 🌩️ — Io.netty/netty-codec-base: io.netty/netty-codec: netty: delimiterbasedframedecoder non-line delimiter causes quadratic cpu exhaustion</title>
-      <link>https://vulnogram.org/CVE-2026-142444</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142444</guid>
-      <description>A flaw was found in Netty&apos;s delimiter-based frame decoder. An unauthenticated remote attacker could exploit this vulnerability by sending a network data stream that lacks expected delimiters across multiple segments. Because the decoder rescans the a…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 02 Dec 2026 18:27:07 GMT</pubDate>
     </item>
   </channel>
 </rss>

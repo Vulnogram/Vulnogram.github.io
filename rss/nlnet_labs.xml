@@ -11,7 +11,95 @@
       <title>NLnet Labs — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Wed, 09 Dec 2026 01:54:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:02:59 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-137154 · 5.3 MEDIUM — Possible denial of service with tcp-connection-limit</title>
+      <link>https://vulnogram.org/CVE-2026-137154</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-137154</guid>
+      <description>In NLnet Labs Unbound, 1.23.0 up to and including version 1.26.2, when the ``tcp-connection-limit`` is used and its limit is reached, Unbound does not acocunt properly for the now closed connection and leaves a pointer dangling. On listener teardown…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 09 Dec 2026 11:17:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-134918 · 5.3 MEDIUM — Possible crash when combining fast_reload and logically malformed configuration</title>
+      <link>https://vulnogram.org/CVE-2026-134918</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134918</guid>
+      <description>In NLnet Labs Unbound, 1.23.0 up to and including version 1.26.2, when ``fast_reload`` is used with a logically malformed configuration (e.g., a disallowed value that is detected only while setting up Unbound, after successful configuration parsing)…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 09 Dec 2026 11:17:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-134912 · 3.7 LOW — Case-sensitive comparison for DNS64 PTR query can partially deny synthesis</title>
+      <link>https://vulnogram.org/CVE-2026-134912</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134912</guid>
+      <description>In NLnet Labs Unbound, 1.5.0 up to and including version 1.26.2, when the dns64 module is enabled, PTR synthesis is decided by a case-sensitive comparison to lowercase &apos;ip6.arpa.&apos;. A single PTR query for a 32-nibble ip6.arpa name with the suffix in a…</description>
+      <category>Low</category>
+      <pubDate>Wed, 09 Dec 2026 11:16:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-134909 · 6.4 MEDIUM — Race condition on TCP outbound traffic could lead to denial of service</title>
+      <link>https://vulnogram.org/CVE-2026-134909</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134909</guid>
+      <description>In NLnet Labs Unbound, 1.13.0 up to and including version 1.26.2, its TCP outbound path reuses one connection to send and read at the same time controlled by a state flag. When an in-progress query is freed, the write state on its connection is clear…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 09 Dec 2026 11:15:57 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-134904 · 5.3 MEDIUM — Possible crash when combining fast_reload, respip and tags</title>
+      <link>https://vulnogram.org/CVE-2026-134904</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134904</guid>
+      <description>In NLnet Labs Unbound, 1.23.0 up to and including version 1.26.2, the fast_reload remote control functionality allows for updating a whole configuration on the fly. The no-pause option (``+p``) allows for lower reload times by updating options in seq…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 09 Dec 2026 11:15:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-133572 · 5.9 MEDIUM — Leak of uninitialized heap memory on the cleartext error path of DNSCrypt processing</title>
+      <link>https://vulnogram.org/CVE-2026-133572</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133572</guid>
+      <description>In NLnet Labs Unbound, 1.9.0 up to and including version 1.26.2, there is an error path when processing cleartext messages over the DNSCrypt port that returns the contents of the whole buffer for TCP queries. Unbound allocates TCP DNSCrypt buffer(s)…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 09 Dec 2026 11:15:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-133569 · 9.3 CRITICAL — Possible arbitrary code execution when jostling a DNS-over-QUIC stream</title>
+      <link>https://vulnogram.org/CVE-2026-133569</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133569</guid>
+      <description>In NLnet Labs Unbound, 1.22.0 up to and including version 1.26.2, during mesh query jostling, cleanup of a request belonging to one DNS-over-QUIC (DoQ) connection can perform a stream lookup through a different, currently executing connection. When t…</description>
+      <category>Critical</category>
+      <pubDate>Wed, 09 Dec 2026 11:13:52 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-133557 · 9.3 CRITICAL — Possible arbitrary code execution via the DNS-over-QUIC acknowledgment callback</title>
+      <link>https://vulnogram.org/CVE-2026-133557</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133557</guid>
+      <description>In NLnet Labs Unbound, 1.22.0 up to and including version 1.26.2, the DNS-over-QUIC (DoQ) client answer buffer is freed when Unbound acknowledges the buffer&apos;s content length. However, there are 2 extra bytes (2-byte length prefix) that Unbound does n…</description>
+      <category>Critical</category>
+      <pubDate>Wed, 09 Dec 2026 11:13:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-131913 · 7.5 HIGH — CONNECTION_CLOSE with empty reason crashes the DNS-over-QUIC logging path at verbosity 3 and above</title>
+      <link>https://vulnogram.org/CVE-2026-131913</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-131913</guid>
+      <description>When NLnet Labs Unbound, 1.22.0 up to and including version 1.26.2, runs with a verbosity value of 3 or higher and the DNS-over-QUIC (DoQ) listener is active, receiving a QUIC CONNECTION_CLOSE frame with a zero-length reason field crashes the process…</description>
+      <category>High</category>
+      <pubDate>Wed, 09 Dec 2026 11:13:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-129515 · 7.5 HIGH — Crash on empty CNAME RRset on ANY and RRSIG queries</title>
+      <link>https://vulnogram.org/CVE-2026-129515</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129515</guid>
+      <description>In NLnet Labs Unbound, up to and including version 1.26.2, a malicious actor who controls an authoritative server for a delegated zone can crash the resolver with one crafted response to an ANY or RRSIG query. The response places an RRSIG covering CN…</description>
+      <category>High</category>
+      <pubDate>Wed, 09 Dec 2026 11:13:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-129554 · 5.9 MEDIUM — Possible heap use-after-free when a client query over a stream transport is jostled out</title>
+      <link>https://vulnogram.org/CVE-2026-129554</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129554</guid>
+      <description>The Unbound mesh has an upper limit on the number of client queries it can process per thread (``num-queries-per-thread``). When the limit is reached, it jostles out one old query before accepting a new one. Up to and including version 1.26.2, if the…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 09 Dec 2026 10:59:21 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-119069 · 5.3 MEDIUM — Routinator may keep some data from a rejected publication point.</title>
       <link>https://vulnogram.org/CVE-2026-119069</link>
@@ -323,94 +411,6 @@
       <description>In NLnet Labs Unbound 1.7.0 up to and including 1.25.1, when the &apos;dnscrypt:&apos; clause lists more &apos;dnscrypt-provider-cert:&apos; files than there are matching &apos;dnscrypt-secret-key:&apos; files, Unbound fills only the matched prefix and leaves the tail slots at th…</description>
       <category>Medium</category>
       <pubDate>Wed, 22 Jul 2026 13:10:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-55973 · 7.5 HIGH — &apos;dns-error-reporting: yes&apos; leads to stack buffer overflow</title>
-      <link>https://vulnogram.org/CVE-2026-55973</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-55973</guid>
-      <description>In NLnet Labs Unbound 1.23.0 up to and including 1.25.1, when &apos;dns-error-reporting: yes&apos; is set, the EDNS Report-Channel option (code 18) from the last upstream response is read and uses the option&apos;s length as the length of the agent domain. When a d…</description>
-      <category>High</category>
-      <pubDate>Wed, 22 Jul 2026 13:09:50 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-55717 · 5.9 MEDIUM — &apos;serve-expired-client-timeout&apos; and &apos;response-ip&apos; CNAME redirect could lead to a crash</title>
-      <link>https://vulnogram.org/CVE-2026-55717</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-55717</guid>
-      <description>In NLnet Labs Unbound 1.10.0 up to and including 1.25.1, when &apos;serve-expired: yes&apos; is set together with a &apos;response-ip: &lt;net&gt; redirect&apos; /&apos;response-ip-data: &lt;net&gt; CNAME &lt;target&gt;&apos; rule (or the RPZ &apos;rpz-cname-override&apos; equivalent), a remote client who c…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 22 Jul 2026 13:09:40 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-55708 · 3.1 LOW — Privacy/configuration issue when adding local data in views through &apos;unbound-control&apos;</title>
-      <link>https://vulnogram.org/CVE-2026-55708</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-55708</guid>
-      <description>In NLnet Labs Unbound 1.6.0 up to and including 1.25.1, the &apos;view_local_data&apos; and &apos;view_local_datas&apos; commands of &apos;unbound-control&apos; create a bare local zones tree for an already configured named view when the view is configured with no local data to b…</description>
-      <category>Low</category>
-      <pubDate>Wed, 22 Jul 2026 13:09:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-54478 · 3.7 LOW — DNS Cookie bypass when combined with proxy-protocol use</title>
-      <link>https://vulnogram.org/CVE-2026-54478</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-54478</guid>
-      <description>In NLnet Labs Unbound 1.18.0 up to and including 1.25.1, when Unbound listens on a &apos;proxy-protocol-port&apos; interface with &apos;answer-cookie: yes&apos;, the RFC 9018 server-cookie SipHash is computed over the proxy&apos;s wire address instead of the PROXYv2-declared…</description>
-      <category>Low</category>
-      <pubDate>Wed, 22 Jul 2026 13:09:18 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-52863 · 5.9 MEDIUM — Memory corruption could lead to crash and denial of service</title>
-      <link>https://vulnogram.org/CVE-2026-52863</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-52863</guid>
-      <description>In NLnet Labs Unbound 1.25.0 up to and including 1.25.1, a fix that makes the &apos;respip&apos; and &apos;dns64&apos; modules work together, creates a shallow copy of the view name in effect that could lead to memory corruption if the owner of the original view name is…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 22 Jul 2026 13:09:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-50252 · 5.7 MEDIUM — Possible cache poisoning attack by mapping source port population per thread</title>
-      <link>https://vulnogram.org/CVE-2026-50252</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-50252</guid>
-      <description>In NLnet Labs Unbound 1.4.22 up to and including 1.25.1, UDP source port is randomized and intended to serve as a secret value that increases the entropy of DNS transactions. When resolver load balancing policies depend on the source port while their…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 22 Jul 2026 13:08:54 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-50251 · 5.3 MEDIUM — Attacker supplied &apos;0.0.0.0&apos;/&apos;::&apos; glue triggers defensive full-cache flush</title>
-      <link>https://vulnogram.org/CVE-2026-50251</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-50251</guid>
-      <description>In NLnet Labs Unbound up to and including version 1.25.1, when &apos;unwanted-reply-threshold&apos; is enabled (set to any value greater than zero), glue records of 0.0.0.0/::0 can short-circuit Unbound, on systems that can direct such traffic, by issuing DNS…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 22 Jul 2026 13:08:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-50248 · 6.5 MEDIUM — BOGUS configured primary hostname accepted for XFR in auth/rpz zones</title>
-      <link>https://vulnogram.org/CVE-2026-50248</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-50248</guid>
-      <description>In NLnet Labs Unbound 1.7.0 up to and including 1.25.1, when an auth/rpz zone has a configured primary hostname that resolves to BOGUS A/AAAA, it is still considered as a possible XFR endpoint. A malicious actor that can spoof the hostname&apos;s A/AAAA r…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 22 Jul 2026 13:08:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-50243 · 6.3 MEDIUM — &apos;response-ip&apos;/&apos;rpz&apos; can rewrite BOGUS answers instead of returning SERVFAIL</title>
-      <link>https://vulnogram.org/CVE-2026-50243</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-50243</guid>
-      <description>In NLnet Labs Unbound 1.6.2 up to and including 1.25.1, when Unbound is configured with the &apos;respip&apos; module in front of the validator together with a &apos;response-ip&apos; redirect rule or an RPZ file with an RPZ-IP trigger, the rewriting handler does not ch…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 22 Jul 2026 13:08:21 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-50046 · 5.9 MEDIUM — Possible heap use-after-free in an error path when a DoT forwarded query is jostled out</title>
-      <link>https://vulnogram.org/CVE-2026-50046</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-50046</guid>
-      <description>In NLnet Labs Unbound 1.15.0 up to and including 1.25.1, the TLS server name used for DNS-over-TLS (DoT) forwarded queries is tied to a struct&apos;s (&apos;serviced_query&apos;) lifetime but also referenced by another struct (&apos;waiting_tcp&apos;). When the owning struct…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 22 Jul 2026 13:08:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-50045 · 5.3 MEDIUM — &apos;max-global-quota&apos; reset by DNSSEC validation restarts</title>
-      <link>https://vulnogram.org/CVE-2026-50045</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-50045</guid>
-      <description>In NLnet Labs Unbound 1.22.0 up to and including 1.25.1, a single client query for a deeply nested name under a DNSSEC-signed parent can cause Unbound to send more upstream packets per client query than the configured &apos;max-global-quota&apos;. This effecti…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 22 Jul 2026 13:07:55 GMT</pubDate>
     </item>
   </channel>
 </rss>
