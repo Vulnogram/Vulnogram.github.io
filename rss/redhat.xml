@@ -11,7 +11,408 @@
       <title>Red Hat, Inc. — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 04:58:19 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:48:35 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-149375 · 4.4 MEDIUM — Librepo: librepo: null pointer dereference when parsing crafted repository metadata (dos)</title>
+      <link>https://vulnogram.org/CVE-2026-149375</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-149375</guid>
+      <description>A flaw was found in librepo, the library Red Hat Enterprise Linux package-management tools use to download and read repository information: crafted metadata served by a malicious or compromised repository endpoint can crash the client process during…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 15:58:56 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146724 · 3.3 LOW — Rsyslog: rsyslog: log spoofing via terminal escape sequence injection in imklog</title>
+      <link>https://vulnogram.org/CVE-2026-146724</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146724</guid>
+      <description>A flaw was found in rsyslog. Kernel log messages processed by the imklog module bypass control-character sanitization, allowing a local unprivileged user to inject terminal escape sequences using a crafted process name. This issue enables an attacker…</description>
+      <category>Low</category>
+      <pubDate>Thu, 10 Dec 2026 15:58:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146723 · 3.3 LOW — Rsyslog: rsyslog: kernel log record manipulation via secondary pri token re-parsing</title>
+      <link>https://vulnogram.org/CVE-2026-146723</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146723</guid>
+      <description>A flaw was found in rsyslog&apos;s kernel logging module (imklog). A local user can exploit this vulnerability by submitting log entries containing secondary Priority (PRI) tokens, which define log classification metadata. The module improperly re-parses…</description>
+      <category>Low</category>
+      <pubDate>Thu, 10 Dec 2026 15:58:34 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146721 · 5.5 MEDIUM — Rsyslog: rsyslog: denial of service via oversized journal fields</title>
+      <link>https://vulnogram.org/CVE-2026-146721</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146721</guid>
+      <description>A flaw was found in rsyslog&apos;s imjournal module. A local attacker with permission to write system logs can submit oversized log entries, which are loaded directly into memory before size or rate limits are enforced. This can exhaust available memory a…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 15:57:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146719 · 5.5 MEDIUM — Rsyslog: rsyslog: denial of service via file descriptor leak in imuxsock plugin</title>
+      <link>https://vulnogram.org/CVE-2026-146719</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146719</guid>
+      <description>A flaw was found in the imuxsock plugin of rsyslog. A local attacker can cause a Denial of Service (DoS) by sending file descriptors over the local logging socket. Because the application fails to properly close these file descriptors, an attacker ca…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 15:57:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146718 · 5.3 MEDIUM 🌩️ — Rsyslog: rsyslog: peer authentication bypass via improper certificate subject validation</title>
+      <link>https://vulnogram.org/CVE-2026-146718</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146718</guid>
+      <description>A flaw was found in rsyslog. When using the GnuTLS stream driver configured for certificate name authentication, rsyslog incorrectly verifies peer identities by searching the entire certificate subject text for a name pattern rather than properly par…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 15:57:15 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146714 · 5.9 MEDIUM 🌩️ — Librelp: librelp: information disclosure via missing server certificate verification</title>
+      <link>https://vulnogram.org/CVE-2026-146714</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146714</guid>
+      <description>A flaw was found in librelp. When a Reliable Event Logging Protocol (RELP) client configured with Transport Layer Security (TLS) specifies server verification parameters but does not provide its own client certificate, the library silently disables s…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 15:57:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146715 · 5.9 MEDIUM 🌩️ — Librelp: librelp: log interception and spoofing via improper tls certificate validation</title>
+      <link>https://vulnogram.org/CVE-2026-146715</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146715</guid>
+      <description>A flaw was found in librelp. When using the OpenSSL driver with Transport Layer Security (TLS) enabled and no Certificate Authority (CA) file configured, the library improperly accepts any certificate from the system&apos;s default trust store. A remote a…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 15:57:10 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147325 · 4.3 MEDIUM — Pulpcore: directory allowlists accept sibling paths</title>
+      <link>https://vulnogram.org/CVE-2026-147325</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147325</guid>
+      <description>A **path traversal** vulnerability has been found in the validate_url function in repository.py of the file import handling in the **Pulpcore** package. The check compares the resolved path with the start of each configured directory. A directory who…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 15:55:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-116611 · 5.4 MEDIUM 🌩️ — Gstreamer1-plugins-bad-free: gstreamer1-plugins-bad-free: vmncdec stale cursor buffers cause heap oob read on pixel-format change</title>
+      <link>https://vulnogram.org/CVE-2026-116611</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-116611</guid>
+      <description>A flaw was found in the VMnc video decoder (vmncdec) in GStreamer&apos;s gst-plugins-bad package. When a specially crafted VMnc media stream changes its pixel format after a cursor has been displayed, the decoder fails to reinitialize the cursor image buf…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 11:08:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-2574 · 5.4 MEDIUM 🌩️ — Glib-networking: glib-networking: denial of service and information disclosure via crafted tls client-ca list</title>
+      <link>https://vulnogram.org/CVE-2026-2574</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-2574</guid>
+      <description>A flaw was found in glib-networking. A malicious Transport Layer Security (TLS) server can exploit an out-of-bounds read and invalid free vulnerability when a client using the OpenSSL backend connects. By advertising a specially crafted client-CA lis…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 10:12:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-149279 · 5.3 MEDIUM — Io.quarkiverse.mcp/quarkus-mcp-server-core: quarkus mcp server: regular expression denial of service in resource template uri matching</title>
+      <link>https://vulnogram.org/CVE-2026-149279</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-149279</guid>
+      <description>The URI of every registered resource template in the Quarkus MCP server (io.quarkiverse.mcp:quarkus-mcp-server-core) is compiled into a regular expression in which each template variable becomes an unanchored ([^/]+) capture group and the surrounding…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 09:55:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146722 · 3.3 LOW — Rsyslog: rsyslog: log forging via improper control character sanitization in imjournal plugin</title>
+      <link>https://vulnogram.org/CVE-2026-146722</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146722</guid>
+      <description>A flaw was found in rsyslog. A local unprivileged user who can submit system journal entries can inject control characters, such as line feeds, into log tag fields because the imjournal input plugin only sanitizes null bytes. An attacker can exploit…</description>
+      <category>Low</category>
+      <pubDate>Thu, 10 Dec 2026 09:15:58 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146712 · 3.7 LOW 🌩️ — Rsyslog: rsyslog7: rsyslog: template option.json/sql/stdsql disclose memory for messages containing a nul byte</title>
+      <link>https://vulnogram.org/CVE-2026-146712</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146712</guid>
+      <description>A flaw was found in rsyslog. An attacker capable of submitting log inputs containing null bytes can trigger an out-of-bounds memory read when template-level escaping options are enabled. This issue occurs because the template processor incorrectly ha…</description>
+      <category>Low</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 09:14:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147584 · 5.8 MEDIUM — Jboss-vfs: incorrect `virtualfilepermission.implies()` path matching leads to securitymanager authorization bypass</title>
+      <link>https://vulnogram.org/CVE-2026-147584</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147584</guid>
+      <description>A flaw was found in jboss-vfs. An improper path permission validation mechanism in the VirtualFilePermission class allows an attacker to bypass access controls. Because path evaluations check directory segment structures rather than actual path strin…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 09:14:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147351 · 5.3 MEDIUM 🌩️ — 389-ds-base: 389-ds-base: stack-based buffer overflow and out-of-bounds read in phonetic matching of ldap approximate-search filters</title>
+      <link>https://vulnogram.org/CVE-2026-147351</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147351</guid>
+      <description>A stack-based buffer overflow and an out-of-bounds read were found in 389-ds-base&apos;s phonetic/soundex attribute-matching code. An unauthenticated attacker able to submit an LDAP search request with an approximate-match (&quot;~=&quot;) filter against an attribu…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 09:14:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-116470 · 4.4 MEDIUM — Keycloak-services: keycloak-services: scim user listing endpoint returns full pii without per-user view authorization check</title>
+      <link>https://vulnogram.org/CVE-2026-116470</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-116470</guid>
+      <description>A flaw was found in the SCIM user listing endpoint of Keycloak, an open-source identity and access management solution. The issue occurs because the endpoint fails to perform per-user VIEW authorization checks when returning user lists. This allows a…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 08:58:56 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147725 · 5.9 MEDIUM 🌩️ — Tftp: tftp client: data corruption via missing source validation</title>
+      <link>https://vulnogram.org/CVE-2026-147725</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147725</guid>
+      <description>A flaw was found in the TFTP client. The client fails to validate the source network address or Transfer Identifier (TID) of incoming User Datagram Protocol (UDP) packets during an active transfer. An unauthenticated remote attacker can exploit this…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 08:16:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-148848 · 4.2 MEDIUM — Keycloak-services: keycloak-services: client minimum acr value not enforced for conditional otp flows</title>
+      <link>https://vulnogram.org/CVE-2026-148848</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-148848</guid>
+      <description>A flaw was found in the Keycloak identity and access management server. The Minimum ACR Value setting, which is intended to enforce a specific level of authentication (such as multi-factor authentication) for a client, is not correctly checked when a…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 08:13:23 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-148844 · 6.8 MEDIUM 🌩️ — Keycloak-services: keycloak-services: refresh token reuse detection bypass via silent re-authorization</title>
+      <link>https://vulnogram.org/CVE-2026-148844</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-148844</guid>
+      <description>A flaw was found in the refresh token handling logic of keycloak-services, the core component of the Keycloak identity provider. The issue occurs when the system&apos;s refresh token reuse detection is bypassed because it only invalidates the client-level…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 08:13:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-148842 · 5.3 MEDIUM — Keycloak-services: keycloak-services: client policy flow replacement inherits earlier loa</title>
+      <link>https://vulnogram.org/CVE-2026-148842</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-148842</guid>
+      <description>A flaw was found in the client policy engine of Keycloak, an open-source identity and access management solution. When multiple client policies are configured to apply to the same request, a subsequent policy that changes the authentication flow may…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 08:13:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146711 · 5.3 MEDIUM 🌩️ — Librelp: librelp: synchronous reverse-dns lookup at accept time allows remote denial of relp reception</title>
+      <link>https://vulnogram.org/CVE-2026-146711</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146711</guid>
+      <description>This flaw entry was automatically created by SACI, an agentic triage system using AI. You should REVIEW all the information carefully and edit as necessary BEFORE creating trackers or making it public. You can find the investigation notes in the inte…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 08:11:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146709 · 7.5 HIGH 🌩️ — Librelp: librelp: peer authentication bypass via improper tls peer validation</title>
+      <link>https://vulnogram.org/CVE-2026-146709</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146709</guid>
+      <description>A flaw was found in librelp. An attacker on the network can bypass peer authentication to inject forged log entries or intercept sensitive log data. This issue occurs when Transport Layer Security (TLS) is configured with a list of permitted peers bu…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 08:11:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146710 · 5.3 MEDIUM 🌩️ — Librelp: librelp: memory leak in openssl tls backend allows remote denial of service via repeated connections to a relp tls listener</title>
+      <link>https://vulnogram.org/CVE-2026-146710</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146710</guid>
+      <description>This flaw entry was automatically created by SACI, an agentic triage system using AI. You should REVIEW all the information carefully and edit as necessary BEFORE creating trackers or making it public. You can find the investigation notes in the inte…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 08:11:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-101291 · 5.9 MEDIUM 🌩️ — Qemu-kvm: websocket server input can grow rawinput without bound, enabling remote dos under backpressure</title>
+      <link>https://vulnogram.org/CVE-2026-101291</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-101291</guid>
+      <description>A flaw was found in QEMU&apos;s WebSocket server implementation. The qio_channel_websock_set_watch method checks that the encinput buffer does not exceed a maximum limit but fails to check the rawinput buffer size. Since data read into encinput is usually…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 08:01:57 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-143952 · 5.5 MEDIUM — Dbus: dbus: dbus-daemon denial of service via forged replies</title>
+      <link>https://vulnogram.org/CVE-2026-143952</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143952</guid>
+      <description>A flaw was found in dbus-daemon. When a system service makes a method call on a D-Bus system bus implemented by dbus-daemon, a local attacker can predict the serial number of that call and send a forged reply as a unicast signal message with a REPLY_…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 07:39:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147578 · 5.5 MEDIUM — Jboss-vfs: insecure temporary directory leads to local information disclosure of deployment secrets</title>
+      <link>https://vulnogram.org/CVE-2026-147578</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147578</guid>
+      <description>A flaw was found in JBoss Virtual File System (VFS). The component creates temporary directories with insecure, world-readable permissions without verifying ownership or access restrictions. A local unprivileged user can exploit this vulnerability to…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 07:00:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147428 · 5.9 MEDIUM 🌩️ — Io.netty/netty-handler-ssl-ocsp: netty ocsp client hangs the tls connection indefinitely on a malformed ocsp response (null passed to promise.setfailure)</title>
+      <link>https://vulnogram.org/CVE-2026-147428</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147428</guid>
+      <description>`OcspClient` in `io.netty:netty-handler-ssl-ocsp` mishandles a malformed OCSP response. If the outer `OCSPResp` envelope parses successfully but the inner `BasicOCSPResponse` is corrupt, `getResponseObject()` throws an `OCSPException`. The error hand…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 07:00:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147427 · 5.3 MEDIUM 🌩️ — Io.netty/netty-codec-http: netty: httppoststandardrequestdecoder: completing a disk-spilled url-encoded value can exhaust jvm heap</title>
+      <link>https://vulnogram.org/CVE-2026-147427</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147427</guid>
+      <description>`HttpPostStandardRequestDecoder` in `netty-codec-http` streams a URL-encoded form value into a mixed `Attribute` that can spill to disk. When the field completes, `setFinalBuffer` calls `currentAttribute.getByteBuf()` on the entire attribute before p…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 07:00:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147426 · 5.3 MEDIUM 🌩️ — Io.netty/netty-codec-http: netty: httppostmultipartrequestdecoder: long multipart boundaries cause superlinear cpu work on decode threads</title>
+      <link>https://vulnogram.org/CVE-2026-147426</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147426</guid>
+      <description>`HttpPostMultipartRequestDecoder` in `netty-codec-http` is vulnerable to algorithmic complexity abuse through long multipart boundaries. The method `io.netty.handler.codec.http.multipart.HttpPostBodyUtil.findDelimiter` finds each occurrence of the de…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 07:00:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147422 · 5.9 MEDIUM 🌩️ — Io.netty/netty-codec-classes-quic: netty: use-after-free in the quic codec&apos;s offloaded ssl task path: quichequicconnection.free() races an in-flight ssltaskexecutor task with no synchronization</title>
+      <link>https://vulnogram.org/CVE-2026-147422</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147422</guid>
+      <description>A use-after-free exists in the QUIC codec&apos;s offloaded SSL task path. `QuicheQuicConnection.free()` can run on the event loop while an SSL task for the same connection is still executing on the configured `sslTaskExecutor`. The only liveness guard is…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 07:00:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147421 · 5.3 MEDIUM 🌩️ — Io.netty/netty-handler-ssl-ocsp: netty: ocspservercertificatevalidator verifies ocsp responses against an unvalidated, peer-supplied certificate, which allows forged &quot;good&quot; responses.</title>
+      <link>https://vulnogram.org/CVE-2026-147421</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147421</guid>
+      <description>`OcspServerCertificateValidator` in `netty-handler-ssl-ocsp` performs an OCSP revocation check on the peer&apos;s leaf certificate after a TLS handshake. It takes the issuer certificate from `SSLSession.getPeerCertificates()[1]`, which is the chain exactl…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 07:00:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147418 · 5.3 MEDIUM 🌩️ — Io.netty/netty-codec-http2: netty: http/2: unbounded queue of unacknowledged settings frames when autoacksettingsframe(false) is used can lead to heap exhaustion (dos)</title>
+      <link>https://vulnogram.org/CVE-2026-147418</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147418</guid>
+      <description>Netty&apos;s HTTP/2 codec contains an unbounded queue of unacknowledged SETTINGS frames. When an application disables automatic SETTINGS acknowledgment with `autoAckSettingsFrame(false)` on `Http2FrameCodecBuilder`, `Http2MultiplexCodecBuilder` or `Http2C…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 07:00:04 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147417 · 4.3 MEDIUM — Io.netty/netty-resolver-dns: netty: dnsnameresolver lacks 0x20 case randomization and rfc 7873 dns cookie support, weakening protection against dns response spoofing</title>
+      <link>https://vulnogram.org/CVE-2026-147417</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147417</guid>
+      <description>`DnsNameResolver` in `netty-resolver-dns` authenticates UDP DNS responses only by nameserver address, UDP source port and the 16-bit transaction id. It did not support the additional protections recommended by RFC 5452 (0x20 case randomization of the…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 07:00:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147415 · 5.3 MEDIUM 🌩️ — Io.netty/netty-codec-http3: netty: http/3 qpack encoder stream: insert-with-literal-name re-decodes the name for every value fragment (cpu/allocation amplification)</title>
+      <link>https://vulnogram.org/CVE-2026-147415</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147415</guid>
+      <description>`QpackEncoderHandler` in `netty-codec-http3` keeps no decode state between reads when an &quot;Insert With Literal Name&quot; instruction on the QPACK encoder stream arrives in several fragments. If the value is incomplete, the handler rewinds to the start of…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 07:00:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147402 · 5.5 MEDIUM — Io.netty/netty-codec-haproxy: netty: haproxy proxy v1 header injection via ipv6 zone id (incomplete fix of cve-2026-59919)</title>
+      <link>https://vulnogram.org/CVE-2026-147402</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147402</guid>
+      <description>`HAProxyMessage` validates PROXY protocol V1 `TCP6` addresses only with `NetUtil.isValidIpV6Address`, which does not check anything after the `%` that introduces an IPv6 zone id. `HAProxyMessageEncoder` then writes the address into the V1 header unch…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 07:00:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147414 · 5.3 MEDIUM 🌩️ — Io.netty/netty-codec-http3: netty: peer-controlled qpack encoder dynamic table capacity causes cpu exhaustion in netty http/3</title>
+      <link>https://vulnogram.org/CVE-2026-147414</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147414</guid>
+      <description>A remote HTTP/3 peer can cause excessive CPU consumption in Netty&apos;s QPACK header encoder by advertising a very large `SETTINGS_QPACK_MAX_TABLE_CAPACITY`. In `Http3ControlStreamInboundHandler.handleHttp3SettingsFrame`, the peer-supplied value is passe…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147412 · 5.3 MEDIUM 🌩️ — Io.netty/netty-codec-classes-quic: netty: ghsl-2026-255: direct-memory leak / dos in quiccodecdispatcher.channelread on malformed short-header datagrams</title>
+      <link>https://vulnogram.org/CVE-2026-147412</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147412</guid>
+      <description>`QuicCodecDispatcher.channelRead` in Netty&apos;s QUIC codec (`netty-codec-classes-quic`) calls `getDestinationConnectionId` without a `try`/`finally` or `catch`. When a short-header datagram is too short to contain the expected connection ID, `QuicHeader…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 06:59:58 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147408 · 5.3 MEDIUM 🌩️ — Io.netty/netty-codec-http3: netty: http/3 qpackencoder adopts the peer&apos;s qpack table capacity without a local cap and retains every distinct sent header line</title>
+      <link>https://vulnogram.org/CVE-2026-147408</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147408</guid>
+      <description>When the QPACK dynamic table is enabled in `netty-codec-http3` (`disableQpackDynamicTable = false` on `Http3ClientConnectionHandler` or `Http3ServerConnectionHandler`), `QpackEncoder` sizes its dynamic table from the peer&apos;s `SETTINGS_QPACK_MAX_TABLE_…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 06:59:57 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147387 · 6.5 MEDIUM — Feast: feast: authorization bypass in offline arrow flight server via empty feature_view_names</title>
+      <link>https://vulnogram.org/CVE-2026-147387</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147387</guid>
+      <description>A flaw was found in Feast&apos;s offline Arrow Flight server. The get_historical_features API checks authorization by iterating the request&apos;s feature_view_names list, while the features returned are selected by feature_refs. feature_view_names is only req…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 06:59:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147155 · 6.5 MEDIUM — Keycloak-operator: keycloak-operator: operator copies secret-backed proxy urls into literal statefulset environment values</title>
+      <link>https://vulnogram.org/CVE-2026-147155</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147155</guid>
+      <description>A flaw was found in the Keycloak Operator, which is used to manage Keycloak deployments on Kubernetes and OpenShift. When the Operator is configured with proxy settings containing credentials stored in a Secret, it incorrectly copies those credential…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 06:59:33 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146716 · 5.9 MEDIUM 🌩️ — Rsyslog: rsyslog: heap buffer overflow in rainerscript replace() and three-argument wrap() via a 32-bit length wrap</title>
+      <link>https://vulnogram.org/CVE-2026-146716</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146716</guid>
+      <description>A flaw was found in rsyslog. The RainerScript replace() function, also used by the three-argument form of wrap(), calculates the expanded output length in a 32-bit unsigned integer. A result of 2^32 bytes wraps that length to zero, and the following…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 06:59:09 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146568 · 7.5 HIGH 🌩️ — Envoy: envoy: openssl tls denial alert terminates the proxy</title>
+      <link>https://vulnogram.org/CVE-2026-146568</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146568</guid>
+      <description>A flaw was found in Envoy when built with OpenSSL. The network external authorization filter can be configured to send a TLS alert when a connection is denied. In the OpenSSL compatibility layer, that path terminates the Envoy process instead of clos…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 06:59:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-118978 · 5.5 MEDIUM — Cups: denial of service through inadequate timeouts for stalled chunked http requests</title>
+      <link>https://vulnogram.org/CVE-2026-118978</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-118978</guid>
+      <description>A flaw was found in CUPS. The cupsd service does not properly handle stalled connections when processing chunked HTTP requests, which can lead to a denial of service (DoS). An attacker able to connect to the service—locally by default, or remotely if…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 06:57:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-115872 · 4.9 MEDIUM — Grub2: grub2: heap out-of-bounds in luks1 af split-key decrypt when keysize*stripes is not sector-aligned</title>
+      <link>https://vulnogram.org/CVE-2026-115872</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115872</guid>
+      <description>A heap out-of-bounds read/write flaw was found in GRUB2&apos;s LUKS1 key recovery. luks_recover_key() allocates an anti-forensic split-key buffer of exactly keysize * stripes bytes, then decrypts it in place with grub_cryptodisk_decrypt(), which always pr…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 06:57:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-13017 · 6.6 MEDIUM — Grub2: grub2: stack-based buffer overflow leading to denial of service via crafted luks2 json metadata</title>
+      <link>https://vulnogram.org/CVE-2026-13017</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-13017</guid>
+      <description>A flaw was found in grub2. The LUKS2 parser accepts keyslots/N/key_size and keyslots/N/area/key_size from on-disk JSON without bounding them to GRUB_CRYPTODISK_MAX_KEYLEN (128). During cryptomount or boot-time unlock, an oversized keyslot key_size ca…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 06:57:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-113747 · 5.9 MEDIUM — Grub2: use-after-free write in grub2 ipv4 fragment reassembly due to dangling predecessor pointer after free_old_fragments()</title>
+      <link>https://vulnogram.org/CVE-2026-113747</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-113747</guid>
+      <description>A use-after-free write flaw was found in GRUB2&apos;s IPv4 fragment reassembly. In grub_net_recv_ip4_packets() (grub-core/net/ip.c), a predecessor list-link pointer is retained across free_old_fragments(), which may free the predecessor reassembly node. L…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 06:57:27 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-87065 · 2.6 LOW — konflux-operator-tasks: Tekton task steps run as root without defense-in-depth securityContext hardening</title>
       <link>https://vulnogram.org/CVE-2026-87065</link>
@@ -35,402 +436,6 @@
       <description>A flaw was found in konflux-operator-tasks. The Continuous Integration (CI) process installs the `tkn` command-line interface (CLI) from a network download without verifying its integrity through checksums or digital signatures. This vulnerability co…</description>
       <category>Low</category>
       <pubDate>Wed, 09 Dec 2026 19:59:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-87062 · 4.2 MEDIUM 🌩️ — konflux-operator-tasks: GitHub Actions referenced by mutable tag/branch instead of commit SHA</title>
-      <link>https://vulnogram.org/CVE-2026-87062</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-87062</guid>
-      <description>A flaw was found in konflux-operator-tasks. GitHub Actions within this component are configured to use mutable tags or branches instead of specific, immutable commit SHAs. This vulnerability could allow a remote attacker to introduce malicious code i…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 09 Dec 2026 19:59:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-87061 · 2.6 LOW — olm-operator-konflux-sample: bundle-hack/update_bundle.sh lacks fail-fast shell options</title>
-      <link>https://vulnogram.org/CVE-2026-87061</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-87061</guid>
-      <description>A flaw was found in olm-operator-konflux-sample. The `bundle-hack/update_bundle.sh` script lacks mechanisms to stop execution immediately upon encountering an error. This oversight allows critical data processing steps, such as those involving `skope…</description>
-      <category>Low</category>
-      <pubDate>Wed, 09 Dec 2026 19:59:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-87060 · 2.6 LOW — olm-operator-konflux-sample: Renovate automerge enabled with base-image update exclusions</title>
-      <link>https://vulnogram.org/CVE-2026-87060</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-87060</guid>
-      <description>A flaw was found in olm-operator-konflux-sample. The system&apos;s automated merging of updates, known as Renovate automerge, is configured too broadly, allowing a wide range of updates without sufficient scrutiny. Additionally, the critical base image fo…</description>
-      <category>Low</category>
-      <pubDate>Wed, 09 Dec 2026 19:58:59 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-87059 · 2.6 LOW — olm-operator-konflux-sample: Unpinned pip dependency installation in bundle builder stage</title>
-      <link>https://vulnogram.org/CVE-2026-87059</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-87059</guid>
-      <description>A flaw was found in olm-operator-konflux-sample. The bundle builder stage installs and upgrades Python packages using pip, a package installer, without verifying their versions or using hash verification. This allows a malicious or compromised packag…</description>
-      <category>Low</category>
-      <pubDate>Wed, 09 Dec 2026 19:58:52 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-87058 · 2.6 LOW — olm-operator-konflux-sample: Hermetic build disabled by default; bundle build performs live network fetches</title>
-      <link>https://vulnogram.org/CVE-2026-87058</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-87058</guid>
-      <description>A flaw was found in olm-operator-konflux-sample. The hermetic build mode is disabled by default, allowing bundle builds to perform live network fetches. This means that external, unverified resources can be pulled during the build process, potentiall…</description>
-      <category>Low</category>
-      <pubDate>Wed, 09 Dec 2026 19:58:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-87057 · 4.2 MEDIUM 🌩️ — olm-operator-konflux-sample: Runtime base images referenced by mutable floating tags</title>
-      <link>https://vulnogram.org/CVE-2026-87057</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-87057</guid>
-      <description>A flaw was found in olm-operator-konflux-sample. The build pipelines use mutable floating tags to reference runtime base images instead of immutable SHA256 digests. This configuration allows for the content of the base images to be altered without de…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 09 Dec 2026 19:58:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-87056 · 2.6 LOW — operator-sdk-builder: No automated dependency-update configuration for submodules or Containerfile</title>
-      <link>https://vulnogram.org/CVE-2026-87056</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-87056</guid>
-      <description>A flaw was found in operator-sdk-builder. The repository lacks automated dependency-update configurations for its git submodules, Containerfile base image, and Tekton bundle references. This absence prevents the automatic flagging of stale or vulnera…</description>
-      <category>Low</category>
-      <pubDate>Wed, 09 Dec 2026 19:58:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-87055 · 2.6 LOW — operator-sdk-builder: Base image referenced by mutable tag rather than sha256 digest</title>
-      <link>https://vulnogram.org/CVE-2026-87055</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-87055</guid>
-      <description>A flaw was found in operator-sdk-builder. The software uses a flexible label, called a mutable tag, to identify its base container image instead of a unique, fixed identifier. This practice allows the underlying base image to change unexpectedly betw…</description>
-      <category>Low</category>
-      <pubDate>Wed, 09 Dec 2026 19:58:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-87054 · 4.2 MEDIUM 🌩️ — operator-sdk-builder: containers-policy.json defaults to insecureAcceptAnything for non-Red Hat registries</title>
-      <link>https://vulnogram.org/CVE-2026-87054</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-87054</guid>
-      <description>A flaw was found in operator-sdk-builder. The containers-policy.json configuration file defaults to insecureAcceptAnything for container image registries that are not explicitly listed. This default setting causes signature verification to be entirel…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 09 Dec 2026 19:58:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-87053 · 4.2 MEDIUM 🌩️ — operator-sdk-builder: Final container image runs as root (USER root never reverted)</title>
-      <link>https://vulnogram.org/CVE-2026-87053</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-87053</guid>
-      <description>A flaw was found in operator-sdk-builder. Due to an oversight in the Containerfile configuration, the final built container image runs with root privileges by default. This increases the attack surface of the container, as any process executed within…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 09 Dec 2026 19:58:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-87052 · 2.6 LOW — operator-foundry: No automated dependency-update or vulnerability-scanning configuration</title>
-      <link>https://vulnogram.org/CVE-2026-87052</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-87052</guid>
-      <description>A flaw was found in operator-foundry. The absence of automated dependency-update and vulnerability-scanning configurations in the repository increases the risk of undetected security vulnerabilities. This lack of automated security checks could poten…</description>
-      <category>Low</category>
-      <pubDate>Wed, 09 Dec 2026 19:58:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-87051 · 2.6 LOW — operator-foundry: resolveAndValidatePath performs lexical containment only — symlinks can escape the build context</title>
-      <link>https://vulnogram.org/CVE-2026-87051</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-87051</guid>
-      <description>A flaw was found in operator-foundry. The path-containment check, designed to restrict file access within a build context, only performs string-based validation. It fails to resolve symbolic links (symlinks), allowing an attacker to create a symlink…</description>
-      <category>Low</category>
-      <pubDate>Wed, 09 Dec 2026 19:57:59 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-87050 · 4.2 MEDIUM 🌩️ — operator-foundry: GitHub Actions and reusable workflow not pinned to commit SHA</title>
-      <link>https://vulnogram.org/CVE-2026-87050</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-87050</guid>
-      <description>A flaw was found in operator-foundry. GitHub Actions and reusable workflows within the component are referenced using mutable tags (e.g., `@v0`, `@v4`) instead of fixed commit SHAs. This allows an attacker to potentially alter the code executed in th…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 09 Dec 2026 19:57:52 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-87049 · 8.7 HIGH 🌩️ — operator-foundry: Over-permissive GITHUB_TOKEN and GCP WIF secrets granted to third-party reusable workflow on untrusted-triggerable events</title>
-      <link>https://vulnogram.org/CVE-2026-87049</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-87049</guid>
-      <description>A flaw was found in operator-foundry. Untrusted external actors can exploit over-permissive GitHub access tokens and Google Cloud Platform (GCP) Workload Identity Federation credentials granted to a third-party reusable workflow. By invoking this wor…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 09 Dec 2026 19:57:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-92218 · 8.2 HIGH — Server-Side Template Injection via two-pass non-sandboxed Jinja render</title>
-      <link>https://vulnogram.org/CVE-2026-92218</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-92218</guid>
-      <description>A flaw was found in the `release-service-utils` component. This vulnerability, known as Server-Side Template Injection, allows an attacker to execute unauthorized code. By manipulating specific input fields, a malicious tenant can inject harmful comm…</description>
-      <category>High</category>
-      <pubDate>Wed, 09 Dec 2026 19:57:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-76594 · 8.1 HIGH — advisor-backend: Unauthenticated /private/import_content/ endpoint allows global rule-catalogue overwrite</title>
-      <link>https://vulnogram.org/CVE-2026-76594</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-76594</guid>
-      <description>A flaw was found in advisor-backend. A network-adjacent unauthenticated attacker could exploit a vulnerability in the `/private/import_content/` endpoint, which lacks proper authentication and permission checks. This allows the attacker to overwrite…</description>
-      <category>High</category>
-      <pubDate>Wed, 09 Dec 2026 19:57:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-74246 · 7.7 HIGH — Local file inclusion via file:// scheme in Quay custom build trigger</title>
-      <link>https://vulnogram.org/CVE-2026-74246</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-74246</guid>
-      <description>A flaw was found in Red Hat Quay&apos;s custom build trigger handler. This vulnerability allows a user with organization repository administrative privileges and the FEATURE_BUILD_SUPPORT enabled to read arbitrary files on the build worker. This is possib…</description>
-      <category>High</category>
-      <pubDate>Wed, 09 Dec 2026 19:57:25 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-19496 · 8.8 HIGH — SQL injection via sort_by value and raw query-param keys in list filtering</title>
-      <link>https://vulnogram.org/CVE-2026-19496</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-19496</guid>
-      <description>A flaw was found in sources-api-go. An authenticated remote user can exploit a SQL injection vulnerability by injecting arbitrary SQL expressions through query parameter filtering. This can lead to unauthorized information disclosure of internal data…</description>
-      <category>High</category>
-      <pubDate>Wed, 09 Dec 2026 19:57:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-143951 · 8.8 HIGH — Dbus: dbus: privilege escalation via forged replies in libdbus</title>
-      <link>https://vulnogram.org/CVE-2026-143951</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143951</guid>
-      <description>A flaw was found in libdbus. When a system service uses libdbus as its D-Bus client library and makes a method call, a local attacker can predict the serial number of that call and send a forged reply as a unicast signal message with a REPLY_SERIAL h…</description>
-      <category>High</category>
-      <pubDate>Wed, 09 Dec 2026 16:02:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-138620 · 8.2 HIGH — Grub2: grub2: theme-controlled viewport integer wrap allows out-of-bounds framebuffer writes via gfxmenu</title>
-      <link>https://vulnogram.org/CVE-2026-138620</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-138620</guid>
-      <description>A flaw was found in grub2. Negative width or height values from an unsigned theme file can be stored in unsigned viewport dimensions. Integer wrap in viewport clamping can leave an oversized viewport, allowing graphical menu drawing to write past the…</description>
-      <category>High</category>
-      <pubDate>Wed, 09 Dec 2026 13:28:36 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136678 · 7.5 HIGH — Grub2: grub2: out-of-bounds null write in xfs single-extent directory parsing via untrusted leaf_count</title>
-      <link>https://vulnogram.org/CVE-2026-136678</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136678</guid>
-      <description>A flaw was found in grub2&apos;s XFS filesystem driver. When parsing a single-extent XFS directory, grub2 uses an untrusted on-disk leaf_count to compute the end of directory entries without adequate bounds checks. A local attacker who can present a craft…</description>
-      <category>High</category>
-      <pubDate>Wed, 09 Dec 2026 13:28:24 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136524 · 8.2 HIGH — Grub2: grub2: incomplete doubly-linked list repair in read_command_list() leaves stale prev after dyncmd removal</title>
-      <link>https://vulnogram.org/CVE-2026-136524</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136524</guid>
-      <description>A flaw was found in GRUB2. Incomplete repair of the doubly linked command list when removing DYNCMD entries in read_command_list() leaves a successor command&apos;s prev pointer referencing freed memory. An attacker who can modify unsigned ESP files such…</description>
-      <category>High</category>
-      <pubDate>Wed, 09 Dec 2026 13:27:41 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-147431 · 7.5 HIGH 🌩️ — Io.netty/netty-codec-http2: netty: http/2 :authority userinfo is forwarded as http/1 host during downgrade</title>
-      <link>https://vulnogram.org/CVE-2026-147431</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147431</guid>
-      <description>Netty&apos;s HTTP/2 to HTTP/1 request conversion does not validate the `:authority` pseudo-header for userinfo. A request with `:scheme` set to `http` or `https` and an `:authority` value containing the deprecated userinfo subcomponent (for example `trust…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 09 Dec 2026 07:50:25 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-147430 · 7.5 HIGH 🌩️ — Io.netty/netty-codec-http3: netty: http/3 :authority userinfo is forwarded as http/1 host during downgrade</title>
-      <link>https://vulnogram.org/CVE-2026-147430</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147430</guid>
-      <description>Netty&apos;s HTTP/3-to-HTTP/1 conversion in `netty-codec-http3` maps the HTTP/3 `:authority` pseudo-header directly to an HTTP/1 `Host` header without validating it. For `http` and `https` requests, RFC 9114 forbids userinfo in `:authority`, and RFC 9110…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 09 Dec 2026 07:50:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-147425 · 7.5 HIGH 🌩️ — Io.netty/netty-codec-mqtt: netty mqtt codec uses attacker-declared remaining length as arraylist capacity in suback/unsuback, enabling heap-exhaustion dos</title>
-      <link>https://vulnogram.org/CVE-2026-147425</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147425</guid>
-      <description>Netty&apos;s MQTT codec trusts the attacker-declared Remaining Length of an inbound `SUBACK` or `UNSUBACK` packet. `MqttDecoder.decodeSubackPayload()` and `MqttDecoder.decodeUnsubAckPayload()` pass the value derived from it (`bytesRemainingInVariablePart`…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 09 Dec 2026 07:50:14 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-147423 · 7.5 HIGH 🌩️ — Io.netty/netty-codec-http2: netty: http/2 header name used as a format string in hpackdecoder allows cpu and memory amplification</title>
-      <link>https://vulnogram.org/CVE-2026-147423</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147423</guid>
-      <description>`HpackDecoder` in `netty-codec-http2` builds a stream error for failed HPACK header validation by passing the validation exception&apos;s message as the format string to `Http2Exception.streamError(...)`. That message already contains the peer-supplied he…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 09 Dec 2026 07:50:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-147420 · 7.5 HIGH 🌩️ — Io.netty/netty-codec-http: netty: http request smuggling in netty-codec-http: the body of a request rejected via expect is re-parsed as a new request</title>
-      <link>https://vulnogram.org/CVE-2026-147420</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147420</guid>
-      <description>When `HttpObjectAggregator` rejects a request that carries an `Expect` header, `HttpObjectDecoder` resets its state without consuming the request body. If the client has already sent the body without waiting for the response, those bytes remain in th…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 09 Dec 2026 07:50:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-147419 · 7.5 HIGH 🌩️ — Io.netty/netty-codec-http: netty: http request-line injection of control characters (htab, nul, vt, ff, del) via httputil.isencodingsafestartlinetoken (incomplete fix of cve-2025-67735)</title>
-      <link>https://vulnogram.org/CVE-2026-147419</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147419</guid>
-      <description>The fix for CVE-2025-67735 in `netty-codec-http` is incomplete. `HttpUtil.isEncodingSafeStartLineToken` rejects only CR, LF and SP in the request-target and in custom method names. It accepts all other control characters (`0x00`-`0x1F`, including HTA…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 09 Dec 2026 07:49:47 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-147411 · 7.5 HIGH 🌩️ — Io.netty/netty-codec-stomp: netty: repeated stomp header parsing starves event loops</title>
-      <link>https://vulnogram.org/CVE-2026-147411</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147411</guid>
-      <description>Netty&apos;s STOMP codec (netty-codec-stomp) is vulnerable to denial of service through excessive CPU consumption during repeated STOMP header parsing. A remote peer can send crafted STOMP frames such that the time spent parsing headers on the decoding th…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 09 Dec 2026 07:49:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-147406 · 7.5 HIGH 🌩️ — Io.netty/netty-transport-classes-kqueue: netty kqueue transport leaks channels/file descriptors on tcp rst after half-close (allow_half_closure)</title>
-      <link>https://vulnogram.org/CVE-2026-147406</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147406</guid>
-      <description>Netty&apos;s kqueue native transport does not detect a TCP connection reset (RST) that arrives after the remote peer has half-closed the connection. When a channel has `ALLOW_HALF_CLOSURE` enabled, receiving a FIN causes the transport to shut down input,…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 09 Dec 2026 07:49:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-147024 · 8 HIGH — Openshift-console: openshift-console: same-site websocket origin bypass can use the visiting user&apos;s console session</title>
-      <link>https://vulnogram.org/CVE-2026-147024</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147024</guid>
-      <description>A flaw was found in the OpenShift Console. WebSocket upgrade requests bypass Origin validation because the CSRF safe-method return occurs before the WebSocket Origin check. A tenant who can publish a Route in the same site as the console can host a p…</description>
-      <category>High</category>
-      <pubDate>Wed, 09 Dec 2026 07:48:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-86329 · 9.8 CRITICAL 🌩️ — Noobaa-core: noobaa-core: authentication bypass via unauthenticated account creation in account_api</title>
-      <link>https://vulnogram.org/CVE-2026-86329</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-86329</guid>
-      <description>A flaw was found in the account_api.create_account endpoint of NooBaa, the Multi-Cloud Object Gateway used in OpenShift Data Foundation. The management API fails to require authentication or verify existing administrative state before allowing the cr…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 09 Dec 2026 07:46:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-141373 · 9.9 CRITICAL — Operator-framework-olm, k8s.io/client-go: operator-framework-olm: catalog-operator service account token disclosure via crafted owner references</title>
-      <link>https://vulnogram.org/CVE-2026-141373</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141373</guid>
-      <description>A flaw was found in Red Hat OpenShift&apos;s Operator Lifecycle Manager. The k8s.io/client-go metadata client used by the OLM catalog-operator does not validate that referenced resource names are valid path segments before constructing API requests. An au…</description>
-      <category>Critical</category>
-      <pubDate>Tue, 08 Dec 2026 17:50:18 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133166 · 6.1 MEDIUM 🌩️ — Mod_auth_mellon: open redirect via leading whitespace in returnto validation</title>
-      <link>https://vulnogram.org/CVE-2026-133166</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133166</guid>
-      <description>A flaw was found in mod_auth_mellon. An unauthenticated remote attacker can exploit an open redirect vulnerability to redirect victims to an arbitrary external website. By supplying a specially crafted ReturnTo parameter containing leading whitespace…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 08 Dec 2026 10:45:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-146938 · 6.5 MEDIUM — Rubygem-katello: katello: katello: content view publish with environment_ids bypasses promote rbac</title>
-      <link>https://vulnogram.org/CVE-2026-146938</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146938</guid>
-      <description>A missing authorization check was found in Katello when publishing a content view with environment_ids. That publish path also promotes the new version but historically required only publish_content_views, without the promote_or_remove_content_views…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 08 Dec 2026 10:44:48 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133354 · 9.9 CRITICAL — Openshift4/ose-operator-lifecycle-manager-rhel9: olmv0 role aggregation allows namespace-scoped users to escalate privileges through operator custom resources</title>
-      <link>https://vulnogram.org/CVE-2026-133354</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133354</guid>
-      <description>A privilege escalation flaw was found in OpenShift Operator Lifecycle Manager (OLMv0). When a ClusterServiceVersion lists a custom resource definition under customresourcedefinitions.owned, OLM generates a ClusterRole granting `admin`, `edit`, and `v…</description>
-      <category>Critical</category>
-      <pubDate>Tue, 08 Dec 2026 10:22:33 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-91182 · 3.3 LOW — Open-cluster-management: open-cluster-management: privilege escalation and unauthorized resource modification in grpc broker</title>
-      <link>https://vulnogram.org/CVE-2026-91182</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-91182</guid>
-      <description>A flaw was found in open-cluster-management. An agent communicating via the gRPC broker can bypass authorization by manipulating the `ce-clustername` cloud event header attribute, which is used for authorization, independently of the actual event pay…</description>
-      <category>Low</category>
-      <pubDate>Tue, 08 Dec 2026 05:45:41 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-111361 · 3.9 LOW — Container-libs: digest and signature validation bypass</title>
-      <link>https://vulnogram.org/CVE-2026-111361</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-111361</guid>
-      <description>A flaw was found in the containers/image library. This flaw allows a remote attacker operating a malicious or compromised registry to bypass container image signature and digest verification checks. When parsing container manifests, the library compu…</description>
-      <category>Low</category>
-      <pubDate>Tue, 08 Dec 2026 04:01:54 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-146739 · 6.1 MEDIUM 🌩️ — Webkitgtk: cross-site scripting (xss) via drag-and-drop of javascript: uris</title>
-      <link>https://vulnogram.org/CVE-2026-146739</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146739</guid>
-      <description>A flaw was found in WebKitGTK. Dragging and dropping &apos;javascript:&apos; URIs onto a target page causes the script to execute within the security context of the destination origin. Processing maliciously crafted web content may lead to arbitrary JavaScript…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 07 Dec 2026 22:40:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-43954 · 5.5 MEDIUM — Cracklib: stack-based buffer overflow in cracklib mangle() function allows local privilege escalation via oversized user or gecos strings</title>
-      <link>https://vulnogram.org/CVE-2026-43954</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-43954</guid>
-      <description>A flaw was found in cracklib&apos;s Mangle() function. When a password-quality check processes a user or GECOS string longer than approximately 500 bytes, the duplicate and reflect constructor rules can expand the string beyond the size of the destination…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 07 Dec 2026 22:40:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-146566 · 5.5 MEDIUM — Sssd: zero-length v1 password authtok causes out-of-bounds read in the pam responder</title>
-      <link>https://vulnogram.org/CVE-2026-146566</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146566</guid>
-      <description>A flaw was found in sssd&apos;s Pluggable Authentication Modules (PAM) responder. A local, unprivileged user can exploit this issue by sending a request with a zero-length password authentication token. This causes the service to read memory beyond the re…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 07 Dec 2026 13:42:40 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135216 · 7.5 HIGH 🌩️ — Gstreamer1-plugins-good: mingw-gstreamer1-plugins-good: gstreamer1-plugins-good: denial of service and out-of-bounds reads in the mpa-robust rtp depayloader</title>
-      <link>https://vulnogram.org/CVE-2026-135216</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135216</guid>
-      <description>A flaw was found in GStreamer&apos;s robust MPEG audio (MPA-ROBUST) RTP depayloader. A remote, unauthenticated attacker who can send RTP packets to an application processing MPA-ROBUST audio streams can cause a NULL pointer dereference or out-of-bounds re…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 07 Dec 2026 11:51:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135217 · 7.5 HIGH 🌩️ — Gstreamer1-plugins-bad-free: gstreamer1-plugins-bad-free: local file disclosure via unvalidated file:// uris in legacy adaptive streaming demuxer manifest handling</title>
-      <link>https://vulnogram.org/CVE-2026-135217</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135217</guid>
-      <description>A flaw was found in the legacy adaptive streaming (HLS, DASH and MSS) demuxers of GStreamer&apos;s gst-plugins-bad. When processing a media playlist or manifest, URIs referenced in the manifest content are fetched without restricting which URI schemes are…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 07 Dec 2026 11:51:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135214 · 7.5 HIGH 🌩️ — Gstreamer1-plugins-good: gstreamer1-plugins-good: out-of-bounds read and write in the rtp jpeg 2000 depayloader</title>
-      <link>https://vulnogram.org/CVE-2026-135214</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135214</guid>
-      <description>A flaw was found in GStreamer&apos;s RTP JPEG 2000 depayloader in gst-plugins-good. A remote, unauthenticated attacker who can deliver crafted RTP packets to an application that processes JPEG 2000 video streams from untrusted peers can cause an out-of-bo…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 07 Dec 2026 11:51:22 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-145539 · 4.4 MEDIUM — Rpm-ostree: rpm-ostree: incorrect authorization check for local file override package installs</title>
-      <link>https://vulnogram.org/CVE-2026-145539</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145539</guid>
-      <description>A vulnerability was found in rpm-ostree where the component checks an incorrect internal name when determining which authorization is required to install locally supplied packages in file-override mode. As a result, the dedicated authorization for in…</description>
-      <category>Medium</category>
-      <pubDate>Sat, 05 Dec 2026 09:26:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133516 · 6.3 MEDIUM — Openshift-clients: openshift-clients: oc rsync pod-to-local copy can write outside the intended local destination directory</title>
-      <link>https://vulnogram.org/CVE-2026-133516</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133516</guid>
-      <description>A flaw was found in the OpenShift oc client. When using oc rsync to copy files from a pod to a local directory, the tar-based fallback extraction path does not properly ensure that archive entries remain confined to the requested destination director…</description>
-      <category>Medium</category>
-      <pubDate>Fri, 04 Dec 2026 22:19:47 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-115521 · 5.5 MEDIUM — Github.com/containers/crun: crun: malicious image can bind-mount an arbitrary host directory into a container across checkpoint/restore</title>
-      <link>https://vulnogram.org/CVE-2026-115521</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115521</guid>
-      <description>A flaw was found in crun. When configuring container storage, crun&apos;s fallback remount mechanism can resolve paths inside the container&apos;s environment after changing the root directory. A malicious container image or volume configuration can redirect r…</description>
-      <category>Medium</category>
-      <pubDate>Fri, 04 Dec 2026 19:59:14 GMT</pubDate>
     </item>
   </channel>
 </rss>

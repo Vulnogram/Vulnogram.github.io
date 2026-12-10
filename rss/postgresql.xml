@@ -11,7 +11,121 @@
       <title>PostgreSQL — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 04:58:19 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:48:35 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-145795 · 7.3 HIGH — pgAdmin 4: Import/Export runs a command from the pgAdmin host when the server sets a multibyte client encoding</title>
+      <link>https://vulnogram.org/CVE-2026-145795</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145795</guid>
+      <description>The Import/Export Data tool of pgAdmin 4 built a psql \copy command from a query or object names and passed it to psql, which splits the command into tokens itself, stepping through each quoted token by the length of a character in the current client…</description>
+      <category>High</category>
+      <pubDate>Thu, 10 Dec 2026 17:22:59 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145794 · 5.3 MEDIUM — pgAdmin 4: A user of a shared server can read the owner&apos;s connection secrets</title>
+      <link>https://vulnogram.org/CVE-2026-145794</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145794</guid>
+      <description>In server mode pgAdmin 4 lets an administrator share a server with other users. A user who does not own a shared server has their own record of it, but pgAdmin copied or showed secrets from the owner&apos;s server definition to that user. Any authenticate…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 17:22:59 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145793 · 8.6 HIGH — pgAdmin 4: Multi-factor authentication methods can be changed with only the first factor</title>
+      <link>https://vulnogram.org/CVE-2026-145793</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145793</guid>
+      <description>In server mode, pgAdmin 4 can require a second authentication factor after the password. The page that registers and removes second-factor methods, /mfa/register, only required the second factor for GET requests. The POST requests that change the reg…</description>
+      <category>High</category>
+      <pubDate>Thu, 10 Dec 2026 17:22:58 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145792 · 7.6 HIGH — pgAdmin 4: No limit on failed multi-factor authentication code attempts</title>
+      <link>https://vulnogram.org/CVE-2026-145792</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145792</guid>
+      <description>In server mode, pgAdmin 4 can require a second authentication factor after the password. The page that checks the code, /mfa/validate, did not limit how many wrong codes a user could submit. A person who knew a user&apos;s password but not the second fact…</description>
+      <category>High</category>
+      <pubDate>Thu, 10 Dec 2026 17:22:58 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145791 · 8.8 HIGH — pgAdmin 4: A plain-format restore can run shell commands with an older psql</title>
+      <link>https://vulnogram.org/CVE-2026-145791</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145791</guid>
+      <description>In server mode, pgAdmin restores a plain-format backup file by running psql on it. Since pgAdmin 4 version 9.11 it starts psql with the \restrict command, so that the file cannot use psql&apos;s meta-commands to run shell commands. psql releases before Po…</description>
+      <category>High</category>
+      <pubDate>Thu, 10 Dec 2026 17:22:57 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145790 · 6 MEDIUM — pgAdmin 4: A shared server&apos;s password command can be run through another user&apos;s SSH tunnel</title>
+      <link>https://vulnogram.org/CVE-2026-145790</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145790</guid>
+      <description>In server mode, an administrator can let pgAdmin obtain a server&apos;s password by running a command chosen from the SERVER_PASSEXEC_COMMANDS allowlist, which is how a secret from a vault or a token service is turned into a database password. When the se…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 17:22:56 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145789 · 7.1 HIGH — pgAdmin 4: Autocomplete of SQL text with unterminated dollar quotes can stall the server</title>
+      <link>https://vulnogram.org/CVE-2026-145789</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145789</guid>
+      <description>In server mode, the Query Tool sends the text being edited to an autocomplete endpoint on the pgAdmin server. To find the body of a function being defined, the autocomplete code searched the text with a regular expression whose lazy match is rescanne…</description>
+      <category>High</category>
+      <pubDate>Thu, 10 Dec 2026 17:22:56 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145788 · 5.3 MEDIUM 🌩️ — pgAdmin 4: Open redirect in the multi-factor authentication pages through a crafted next parameter</title>
+      <link>https://vulnogram.org/CVE-2026-145788</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145788</guid>
+      <description>When pgAdmin 4 runs in server mode with multi-factor authentication enabled, the pages /mfa/validate and /mfa/register redirect to a URL given in a next parameter. This issue is an incomplete fix of CVE-2026-12049, the earlier open redirect in the sa…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 17:22:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145787 · 3.1 LOW — pgAdmin 4: An LLM API key file can be read from another user&apos;s storage directory</title>
+      <link>https://vulnogram.org/CVE-2026-145787</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145787</guid>
+      <description>In server mode pgAdmin 4 lets a user point the Anthropic or OpenAI API key file preference, or the api_key_file parameter of the model list refresh requests, at a file, and reads the API key from it. The check accepted a file inside the user&apos;s own st…</description>
+      <category>Low</category>
+      <pubDate>Thu, 10 Dec 2026 17:22:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145786 · 6.4 MEDIUM — pgAdmin 4: One user&apos;s storage directory can be moved into another user&apos;s account</title>
+      <link>https://vulnogram.org/CVE-2026-145786</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145786</guid>
+      <description>In server mode each pgAdmin 4 user has a private storage directory, named after the user&apos;s full username. Releases before 4.4 named it after the part of the username before the at sign, so when the current directory does not exist and a directory wit…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 17:22:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145785 · 8.8 HIGH — pgAdmin 4: Second authentication factor not enforced on Socket.IO handlers and many HTTP routes</title>
+      <link>https://vulnogram.org/CVE-2026-145785</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145785</guid>
+      <description>In server mode pgAdmin 4 can require a second authentication factor after the password. The decorator that checks the second factor on HTTP routes was missing from several groups of routes and from the Socket.IO handlers, which checked only that the…</description>
+      <category>High</category>
+      <pubDate>Thu, 10 Dec 2026 17:22:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145784 · 5.4 MEDIUM — pgAdmin 4: Query Tool permission not enforced on routes that run SQL and return results</title>
+      <link>https://vulnogram.org/CVE-2026-145784</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145784</guid>
+      <description>pgAdmin 4 9.3 added roles whose permissions can be restricted, including a Query Tool permission that lets a role run its own SQL and read the results. In server mode, many routes of the Query Tool and View/Edit Data that run SQL and return the outpu…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 17:22:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145783 · 9.3 CRITICAL 🌩️ — pgAdmin 4: Kerberos login succeeds without a ticket when the Authorization header uses another scheme</title>
+      <link>https://vulnogram.org/CVE-2026-145783</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145783</guid>
+      <description>In server mode, when kerberos is listed in AUTHENTICATION_SOURCES, pgAdmin 4 logs a user in with a Kerberos ticket that the client presents in an Authorization header of the Negotiate scheme. The code that checks the header started from a successful…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 17:22:52 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145782 · 7.7 HIGH — pgAdmin 4: A username of &quot;.&quot; or &quot;..&quot; gives the user a storage directory outside the storage root</title>
+      <link>https://vulnogram.org/CVE-2026-145782</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145782</guid>
+      <description>In server mode pgAdmin 4 gives each user a private storage directory below the storage root, STORAGE_DIR, and the File Manager, backup and restore, and export features read and write files only inside it. The directory name was built from the user&apos;s…</description>
+      <category>High</category>
+      <pubDate>Thu, 10 Dec 2026 17:22:51 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-149018 · 8.1 HIGH — SQL injection through values the driver puts into SQL text</title>
       <link>https://vulnogram.org/CVE-2026-149018</link>
@@ -305,118 +419,6 @@
       <description>Improper protection in PostgreSQL INSERT ... ON CONFLICT on auto-updatable views allows an attacker having INSERT and UPDATE privileges on the view to read and modify every row in the view&apos;s base table, via iterated INSERT ... ON CONFLICT DO UPDATE.…</description>
       <category>Medium</category>
       <pubDate>Thu, 12 Nov 2026 14:15:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-14661 · 8.1 HIGH — PostgreSQL dblink and subscriptions can append to arbitrary files</title>
-      <link>https://vulnogram.org/CVE-2026-14661</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-14661</guid>
-      <description>External control of file name in PostgreSQL dblink and CREATE/ALTER SUBSCRIPTION allows a user to achieve persistent denial of service, via appending invalid data to a chosen file. Specifically, the &quot;sslkeylogfile&quot; connection parameter appends data,…</description>
-      <category>High</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-120154 · 4.3 MEDIUM — PostgreSQL INSERT ... ON CONFLICT can read rows despite row security policies</title>
-      <link>https://vulnogram.org/CVE-2026-120154</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120154</guid>
-      <description>Improper protection in PostgreSQL INSERT ... ON CONFLICT allows an attacker having INSERT, UPDATE, and applicable SELECT privileges on the table to read every row despite row security policies, via iterated INSERT ... ON CONFLICT DO UPDATE. Unlike CV…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-120153 · 7.2 HIGH — PostgreSQL extension-script substitutions allow SQL injection through object names</title>
-      <link>https://vulnogram.org/CVE-2026-120153</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120153</guid>
-      <description>SQL injection in PostgreSQL extension-script substitutions allows an attacker with database-level CREATE privilege to execute arbitrary code as the bootstrap superuser, via a schema or owner name containing newlines or other special substrings. This…</description>
-      <category>High</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-120152 · 4.3 MEDIUM — PostgreSQL pg_show_all_settings() use-after-free discloses memory</title>
-      <link>https://vulnogram.org/CVE-2026-120152</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120152</guid>
-      <description>Use after free in PostgreSQL pg_show_all_settings() allows a database user to retrieve memory contents, via loading a module while the function is scanning custom-variable placeholders that the module replaces and frees. Within major versions 16-18,…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-120151 · 8.8 HIGH — PostgreSQL plpgsql record-field type confusion executes arbitrary code</title>
-      <link>https://vulnogram.org/CVE-2026-120151</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120151</guid>
-      <description>Type confusion in PostgreSQL plpgsql record-field assignment allows an object creator to execute arbitrary code as the operating system user running the database, via a reentrant domain CHECK that changes a RECORD variable&apos;s row type while a value is…</description>
-      <category>High</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:27 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-120150 · 8.8 HIGH — PostgreSQL expanded-record domain-check use-after-free executes arbitrary code</title>
-      <link>https://vulnogram.org/CVE-2026-120150</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120150</guid>
-      <description>Use after free in PostgreSQL expanded-record domain checks allows an object creator to execute arbitrary code as the operating system user running the database, via repeated checks of a domain over a composite type that cause reuse of a dangling memo…</description>
-      <category>High</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:27 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-120149 · 8.8 HIGH — PostgreSQL FDW batch-insert mismatch executes arbitrary code</title>
-      <link>https://vulnogram.org/CVE-2026-120149</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120149</guid>
-      <description>Heap-based buffer overflow in PostgreSQL foreign batch inserts allows a foreign server to execute arbitrary code, via reporting that it inserted more rows than the server supplied. postgres_fdw can legitimately encounter this when a rule on the remot…</description>
-      <category>High</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-120148 · 8.1 HIGH — PostgreSQL extended-statistics pseudo-type confusion executes arbitrary code</title>
-      <link>https://vulnogram.org/CVE-2026-120148</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120148</guid>
-      <description>Type confusion in PostgreSQL extended statistics allows an object creator to execute arbitrary code as the operating system user running the database, via a statistics expression of an anonymous RECORD type whose backend-local type identifier denotes…</description>
-      <category>High</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:25 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-120147 · 8.8 HIGH — PostgreSQL dblink reentrant disconnect use-after-free executes arbitrary code</title>
-      <link>https://vulnogram.org/CVE-2026-120147</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120147</guid>
-      <description>Use after free in the PostgreSQL dblink extension allows an object creator to execute arbitrary code as the operating system user running the database, via type conversion code that re-enters dblink and closes a connection whose results an outer dbli…</description>
-      <category>High</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:25 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-120146 · 4.3 MEDIUM — PostgreSQL REASSIGN OWNED bypasses role SET and CREATEDB checks</title>
-      <link>https://vulnogram.org/CVE-2026-120146</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120146</guid>
-      <description>Missing authorization in PostgreSQL REASSIGN OWNED allows a role granted INHERIT but not SET to transfer objects to the granted role. It also allows reassignment of database ownership without the CREATEDB privilege. The equivalent ALTER ... OWNER com…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:24 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-120145 · 8.8 HIGH — PostgreSQL logical replication can write to subscriber system catalogs, executing arbitrary code</title>
-      <link>https://vulnogram.org/CVE-2026-120145</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120145</guid>
-      <description>Missing authorization in PostgreSQL logical replication allows a compromised publisher to execute arbitrary code as the operating system user running the superuser-owned subscription, via naming a system catalog as a replication target. Only subscrip…</description>
-      <category>High</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-120144 · 8.8 HIGH — PostgreSQL type-cache invalidation gap executes arbitrary code</title>
-      <link>https://vulnogram.org/CVE-2026-120144</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120144</guid>
-      <description>Type confusion from incomplete PostgreSQL type-cache invalidation allows an object creator to execute arbitrary code as the operating system user running the database, via a composite type change while its cache entry is being populated. Within major…</description>
-      <category>High</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-120143 · 8.8 HIGH — PostgreSQL transition-table cursor use-after-free executes arbitrary code</title>
-      <link>https://vulnogram.org/CVE-2026-120143</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120143</guid>
-      <description>Use after free in PostgreSQL trigger functions allows an object creator to execute arbitrary code as the operating system user running the database, via a cursor over a transition table. Versions before PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25…</description>
-      <category>High</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:22 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-120142 · 8.8 HIGH — PostgreSQL dropped-column type confusion executes arbitrary code</title>
-      <link>https://vulnogram.org/CVE-2026-120142</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120142</guid>
-      <description>Type confusion in PostgreSQL anonymous RECORD types allows an object creator to execute arbitrary code as the operating system user running the database, via row types having dropped attributes in the same positions but with different widths or align…</description>
-      <category>High</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:22 GMT</pubDate>
     </item>
   </channel>
 </rss>

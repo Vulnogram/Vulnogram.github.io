@@ -11,7 +11,49 @@
       <title>kernel.org — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 04:58:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:48:36 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-145928 — fbdev: smscufx: allocate the size advertised in smem_len</title>
+      <link>https://vulnogram.org/CVE-2026-145928</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145928</guid>
+      <description>In the Linux kernel, the following vulnerability has been resolved: fbdev: smscufx: allocate the size advertised in smem_len ufx_realloc_framebuffer() allocates line_length * yres bytes but records PAGE_ALIGN(line_length * yres) in info-&gt;fix.smem_len…</description>
+      <pubDate>Thu, 10 Dec 2026 14:33:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145927 — xen/blkback: avoid freeing xenbus-device before end of use</title>
+      <link>https://vulnogram.org/CVE-2026-145927</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145927</guid>
+      <description>In the Linux kernel, the following vulnerability has been resolved: xen/blkback: avoid freeing xenbus-device before end of use The struct xen_blkif memory is freed by xen_blkif_free() via a worker thread. xen_blkif_free() calls xen_blkif_disconnect()…</description>
+      <pubDate>Thu, 10 Dec 2026 10:08:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145926 — xen-netback: reset the hash configuration when the control ring goes away</title>
+      <link>https://vulnogram.org/CVE-2026-145926</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145926</guid>
+      <description>In the Linux kernel, the following vulnerability has been resolved: xen-netback: reset the hash configuration when the control ring goes away The hash configuration (algorithm, hash types, key and mapping size) is set up by the frontend through the c…</description>
+      <pubDate>Thu, 10 Dec 2026 08:51:15 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145925 — xen-netback: serialise multicast filter list updates across queues</title>
+      <link>https://vulnogram.org/CVE-2026-145925</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145925</guid>
+      <description>In the Linux kernel, the following vulnerability has been resolved: xen-netback: serialise multicast filter list updates across queues The frontend adds and removes multicast filter addresses with XEN_NETIF_EXTRA_TYPE_MCAST_ADD/DEL extra info segment…</description>
+      <pubDate>Thu, 10 Dec 2026 08:51:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145924 — xen/pciback: fix config space access validation</title>
+      <link>https://vulnogram.org/CVE-2026-145924</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145924</guid>
+      <description>In the Linux kernel, the following vulnerability has been resolved: xen/pciback: fix config space access validation The validation of config space accesses regarding especially the offset of the access is broken, as the offset should be within the co…</description>
+      <pubDate>Thu, 10 Dec 2026 08:51:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145923 — xen/events: take xenbus device reference for events</title>
+      <link>https://vulnogram.org/CVE-2026-145923</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145923</guid>
+      <description>In the Linux kernel, the following vulnerability has been resolved: xen/events: take xenbus device reference for events A concurrent spurious event for a device which is just being torn down might access the already freed per-device data when increme…</description>
+      <pubDate>Thu, 10 Dec 2026 08:51:13 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-145922 — mm/page_alloc: retry allocations that raced with a zonelist rebuild</title>
       <link>https://vulnogram.org/CVE-2026-145922</link>
@@ -327,48 +369,6 @@
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143772</guid>
       <description>In the Linux kernel, the following vulnerability has been resolved: s390/cert_store: Do not search the process keyrings for the cert_store keyring find_cs_keyring() first searches the user session keyring for the cert_store keyring, and falls back to…</description>
       <pubDate>Mon, 07 Dec 2026 01:39:36 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-143771 — Bluetooth: mgmt: Reject zero multi advertising rotation duration</title>
-      <link>https://vulnogram.org/CVE-2026-143771</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143771</guid>
-      <description>In the Linux kernel, the following vulnerability has been resolved: Bluetooth: mgmt: Reject zero multi advertising rotation duration A zero def_multi_adv_rotation_duration makes hci_schedule_adv_instance_sync() requeue itself with no delay, spinning…</description>
-      <pubDate>Mon, 07 Dec 2026 01:39:36 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-143770 — Bluetooth: L2CAP: Don&apos;t use uninitialized EFS in l2cap_parse_conf_rsp()</title>
-      <link>https://vulnogram.org/CVE-2026-143770</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143770</guid>
-      <description>In the Linux kernel, the following vulnerability has been resolved: Bluetooth: L2CAP: Don&apos;t use uninitialized EFS in l2cap_parse_conf_rsp() The local EFS values were copied from an on-stack struct even when the response carried no EFS option. Track w…</description>
-      <pubDate>Mon, 07 Dec 2026 01:39:35 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-143769 — Bluetooth: mgmt: Fix mesh transmission locking and lifetime</title>
-      <link>https://vulnogram.org/CVE-2026-143769</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143769</guid>
-      <description>In the Linux kernel, the following vulnerability has been resolved: Bluetooth: mgmt: Fix mesh transmission locking and lifetime The mesh_pending list is modified under hdev-&gt;lock by Mesh Send, but the cmd_sync callbacks and Mesh Send Cancel add/remov…</description>
-      <pubDate>Mon, 07 Dec 2026 01:39:33 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-143768 — Bluetooth: MGMT: Fix use-after-free in mgmt_powering_down()</title>
-      <link>https://vulnogram.org/CVE-2026-143768</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143768</guid>
-      <description>In the Linux kernel, the following vulnerability has been resolved: Bluetooth: MGMT: Fix use-after-free in mgmt_powering_down() mgmt_powering_down() looked up the Set Powered command and read its parameters after mgmt_pending_find() dropped mgmt_pend…</description>
-      <pubDate>Mon, 07 Dec 2026 01:39:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-143767 — Bluetooth: MSFT: Protect the event prefix with hdev-&gt;lock</title>
-      <link>https://vulnogram.org/CVE-2026-143767</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143767</guid>
-      <description>In the Linux kernel, the following vulnerability has been resolved: Bluetooth: MSFT: Protect the event prefix with hdev-&gt;lock msft_vendor_evt() read msft-&gt;evt_prefix_len and compared evt_prefix before taking hdev-&gt;lock, while msft_do_open() (and the…</description>
-      <pubDate>Mon, 07 Dec 2026 01:39:31 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-143766 — Bluetooth: hci_debugfs: Fix racy toggling of debugfs controlled flags</title>
-      <link>https://vulnogram.org/CVE-2026-143766</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143766</guid>
-      <description>In the Linux kernel, the following vulnerability has been resolved: Bluetooth: hci_debugfs: Fix racy toggling of debugfs controlled flags The debugfs writers checked the current state of the flag, then blindly inverted it with hci_dev_change_flag().…</description>
-      <pubDate>Mon, 07 Dec 2026 01:39:30 GMT</pubDate>
     </item>
   </channel>
 </rss>

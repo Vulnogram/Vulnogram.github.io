@@ -11,7 +11,60 @@
       <title>EU Agency for Cybersecurity (ENISA) — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 04:58:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:48:37 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-148995 · 6.5 MEDIUM 🌩️ — lwIP MQTT client use-after-free when an application request callback frees the client</title>
+      <link>https://vulnogram.org/CVE-2026-148995</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-148995</guid>
+      <description>In the lwIP MQTT client (src/apps/mqtt/mqtt.c), two places call an application request callback and then keep using the client object: mqtt_tcp_sent_cb() and mqtt_request_time_elapsed() (called from mqtt_cyclic_timer()). If the callback frees the cli…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 10:07:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147166 · 7.5 HIGH 🌩️ — lwIP TCP out-of-order segment not trimmed to the receive window causes a remote denial of service</title>
+      <link>https://vulnogram.org/CVE-2026-147166</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147166</guid>
+      <description>In lwIP, tcp_receive() (src/core/tcp_in.c) queues an out-of-order TCP segment on the ooseq queue without trimming it to the right edge of the receive window when TCP_QUEUE_OOSEQ is enabled (the default). A remote, unauthenticated attacker on an estab…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 10:07:09 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147165 · 5.3 MEDIUM — lwIP DHCP renew with a new address leaves Address Conflict Detection guarding the old address, enabling a lease drop</title>
+      <link>https://vulnogram.org/CVE-2026-147165</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147165</guid>
+      <description>In lwIP, dhcp_recv() (src/core/ipv4/dhcp.c) binds a RENEWING or REBINDING DHCP ACK without restarting Address Conflict Detection (ACD). If the ACK carries a different yiaddr, the lease moves to the new address but ACD keeps defending the old one. An…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 10:06:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-133944 · 6.5 MEDIUM 🌩️ — lwIP DNS dns_compare_name() reads out of bounds on a crafted response question</title>
+      <link>https://vulnogram.org/CVE-2026-133944</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133944</guid>
+      <description>In lwIP (when LWIP_DNS is enabled), dns_compare_name() (src/core/dns.c) compares the question name of a DNS response with the stored query name (entry-&gt;name) but never bounds the walk to the stored name. The loop stops only at the end of the pbuf, a…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 10:06:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141196 · 7.6 HIGH 🌩️ — m-privacy TightGate-Pro PulseAudio cookie disclosure</title>
+      <link>https://vulnogram.org/CVE-2026-141196</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141196</guid>
+      <description>The viewer sends the user&apos;s standing PulseAudio cookie to the server, also with sound disabled, and tunnels server bytes unchecked into the local sound daemon. A hostile or compromised TightGate server holds an authenticated PulseAudio session on the…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 08:45:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141195 · 7.5 HIGH 🌩️ — m-privacy TightGate-Pro path traversal vulnerability</title>
+      <link>https://vulnogram.org/CVE-2026-141195</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141195</guid>
+      <description>The viewer inserts the file name from server file-transfer packets into a local path without any check. A hostile or compromised TightGate server writes files to arbitrary paths on the workstation, for example .bashrc, which leads to command executio…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 10 Dec 2026 08:40:20 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-59110 · 8.8 HIGH 🌩️ — WinLats built-in FTP auto-updater executes downloaded code without integrity verification</title>
       <link>https://vulnogram.org/CVE-2026-59110</link>
@@ -389,57 +442,6 @@
       <description>Default credentials permit access through AcuXDBC.</description>
       <category>Medium</category>
       <pubDate>Mon, 09 Nov 2026 12:04:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-118791 · 7.2 HIGH 🌩️ — Insecure software update mechanism</title>
-      <link>https://vulnogram.org/CVE-2026-118791</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-118791</guid>
-      <description>The application implements software update functionality without adequate authenticity and integrity validation, allowing update packages to be accepted without sufficient cryptographic verification.</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 09 Nov 2026 12:03:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-118790 · 7.2 HIGH 🌩️ — Multiple Hardcoded Credentials</title>
-      <link>https://vulnogram.org/CVE-2026-118790</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-118790</guid>
-      <description>Multiple hardcoded credentials are embedded within product components and administrative functionalities. These credentials may enable unauthorized access to privileged accounts, services, or application features across affected deployments.</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 09 Nov 2026 12:02:34 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-118468 · 7.2 HIGH 🌩️ — AIS XML parsers allow external entity resolution</title>
-      <link>https://vulnogram.org/CVE-2026-118468</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-118468</guid>
-      <description>XML parsers process attacker-influenced update manifests or network responses with external entity resolution enabled, potentially allowing XML External Entity (XXE) attacks.</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 09 Nov 2026 11:58:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-118467 · 4.3 MEDIUM — AIS products expose clinical and personal data via logs and telemetry</title>
-      <link>https://vulnogram.org/CVE-2026-118467</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-118467</guid>
-      <description>Shared telemetry and logging components store or transmit patient and doctor identifiers, clinical information, and low-entropy identifiers without adequate pseudonymization or protection.</description>
-      <category>Medium</category>
-      <pubDate>Mon, 09 Nov 2026 11:56:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-118465 · 5.8 MEDIUM — AIS products use vendor-wide hard-coded database credentials</title>
-      <link>https://vulnogram.org/CVE-2026-118465</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-118465</guid>
-      <description>Shared components expose hard-coded Access, workgroup, CCBasic, DBISAM, and related database credentials that are identical across installations.</description>
-      <category>Medium</category>
-      <pubDate>Mon, 09 Nov 2026 11:53:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-118464 · 5.8 MEDIUM — AIS shared cryptographic services use fixed cryptographic secrets</title>
-      <link>https://vulnogram.org/CVE-2026-118464</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-118464</guid>
-      <description>Shared cryptographic services use fixed vendor-wide secrets, deterministic IVs, null salts, and reversible transformations to protect credentials, IPC data, configuration values, and clinical fields.</description>
-      <category>Medium</category>
-      <pubDate>Mon, 09 Nov 2026 11:52:32 GMT</pubDate>
     </item>
   </channel>
 </rss>

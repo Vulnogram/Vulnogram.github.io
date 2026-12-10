@@ -11,7 +11,79 @@
       <title>Docker Inc. — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 04:58:19 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:48:36 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-147365 · 5.6 MEDIUM — Ambiguous Git ref names can poison the build cache</title>
+      <link>https://vulnogram.org/CVE-2026-147365</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147365</guid>
+      <description>BuildKit shares a local Git repository across builds of the same remote. When a build used a short ref name, checkout could resolve it to a stale ref left by an earlier build. A malicious repository with conflicting ref names could use this behavior…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 19:09:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147362 · 6.7 MEDIUM — Malformed source policy from a frontend can crash buildkitd</title>
+      <link>https://vulnogram.org/CVE-2026-147362</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147362</guid>
+      <description>A malicious frontend can send an image or source metadata request with a malformed source policy, causing buildkitd to crash and interrupt all builds on that daemon.</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 19:05:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147363 · 6.7 MEDIUM — Malformed frontend request can crash buildkitd</title>
+      <link>https://vulnogram.org/CVE-2026-147363</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147363</guid>
+      <description>A malicious frontend can submit an LLB definition or return a build result with malformed protobuf map entries. This can crash buildkitd and interrupt all builds running on the daemon.</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 19:03:19 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147364 · 6.7 MEDIUM — Malformed trace data from a build container can crash buildkitd</title>
+      <link>https://vulnogram.org/CVE-2026-147364</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147364</guid>
+      <description>A build step can send malformed OpenTelemetry trace data through the tracing socket mounted in build containers. This can crash buildkitd and interrupt all builds running on the daemon.</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 18:59:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147366 · 6.7 MEDIUM — Malicious Git server can poison the build cache through tag metadata</title>
+      <link>https://vulnogram.org/CVE-2026-147366</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147366</guid>
+      <description>When building a Git tag, BuildKit used the commit reported by the Git server without checking it against the fetched tag. A malicious server could report a different commit, causing BuildKit to cache the tag&apos;s actual contents under the wrong commit.…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 18:51:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147367 · 7.3 HIGH — Crafted local source transfer can escape BuildKit state directory</title>
+      <link>https://vulnogram.org/CVE-2026-147367</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147367</guid>
+      <description>A malicious BuildKit client or a crafted local build context can cause buildkitd to write to a file outside its state directory on the daemon host. Exploitation requires matching a randomly generated temporary filename and typically takes many attemp…</description>
+      <category>High</category>
+      <pubDate>Thu, 10 Dec 2026 18:49:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147368 · 8.5 HIGH — Crafted local source transfer can escape BuildKit state directory</title>
+      <link>https://vulnogram.org/CVE-2026-147368</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147368</guid>
+      <description>A malicious BuildKit client can initiate a crafted local source transfer and cause buildkitd to write files outside its state directory with the daemon&apos;s privileges.</description>
+      <category>High</category>
+      <pubDate>Thu, 10 Dec 2026 18:45:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147369 · 6.7 MEDIUM — Malformed LLB mount operation can crash buildkitd</title>
+      <link>https://vulnogram.org/CVE-2026-147369</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147369</guid>
+      <description>A malicious frontend can submit an LLB definition that causes buildkitd to panic and terminate, interrupting all builds running on that daemon.</description>
+      <category>Medium</category>
+      <pubDate>Thu, 10 Dec 2026 18:40:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-148832 · 1.8 LOW — Signed Git tag verification accepts unsigned text in the tag message</title>
+      <link>https://vulnogram.org/CVE-2026-148832</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-148832</guid>
+      <description>When a build requires a Git tag signed by a trusted key, BuildKit could accept a tag object that had extra, unsigned text added after its signature. Git shows that text as part of the tag message, but the signature does not cover it, and git verify-t…</description>
+      <category>Low</category>
+      <pubDate>Thu, 10 Dec 2026 18:36:01 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-138002 · 7.1 HIGH — Sysbox special-volume synchronization path traversal and symlink following</title>
       <link>https://vulnogram.org/CVE-2026-138002</link>
@@ -345,78 +417,6 @@
       <description>The guest-to-host Unix-domain socket relay in Docker Sandboxes validates that a socket path is inside an authorized workspace, but later reconnects using the pathname. A malicious guest can replace an intermediate directory with a symlink between val…</description>
       <category>High</category>
       <pubDate>Tue, 15 Sep 2026 20:33:21 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-77179 · 9.4 CRITICAL — Docker Sandboxes guest can write arbitrary macOS host files via a symlink in the virtio-fs stored-path fallback</title>
-      <link>https://vulnogram.org/CVE-2026-77179</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-77179</guid>
-      <description>On macOS, the virtio-fs host server used by Docker Sandboxes improperly follows symlinks when reopening an unlinked file from a stored path. A malicious guest can replace a parent directory with a symlink, escape the shared workspace, and read or mod…</description>
-      <category>Critical</category>
-      <pubDate>Tue, 15 Sep 2026 13:32:41 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-17106 · 7.1 HIGH — Tar extraction in moby/go-archive can write outside the destination directory via link following</title>
-      <link>https://vulnogram.org/CVE-2026-17106</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-17106</guid>
-      <description>The tar extraction routines in moby/go-archive (Unpack, UnpackLayer, Untar/UntarUncompressed, and the ApplyLayer helpers) do not confine filesystem operations to the destination directory. The extractor decides where each archive entry lands using le…</description>
-      <category>High</category>
-      <pubDate>Tue, 18 Aug 2026 18:35:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-18171 · 5.7 MEDIUM — Docker Sandboxes read-only runtime mount writable through its shared-export alias</title>
-      <link>https://vulnogram.org/CVE-2026-18171</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-18171</guid>
-      <description>Docker Sandboxes (sbx) applies the read-only intent of a runtime host mount to the in-guest container bind only: the underlying virtio-fs host-edge grant is added to the sandbox&apos;s policy-share allowlist with no access mode. The directory stays writab…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 12 Aug 2026 14:47:24 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-15793 · 6.5 MEDIUM — Git source checkout from a bundle file could lead to command injection</title>
-      <link>https://vulnogram.org/CVE-2026-15793</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-15793</guid>
-      <description>BuildKit custom frontends or clients using the raw low-level API can set git.checkoutbundle=true when checking out Git sources. If the Git source is malicious, this could lead to a crafted command invocation on the host.</description>
-      <category>Medium</category>
-      <pubDate>Tue, 21 Jul 2026 16:10:21 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-15792 · 6.3 MEDIUM — Possible panic when incorrect parameters sent from frontend</title>
-      <link>https://vulnogram.org/CVE-2026-15792</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-15792</guid>
-      <description>A malicious BuildKit client or frontend could craft a request that could lead to BuildKit daemon crashing with a panic.</description>
-      <category>Medium</category>
-      <pubDate>Tue, 21 Jul 2026 16:10:21 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-15791 · 3.3 LOW — LLB file operation can be tricked to remove /tmp directory contents</title>
-      <link>https://vulnogram.org/CVE-2026-15791</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-15791</guid>
-      <description>A crafted message in the BuildKit low-level build API can be used to remove the contents of the /tmp directory. The action that can normally be used to delete files inside the build container rootfs can escape into the real host temp directory.</description>
-      <category>Low</category>
-      <pubDate>Tue, 21 Jul 2026 16:10:20 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-15789 · 6.9 MEDIUM — Malicious client can bypass destination directory validation on local sources upload</title>
-      <link>https://vulnogram.org/CVE-2026-15789</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-15789</guid>
-      <description>A custom client can produce such an upload request to the BuildKit daemon that files can escape from the BuildKit-controlled state directory. The client needs to have valid permissions to access the BuildKit control API to issue builds, e.g., bypass…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 21 Jul 2026 16:10:20 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-15788 · 5.6 MEDIUM — WCOW cache mount source selector resolves NTFS junctions outside of cache root</title>
-      <link>https://vulnogram.org/CVE-2026-15788</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-15788</guid>
-      <description>BuildKit&apos;s cache mount source= selector on Windows Container on Windows (WCOW) workers does not detect NTFS directory junctions placed inside the cache root. A build authored by an untrusted user on a WCOW-configured BuildKit daemon can read arbitrar…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 20 Jul 2026 19:12:56 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-12539 · 5.1 MEDIUM — Docker Sandboxes ICMP egress restriction bypass after daemon restart</title>
-      <link>https://vulnogram.org/CVE-2026-12539</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-12539</guid>
-      <description>Docker Sandboxes (sbx) blocks ICMP egress with an authorizer applied only at network-creation time, and does not re-apply it to networks rebuilt from disk when the Docker daemon restarts, so a restart-surviving sandbox forwards ICMP to arbitrary host…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 18 Jun 2026 13:51:13 GMT</pubDate>
     </item>
   </channel>
 </rss>

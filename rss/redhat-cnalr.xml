@@ -11,7 +11,56 @@
       <title>redhat-cnalr — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 04:58:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:48:37 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-149247 — CPU exhaustion via deeply nested entry paths in zip4j</title>
+      <link>https://vulnogram.org/CVE-2026-149247</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-149247</guid>
+      <description>zip4j applies no limit to the directory depth of entry names before resolving them and creating directories, and the cost of those operations grows much faster than the depth. An 11 KB archive with entries nested thousands of levels deep can stall ex…</description>
+      <pubDate>Thu, 10 Dec 2026 10:11:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-149246 — Excessive memory use via file names and comments in the central directory in zip4j</title>
+      <link>https://vulnogram.org/CVE-2026-149246</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-149246</guid>
+      <description>zip4j keeps a decoded string for every entry name and comment, with no limit on individual or total length. Names made of non-ASCII bytes take about 2.3 times their on-disk size in memory, so a large archive of long names (about 128 MB) can exhaust a…</description>
+      <pubDate>Thu, 10 Dec 2026 10:10:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-149245 — Excessive memory use via extra-data records in zip4j</title>
+      <link>https://vulnogram.org/CVE-2026-149245</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-149245</guid>
+      <description>zip4j creates and keeps an object in memory for every extra-data record of every entry while reading an archive&apos;s headers, with no limit on their number. Each few bytes in the archive hold roughly twelve times as much memory, so a crafted archive of…</description>
+      <pubDate>Thu, 10 Dec 2026 10:09:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-149244 — Decompression bomb via entries sharing the same data in zip4j</title>
+      <link>https://vulnogram.org/CVE-2026-149244</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-149244</guid>
+      <description>zip4j does not check whether several central-directory entries point at the same local file header. An archive with one small compressed payload and many entries referencing it makes zip4j decompress the same data repeatedly, consuming CPU and disk-w…</description>
+      <pubDate>Thu, 10 Dec 2026 10:07:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-149243 — Unbounded memory allocation from a symlink entry&apos;s declared size in zip4j</title>
+      <link>https://vulnogram.org/CVE-2026-149243</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-149243</guid>
+      <description>When extracting an entry marked as a symbolic link, zip4j allocates a buffer sized from the entry&apos;s declared uncompressed size without any upper limit. A 117-byte archive declaring a link target of about 2 GiB causes an out-of-memory error during ext…</description>
+      <pubDate>Thu, 10 Dec 2026 10:05:57 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-149241 — Arbitrary file write outside the extraction directory via symlink entries in zip4j</title>
+      <link>https://vulnogram.org/CVE-2026-149241</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-149241</guid>
+      <description>A ZIP archive containing a symbolic-link entry followed by a regular-file entry with the same name causes zip4j to write a file outside the directory it is extracting into. The path-traversal check is bypassed because it does not resolve a symlink wh…</description>
+      <pubDate>Thu, 10 Dec 2026 10:03:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-149242 — Unbounded memory allocation from the zip64 end-of-central-directory record in zip4j</title>
+      <link>https://vulnogram.org/CVE-2026-149242</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-149242</guid>
+      <description>When reading a zip64 archive, zip4j allocates a buffer whose size is taken directly from a field in the archive, without comparing it to the actual file size. A 98-byte archive can request an allocation of about 2 GiB, causing an out-of-memory error…</description>
+      <pubDate>Thu, 10 Dec 2026 10:01:16 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-130627 · 7.5 HIGH 🌩️ — Vert.x HTTP client forwards Authorization and all headers to cross-authority redirect target when followRedirects(true)</title>
       <link>https://vulnogram.org/CVE-2026-130627</link>
