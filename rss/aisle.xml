@@ -11,7 +11,47 @@
       <title>AISLE Incorporated — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 20:48:37 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:05:50 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-150026 · 7.1 HIGH — Teleport 9.0.0 and Later Memory Exhaustion via Unbounded WebSocket Reads in Kubernetes Session Join</title>
+      <link>https://vulnogram.org/CVE-2026-150026</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-150026</guid>
+      <description>Teleport 9.0.0 and later, including 19.0.2 and 18.11.14, reads WebSocket messages without a size limit when a user joins a Kubernetes session. The session stream in lib/kube/proxy/streamproto/proto.go calls ReadMessage() on a gorilla/websocket connec…</description>
+      <category>High</category>
+      <pubDate>Fri, 11 Dec 2026 00:52:08 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-150025 · 7.1 HIGH — Teleport 15.0.0 and Later Proxy Memory Exhaustion via Unbounded Desktop Protocol Message Lengths</title>
+      <link>https://vulnogram.org/CVE-2026-150025</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-150025</guid>
+      <description>Teleport 15.0.0 and later, including 19.0.2 and 18.11.14, does not bound the size of Teleport Desktop Protocol (TDP) messages that desktop clients send to the Proxy Service. The proxy decodes the legacy TDP messages a client sends (in 19.x, whenever…</description>
+      <category>High</category>
+      <pubDate>Fri, 11 Dec 2026 00:52:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-150024 · 4.8 MEDIUM — Teleport 17.5.0 and Later Hardware Key Agent Hijacking via a Predictable Shared Temporary Directory</title>
+      <link>https://vulnogram.org/CVE-2026-150024</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-150024</guid>
+      <description>Teleport 17.5.0 and later, including 19.0.2 and 18.11.14, keeps the hardware key agent&apos;s Unix socket and certificate in a fixed directory under the system temporary directory ($TMPDIR/.Teleport-PIV, which is /tmp/.Teleport-PIV when TMPDIR is unset) w…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 11 Dec 2026 00:52:04 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-150017 · 5.9 MEDIUM — Teleport 15.0.0 before 19.0.0 Missing Admin Action MFA Check When Reading Auth Connector Secrets</title>
+      <link>https://vulnogram.org/CVE-2026-150017</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-150017</guid>
+      <description>Teleport 15.0.0 before 19.0.0 does not enforce admin action MFA when GitHub, OIDC and SAML auth connectors are read with their secrets. With admin action MFA enabled, Teleport requires a fresh MFA check for sensitive operations such as reading certif…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 11 Dec 2026 00:20:58 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-150016 · 7.1 HIGH — Teleport 17.2.0 before 19.0.0 Memory Exhaustion via Unbounded Buffering in Git Push Auditing</title>
+      <link>https://vulnogram.org/CVE-2026-150016</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-150016</guid>
+      <description>Teleport 17.2.0 before 19.0.0 buffers git push data without a size limit when auditing git commands sent through its Git proxy. The push command recorder in lib/srv/git/audit.go appends every write of the git-receive-pack stream to an in-memory buffe…</description>
+      <category>High</category>
+      <pubDate>Fri, 11 Dec 2026 00:20:55 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-148137 · 5.3 MEDIUM — OpenEMR 5.0.2 before 8.6.0 Patient Issue Title Disclosure via the Encounter List Before the Authorization Check</title>
       <link>https://vulnogram.org/CVE-2026-148137</link>
@@ -371,46 +411,6 @@
       <description>CERN ROOT before 6.40.00 contains a stack-based buffer overflow vulnerability in TAuthenticate::SecureRecv() in net/auth/src/TAuthenticate.cxx, which reads a length string from the peer and receives that many bytes into a fixed 4096-byte stack buffer…</description>
       <category>High</category>
       <pubDate>Thu, 03 Dec 2026 22:58:55 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-144456 · 6.8 MEDIUM — FFmpeg 4.0 before 8.1.3 NULL Pointer Dereference via DASH Byte Range Without Separator</title>
-      <link>https://vulnogram.org/CVE-2026-144456</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144456</guid>
-      <description>FFmpeg 4.0 before 4.4.9, 5.0 before 6.1.7, 7.0 before 7.1.6, 8.0 before 8.0.4, and 8.1 before 8.1.3 contains a NULL pointer dereference vulnerability in get_fragment() (named get_Fragment() before 8.0) in libavformat/dashdec.c, which passes the token…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 03 Dec 2026 22:58:24 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-144455 · 5.8 MEDIUM — FFmpeg 6.0 before 8.0.3 Out-of-Bounds Write via LoongArch LASX YUV-to-RGB Row Tail</title>
-      <link>https://vulnogram.org/CVE-2026-144455</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144455</guid>
-      <description>FFmpeg 6.0 before 6.1.7, 7.0 before 7.1.5, and 8.0 before 8.0.3 contains an out-of-bounds write vulnerability in the LoongArch LASX YUV420P-to-RGB converters in libswscale/loongarch/yuv2rgb_lasx.c, such as yuv420_rgb24_lasx() and yuv420_rgba32_lasx()…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 03 Dec 2026 22:58:21 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-144441 · 8.7 HIGH — Medusa 1.8.0 through 1.20.11 and 2.8.5 before 2.18.0 Denial of Service via Order Query Parameter Prototype Pollution</title>
-      <link>https://vulnogram.org/CVE-2026-144441</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144441</guid>
-      <description>Medusa 1.8.0 through 1.20.11 and 2.8.5 before 2.18.0 contains a prototype pollution vulnerability in buildOrder() (packages/core/utils/src/common/build-query.ts in 2.x) that splits each order key on dots and walks the segments without rejecting __pro…</description>
-      <category>High</category>
-      <pubDate>Thu, 03 Dec 2026 21:08:50 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-144440 · 6.9 MEDIUM — Medusa 2.0.0 before 2.22.5 Prototype Pollution via Dotted Query Field Paths</title>
-      <link>https://vulnogram.org/CVE-2026-144440</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144440</guid>
-      <description>Medusa 2.0.0 before 2.22.5 contains a prototype pollution vulnerability in remoteQueryObjectFromString() in packages/core/utils/src/common/remote-query-object-from-string.ts that walks each dot-separated segment of a requested field with the ??= oper…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 03 Dec 2026 21:08:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-143955 · 8.2 HIGH — Netatalk 2.2.0 before 4.6.1 Unauthenticated Denial of Service via Out-of-Bounds FD_SET in afpd</title>
-      <link>https://vulnogram.org/CVE-2026-143955</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143955</guid>
-      <description>Netatalk 2.2.0 before 4.6.1 contains an out-of-bounds write vulnerability in the readt() and writet() timeout helpers in libatalk/util/socket.c, which call FD_SET() on a stack-allocated fd_set without checking that the descriptor is below FD_SETSIZE.…</description>
-      <category>High</category>
-      <pubDate>Thu, 03 Dec 2026 11:44:01 GMT</pubDate>
     </item>
   </channel>
 </rss>

@@ -11,7 +11,49 @@
       <title>Go Project — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 20:48:36 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:05:49 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-97047 — Excessive CPU usage in ReverseProxy when forwarding many trailers in net/http/httputil</title>
+      <link>https://vulnogram.org/CVE-2026-97047</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-97047</guid>
+      <description>A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more e…</description>
+      <pubDate>Thu, 10 Dec 2026 22:07:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-97044 — Excessive CPU consumption in IDNA processing in net/http</title>
+      <link>https://vulnogram.org/CVE-2026-97044</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-97044</guid>
+      <description>Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before con…</description>
+      <pubDate>Thu, 10 Dec 2026 22:07:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-97053 — HTTPS proxy HTTP/2 connection pooled under target authority in net/http</title>
+      <link>https://vulnogram.org/CVE-2026-97053</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-97053</guid>
+      <description>Under certain circumstances, an HTTPS proxy could observe the content of HTTPS requests sent by a net/http client. If the client is configured to use an https:// proxy, and the client sends an unencrypted HTTP request to some target host via the prox…</description>
+      <pubDate>Thu, 10 Dec 2026 22:07:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-97049 — Small field names can pin large Content-Disposition headers in memory in mime/multipart</title>
+      <link>https://vulnogram.org/CVE-2026-97049</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-97049</guid>
+      <description>A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.</description>
+      <pubDate>Thu, 10 Dec 2026 22:07:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-97050 — Excessive memory consumption from unused JSON errors in decoding in encoding/json</title>
+      <link>https://vulnogram.org/CVE-2026-97050</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-97050</guid>
+      <description>When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumptio…</description>
+      <pubDate>Thu, 10 Dec 2026 22:07:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-97048 — Excessive allocations in media type parsing in net/http, net/http/httputil, and mime/multipart</title>
+      <link>https://vulnogram.org/CVE-2026-97048</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-97048</guid>
+      <description>A maliciously-crafted Content-Type or Content-Disposition header could cause excessive allocations in parsing, by including large numbers of unused RFC 2231 continuation parameters. This affects net/http.Request form parsing, net/http/httputil.Revers…</description>
+      <pubDate>Thu, 10 Dec 2026 22:07:13 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-97054 · 5.9 MEDIUM 🌩️ — HTTP/1 server crash due to MaxBytesReader header race in net/http</title>
       <link>https://vulnogram.org/CVE-2026-97054</link>
@@ -404,59 +446,6 @@
       <category>High</category>
       <category>Network Exploitable</category>
       <pubDate>Thu, 13 Aug 2026 21:58:52 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-56852 · 7.5 HIGH 🌩️ — Infinite loop on invalid input in golang.org/x/text</title>
-      <link>https://vulnogram.org/CVE-2026-56852</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-56852</guid>
-      <description>A norm.Iter can enter an infinite loop when handling input containing invalid UTF-8 bytes.</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 21 Jul 2026 19:18:59 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-46600 · 7.5 HIGH 🌩️ — Parsing an invalid SVCB or HTTPS RR can panic in golang.org/x/net/dns/dnsmessage</title>
-      <link>https://vulnogram.org/CVE-2026-46600</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-46600</guid>
-      <description>Parsing an invalid SVCB or HTTPS RR can panic when the size of a parameter value overflows the message buffer.</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 21 Jul 2026 19:18:59 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-42505 · 5.3 MEDIUM 🌩️ — Invoking Encrypted Client Hello privacy leak in crypto/tls</title>
-      <link>https://vulnogram.org/CVE-2026-42505</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-42505</guid>
-      <description>Handshakes which used Encrypted Client Hello could be de-anonymized by a passive network observer due to a disclosure of pre-shared key identities in the unencrypted client hello.</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Wed, 08 Jul 2026 15:46:33 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-39822 · 7.8 HIGH — Root escape via symlink plus trailing slash in os</title>
-      <link>https://vulnogram.org/CVE-2026-39822</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-39822</guid>
-      <description>On Unix systems, opening a file in an os.Root improperly follows symlinks to locations outside of the Root when the final path component of the a path is a symbolic link and the path ends in /. For example, &apos;root.Open(&quot;symlink/&quot;)&apos; will open &quot;symlink&quot;…</description>
-      <category>High</category>
-      <pubDate>Wed, 08 Jul 2026 15:46:27 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-46604 · 7.5 HIGH 🌩️ — Panic decoding image with out-of-bounds strip offset in x/image/tiff in golang.org/x/image</title>
-      <link>https://vulnogram.org/CVE-2026-46604</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-46604</guid>
-      <description>The TIFF decoder can panic when decoding an invalid image with an out-of-bounds strip offset.</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Fri, 26 Jun 2026 20:22:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-46602 · 7.5 HIGH 🌩️ — Lack of limit on tile sizes in x/image/tiff in golang.org/x/image</title>
-      <link>https://vulnogram.org/CVE-2026-46602</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-46602</guid>
-      <description>The TIFF decoder does not set a limit on the size of tiles in tiled images, permitting a malicious or corrupt image containing a very large tile to cause unbounded memory consumption.</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 25 Jun 2026 19:47:21 GMT</pubDate>
     </item>
   </channel>
 </rss>
