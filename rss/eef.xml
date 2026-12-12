@@ -11,7 +11,61 @@
       <title>Erlang Ecosystem Foundation — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Sat, 12 Dec 2026 04:02:47 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 19:20:30 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-143856 · 6.3 MEDIUM 🌩️ — HTTP/2 PING acknowledgements block the client indefinitely when the server stops reading</title>
+      <link>https://vulnogram.org/CVE-2026-143856</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143856</guid>
+      <description>Missing timeout vulnerability in elixir-mint mint allows a malicious HTTP/2 server to block the calling process indefinitely, including past the timeout given to Mint.HTTP.recv/3. Mint.HTTP2 acknowledges every PING frame with a blocking send from ins…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Sat, 12 Dec 2026 17:58:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144982 · 9.1 CRITICAL 🌩️ — Default partial_chain handler skips the hostname check when the trust store holds an end-entity certificate</title>
+      <link>https://vulnogram.org/CVE-2026-144982</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144982</guid>
+      <description>Improper certificate validation vulnerability in elixir-mint mint allows a network attacker to impersonate any host to a client whose trust store contains an end-entity certificate, and read and modify its traffic. Mint installs a default partial_cha…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
+      <pubDate>Sat, 12 Dec 2026 17:58:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142018 · 6.3 MEDIUM 🌩️ — Large HTTP/2 content-length values cost quadratic CPU when the body length doesn&apos;t match</title>
+      <link>https://vulnogram.org/CVE-2026-142018</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142018</guid>
+      <description>Inefficient algorithmic complexity vulnerability in elixir-mint mint allows a malicious HTTP/2 server to consume CPU on the client host and cause a denial of service. Mint.HTTP2 accepts a content-length header with as many digits as fit in the header…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Sat, 12 Dec 2026 17:58:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144881 · 6.3 MEDIUM 🌩️ — Repeated HTTP/1 connection and transfer-encoding headers cost quadratic CPU</title>
+      <link>https://vulnogram.org/CVE-2026-144881</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144881</guid>
+      <description>Inefficient algorithmic complexity vulnerability in elixir-mint mint allows a malicious HTTP/1 server to consume CPU on the client host and cause a denial of service. Mint.HTTP1 appends the tokens of every connection header line, and the value of eve…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Sat, 12 Dec 2026 17:58:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-140329 · 8.2 HIGH 🌩️ — HTTP/2 CONTINUATION fragments keep whole socket reads alive past the header-list limit, exhausting client memory</title>
+      <link>https://vulnogram.org/CVE-2026-140329</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140329</guid>
+      <description>Allocation of resources without limits vulnerability in elixir-mint mint allows a malicious HTTP/2 server to exhaust memory on the client host and cause a denial of service. Mint.HTTP2 bounds a pending header block by counting the bytes of its HEADER…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Sat, 12 Dec 2026 17:58:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-134902 · 6.3 MEDIUM 🌩️ — Quadratic HTTP/1 response-line reparsing results in resource exhaustion</title>
+      <link>https://vulnogram.org/CVE-2026-134902</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134902</guid>
+      <description>Inefficient algorithmic complexity vulnerability in elixir-mint mint allows a malicious HTTP/1 server to consume CPU on the client host and cause a denial of service. Mint.HTTP1 keeps an incomplete response line in the connection buffer and parses it…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Sat, 12 Dec 2026 17:58:32 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-144493 · 6.9 MEDIUM 🌩️ — HPACK dynamic table entries keep whole socket reads alive, exhausting memory</title>
       <link>https://vulnogram.org/CVE-2026-144493</link>
@@ -386,55 +440,6 @@
       <description>Improper Privilege Management vulnerability in erlef-cna Varsel allows a user whose role was lowered to keep acting with the previous role through a LiveView that is already open. A LiveView resolves its actor when it mounts and keeps it. On a role c…</description>
       <category>High</category>
       <pubDate>Wed, 02 Dec 2026 12:06:15 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129522 · 2.1 LOW — Quadratic rescanning in MDEx auto-close link scanner allows CPU denial of service</title>
-      <link>https://vulnogram.org/CVE-2026-129522</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129522</guid>
-      <description>Inefficient Algorithmic Complexity vulnerability in MDEx.FragmentParser in leandrocp mdex allows an attacker who controls streamed or auto-closed Markdown to cause a denial of service through CPU exhaustion. Any application that renders untrusted Mar…</description>
-      <category>Low</category>
-      <pubDate>Mon, 30 Nov 2026 18:45:21 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135775 · 5.9 MEDIUM — Quadratic CPU consumption in mdex auto-close trimming of trailing parentheses after bare URLs</title>
-      <link>https://vulnogram.org/CVE-2026-135775</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135775</guid>
-      <description>Inefficient Algorithmic Complexity vulnerability in leandrocp mdex allows an attacker who controls rendered Markdown to cause a denial of service via a bare URL followed by many closing parentheses. When auto-close is active, MDEx.FragmentParser.auto…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 30 Nov 2026 18:45:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-131906 · 6.9 MEDIUM — Cubic-time nested block quote rendering in MDEx to_slack enables CPU denial of service</title>
-      <link>https://vulnogram.org/CVE-2026-131906</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-131906</guid>
-      <description>Inefficient Algorithmic Complexity vulnerability in leandrocp mdex allows an attacker to cause a denial of service through excessive CPU consumption via crafted nested block quotes passed to MDEx.to_slack/2. render_quote/2 in lib/mdex/slack_converter…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 30 Nov 2026 18:44:52 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136129 · 2.1 LOW 🌩️ — Dangerous URL filter bypass via control characters in MDEx Quill Delta output (XSS)</title>
-      <link>https://vulnogram.org/CVE-2026-136129</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136129</guid>
-      <description>Incorrect Behavior Order: Validate Before Canonicalize vulnerability in leandrocp mdex allows an attacker who controls Markdown input to place javascript: and data: URLs into Quill Delta output via entity-encoded control characters. MDEx.to_delta/2 b…</description>
-      <category>Low</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 30 Nov 2026 18:44:40 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135699 · 2.1 LOW — Quadratic regular expression scans in MDEx auto_close text policy allow CPU denial of service</title>
-      <link>https://vulnogram.org/CVE-2026-135699</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135699</guid>
-      <description>Inefficient Regular Expression Complexity vulnerability in leandrocp mdex allows an attacker to exhaust CPU via crafted unterminated link or image labels. When an application completes partial Markdown with the non-default auto_close: [links: :text]…</description>
-      <category>Low</category>
-      <pubDate>Mon, 30 Nov 2026 18:44:21 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136130 · 2.1 LOW — Slack mention injection through link destinations in MDEx.to_slack/2</title>
-      <link>https://vulnogram.org/CVE-2026-136130</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136130</guid>
-      <description>Improper Neutralization of Escape, Meta, or Control Sequences vulnerability in leandrocp mdex allows Slack mention and broadcast injection via link, image, and wikilink destinations. MDEx.to_slack/2 renders these nodes as Slack &lt;url|label&gt; links and…</description>
-      <category>Low</category>
-      <pubDate>Mon, 30 Nov 2026 18:44:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
