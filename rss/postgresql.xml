@@ -11,7 +11,55 @@
       <title>PostgreSQL — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Fri, 11 Dec 2026 11:05:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:02:46 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-136498 · 9.9 CRITICAL — PostgreSQL Anonymizer: privilege escalation to superuser via a pg_temp type shadowing an unqualified cast in SECURITY DEFINER functions</title>
+      <link>https://vulnogram.org/CVE-2026-136498</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136498</guid>
+      <description>PostgreSQL Anonymizer provides SECURITY DEFINER functions, owned by the role that installed the extension and executable by PUBLIC, that use unqualified type casts: anon.hash() and anon.random_hash() cast to BYTEA in anon.digest(), and the anon.pseud…</description>
+      <category>Critical</category>
+      <pubDate>Fri, 11 Dec 2026 17:09:05 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-136496 · 5.7 MEDIUM — PostgreSQL Anonymizer: catalog masking rules only cover the default policy, leaking statistics and the salt under other policies</title>
+      <link>https://vulnogram.org/CVE-2026-136496</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136496</guid>
+      <description>PostgreSQL Anonymizer contains a vulnerability that exposes the statistics of masked columns and the secret salt to masked roles that use a non-default masking policy. The rules that mask the system catalogs are declared only for the default anon pol…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 11 Dec 2026 17:09:05 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-136495 · 4.3 MEDIUM — PostgreSQL Anonymizer: masked roles can reach RESTRICTED functions through operators, CREATE TABLE AS and column defaults</title>
+      <link>https://vulnogram.org/CVE-2026-136495</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136495</guid>
+      <description>PostgreSQL Anonymizer contains a vulnerability that allows masked roles to run RESTRICTED functions, such as anon.hash(), which they are not supposed to call. With transparent dynamic masking enabled, the check that forbids a masked role from calling…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 11 Dec 2026 17:09:04 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-136494 · 9.9 CRITICAL — PostgreSQL Anonymizer: any role can execute code as the superuser through the polymorphic pseudonymization functions</title>
+      <link>https://vulnogram.org/CVE-2026-136494</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136494</guid>
+      <description>PostgreSQL Anonymizer contains a vulnerability that allows any login role to execute arbitrary code with the privileges of the PostgreSQL superuser who installed the extension. The eight anon.pseudo_*() pseudonymization functions are declared SECURIT…</description>
+      <category>Critical</category>
+      <pubDate>Fri, 11 Dec 2026 17:09:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-136493 · 6.8 MEDIUM — PostgreSQL Anonymizer: a table owner can inject SQL into the masking queries through a TABLESAMPLE rule</title>
+      <link>https://vulnogram.org/CVE-2026-136493</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136493</guid>
+      <description>PostgreSQL Anonymizer contains a vulnerability that allows a user who owns a table, or a database, to inject arbitrary SQL into the masking queries and have it run with the privileges of the role that applies the masking rules. A table owner can decl…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 11 Dec 2026 17:09:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-136492 · 6.5 MEDIUM — PostgreSQL Anonymizer: CREATE TABLE AS and SELECT INTO bypass dynamic masking</title>
+      <link>https://vulnogram.org/CVE-2026-136492</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136492</guid>
+      <description>PostgreSQL Anonymizer contains a vulnerability that allows a masked role to read the authentic data when transparent dynamic masking is enabled. The query inside a CREATE TABLE AS, SELECT INTO or CREATE MATERIALIZED VIEW statement is not rewritten by…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 11 Dec 2026 17:09:02 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-145795 · 7.3 HIGH — pgAdmin 4: Import/Export runs a command from the pgAdmin host when the server sets a multibyte client encoding</title>
       <link>https://vulnogram.org/CVE-2026-145795</link>
@@ -370,55 +418,6 @@
       <category>High</category>
       <category>Network Exploitable</category>
       <pubDate>Mon, 23 Nov 2026 16:59:14 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134841 · 8.1 HIGH 🌩️ — pgjdbc parses quoted text as SQL in JDBC escapes, dollar quotes and E strings</title>
-      <link>https://vulnogram.org/CVE-2026-134841</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134841</guid>
-      <description>pgjdbc, the PostgreSQL JDBC Driver, misreads some quoted text in its query parser. A `}` inside a literal ends a JDBC escape such as `{ts}`, and the rest of the literal is translated as SQL. A dollar quote whose tag has a non-ASCII symbol or space is…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 23 Nov 2026 16:59:14 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-6467 · 7.2 HIGH — PostgreSQL extension script schema mishandling executes arbitrary SQL</title>
-      <link>https://vulnogram.org/CVE-2026-6467</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-6467</guid>
-      <description>Uncontrolled search path element in PostgreSQL CREATE EXTENSION allows an attacker with database-level CREATE privilege to execute arbitrary code as the bootstrap superuser, via ALTER SCHEMA ... RENAME or CREATE EXTENSION ... SCHEMA &quot;$user&quot;. ALTER EX…</description>
-      <category>High</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-6460 · 8.8 HIGH — PostgreSQL type confusion after ALTER ... SET DATA TYPE executes arbitrary code</title>
-      <link>https://vulnogram.org/CVE-2026-6460</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-6460</guid>
-      <description>Type confusion in PostgreSQL allows an object creator to execute arbitrary code as the operating system user running the database, via ALTER ... SET DATA TYPE primarily. Other DDL attack routes exist, such as &quot;ALTER TABLE ... ADD COLUMN; ROLLBACK; AL…</description>
-      <category>High</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-18447 · 8.8 HIGH — PostgreSQL output parameter type confusion executes arbitrary code</title>
-      <link>https://vulnogram.org/CVE-2026-18447</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-18447</guid>
-      <description>Type confusion in PostgreSQL SQL-language functions allows an object creator to execute arbitrary code as the operating system user running the database, via an output parameter of type &quot;any&quot;. Versions before PostgreSQL 18.7, 17.12, 16.16, 15.20, and…</description>
-      <category>High</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:31 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-16240 · 3.7 LOW — PostgreSQL pg_basebackup can use backup manifest content as a format string</title>
-      <link>https://vulnogram.org/CVE-2026-16240</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-16240</guid>
-      <description>Use of externally-controlled format string in PostgreSQL pg_basebackup allows an attacker having already compromised a server to achieve disclosure from pg_basebackup memory, via backup manifest bytes. The vulnerability does not return the improperly…</description>
-      <category>Low</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:31 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-16237 · 5.4 MEDIUM — PostgreSQL INSERT ... ON CONFLICT can read or modify rows despite auto-updatable view WHERE condition</title>
-      <link>https://vulnogram.org/CVE-2026-16237</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-16237</guid>
-      <description>Improper protection in PostgreSQL INSERT ... ON CONFLICT on auto-updatable views allows an attacker having INSERT and UPDATE privileges on the view to read and modify every row in the view&apos;s base table, via iterated INSERT ... ON CONFLICT DO UPDATE.…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 12 Nov 2026 14:15:30 GMT</pubDate>
     </item>
   </channel>
 </rss>

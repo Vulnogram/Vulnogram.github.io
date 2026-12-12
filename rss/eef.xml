@@ -11,7 +11,42 @@
       <title>Erlang Ecosystem Foundation — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Fri, 11 Dec 2026 11:05:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:02:47 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-144493 · 6.9 MEDIUM 🌩️ — HPACK dynamic table entries keep whole socket reads alive, exhausting memory</title>
+      <link>https://vulnogram.org/CVE-2026-144493</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144493</guid>
+      <description>Allocation of resources without limits vulnerability in elixir-mint hpax allows a remote HTTP/2 peer to make the other side hold far more memory than its HPACK dynamic table size, for as long as the connection is open. HPAX.decode/2 stores string lit…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Fri, 11 Dec 2026 19:20:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-139970 · 6.9 MEDIUM 🌩️ — Peer-chosen HPACK encoder table size makes header encoding cost grow with every message</title>
+      <link>https://vulnogram.org/CVE-2026-139970</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-139970</guid>
+      <description>Inefficient algorithmic complexity vulnerability in elixir-mint hpax lets a remote HTTP/2 peer make the other side&apos;s HPACK header encoding cost grow with every message on a connection, so encoding N messages costs O(N²) CPU, and lets the encoder tabl…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Fri, 11 Dec 2026 19:20:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-129527 · 6.3 MEDIUM 🌩️ — `:never_store` headers already in the HPACK table are encoded as indexed fields, leaking their values through block size</title>
+      <link>https://vulnogram.org/CVE-2026-129527</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129527</guid>
+      <description>Observable discrepancy vulnerability in elixir-mint hpax lets an attacker who can get chosen header values stored in an HPACK encoder&apos;s dynamic table, and who can see the size of the encoded header blocks, confirm guesses of a header value the caller…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Fri, 11 Dec 2026 19:19:59 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-137152 · 6.9 MEDIUM — SystemLimitError and CPU exhaustion in decimal Decimal.parse/1 on a long run of fraction zeros enables DoS</title>
+      <link>https://vulnogram.org/CVE-2026-137152</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-137152</guid>
+      <description>Allocation of Resources Without Limits or Throttling vulnerability in ericmj decimal allows Denial of Service. Decimal.parse/1, Decimal.new/1 and Decimal.cast/1 raise SystemLimitError on a well-formed decimal string of about 1.26 MB that is within th…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 11 Dec 2026 15:43:25 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-143855 · 8.2 HIGH 🌩️ — Quadratic-time parsing of rows with many quoted fields</title>
       <link>https://vulnogram.org/CVE-2026-143855</link>
@@ -400,38 +435,6 @@
       <description>Improper Neutralization of Escape, Meta, or Control Sequences vulnerability in leandrocp mdex allows Slack mention and broadcast injection via link, image, and wikilink destinations. MDEx.to_slack/2 renders these nodes as Slack &lt;url|label&gt; links and…</description>
       <category>Low</category>
       <pubDate>Mon, 30 Nov 2026 18:44:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136268 · 5.1 MEDIUM — Code block fence breakout in MDEx to_slack/2 allows Slack mention and link injection</title>
-      <link>https://vulnogram.org/CVE-2026-136268</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136268</guid>
-      <description>Improper Neutralization of Escape, Meta, or Control Sequences vulnerability in leandrocp mdex allows Content Spoofing via code block content passed to MDEx.to_slack/2. An attacker who controls Markdown that an application converts to Slack mrkdwn can…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 30 Nov 2026 18:43:53 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134916 · 6.9 MEDIUM — Quadratic CPU consumption in MDEx Quill Delta conversion of nested block quotes</title>
-      <link>https://vulnogram.org/CVE-2026-134916</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134916</guid>
-      <description>Inefficient Algorithmic Complexity vulnerability in leandrocp mdex allows an attacker who controls Markdown input to cause a denial of service through CPU exhaustion via deeply nested block quotes passed to MDEx.to_delta/2. When converting a document…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 30 Nov 2026 18:43:38 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-137162 · 2.1 LOW — Quadratic CPU consumption in mdex auto-close block quote prefix expansion</title>
-      <link>https://vulnogram.org/CVE-2026-137162</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-137162</guid>
-      <description>Inefficient Algorithmic Complexity vulnerability in leandrocp mdex allows an attacker who supplies Markdown to exhaust CPU via a long run of block quote markers when auto-close is enabled. When Markdown is rendered with auto_close: true or through MD…</description>
-      <category>Low</category>
-      <pubDate>Mon, 30 Nov 2026 18:43:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134915 · 6.9 MEDIUM — Quadratic HTML tag tracking in MDEx.stream/2 allows CPU exhaustion via unmatched closing tags</title>
-      <link>https://vulnogram.org/CVE-2026-134915</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134915</guid>
-      <description>Inefficient Algorithmic Complexity vulnerability in leandrocp mdex allows an attacker who controls Markdown passed to MDEx.stream/2 to exhaust CPU via unmatched HTML closing tags. MDEx.stream/2 tracks open HTML tags with MDEx.FragmentParser.continue_…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 30 Nov 2026 18:43:11 GMT</pubDate>
     </item>
   </channel>
 </rss>

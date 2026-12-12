@@ -11,7 +11,15 @@
       <title>Zephyr Project — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Fri, 11 Dec 2026 11:05:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:02:46 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-110175 · 5.3 MEDIUM — Bluetooth host TX processor self-deadlock and assert when an HCI send fails</title>
+      <link>https://vulnogram.org/CVE-2026-110175</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-110175</guid>
+      <description>When send_buf() fails in the Bluetooth host&apos;s bt_conn_tx_processor() (subsys/bluetooth/host/conn.c), the TX processor calls bt_conn_disconnect() inline. For a connected link this calls bt_hci_cmd_send_sync() for HCI Disconnect, which queues the comma…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 11 Dec 2026 14:11:54 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-110174 · 3.3 LOW — Uninitialized kernel stack disclosure in hwinfo reset-cause syscalls</title>
       <link>https://vulnogram.org/CVE-2026-110174</link>
@@ -403,14 +411,6 @@
       <description>The mount-time recovery scan of the Zephyr Memory Storage (ZMS) key-value store, zms_recover_last_ate() in subsys/kvss/zms/zms.c (subsys/fs/zms/zms.c in older releases), computes the end of the sector&apos;s data area incorrectly. Every valid allocation t…</description>
       <category>Medium</category>
       <pubDate>Mon, 23 Nov 2026 18:02:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-102949 · 6.4 MEDIUM — Stale completion after I2C timeout causes use-after-return of transfer buffer in Intel SEDI I2C driver</title>
-      <link>https://vulnogram.org/CVE-2026-102949</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-102949</guid>
-      <description>The Intel SEDI I2C controller driver (drivers/i2c/i2c_sedi.c, used on Intel ISH platforms) waits for each asynchronous transfer with k_sem_take() on a per-controller completion semaphore and a 1 s timeout. When the wait times out, i2c_sedi_api_full_i…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 18:02:45 GMT</pubDate>
     </item>
   </channel>
 </rss>

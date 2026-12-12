@@ -11,7 +11,47 @@
       <title>OpenJS Foundation — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Fri, 11 Dec 2026 11:05:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:02:46 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-147708 · 5.3 MEDIUM — fastify vulnerable to header validation bypass via header schemas with a registered $id</title>
+      <link>https://vulnogram.org/CVE-2026-147708</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147708</guid>
+      <description>fastify is a fast and low overhead web framework for Node.js. In versions through 5.12.8, when a route&apos;s headers schema is a schema object registered with addSchema and carrying a root $id, fastify compiles the registered schema instead of its case-n…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 11 Dec 2026 12:23:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147697 · 5.9 MEDIUM — fastify vulnerable to Denial of Service via uncaught exceptions on handlerTimeout with pending hooks</title>
+      <link>https://vulnogram.org/CVE-2026-147697</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147697</guid>
+      <description>fastify is a fast and low overhead web framework for Node.js. In versions 5.8.0 through 5.12.8, when fastify is configured with a nonzero handlerTimeout, a request whose lifecycle is still running when the timeout fires can crash the server: if an on…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 11 Dec 2026 12:18:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-135218 · 7.5 HIGH — fastify vulnerable to Denial of Service via memory amplification from tiny request body chunks</title>
+      <link>https://vulnogram.org/CVE-2026-135218</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135218</guid>
+      <description>fastify is a fast and low overhead web framework for Node.js. In versions 5.0.0 through 5.12.8, fastify keeps every received request body chunk in memory until the body is complete, while bodyLimit only counts bytes and not chunks, so a client that s…</description>
+      <category>High</category>
+      <pubDate>Fri, 11 Dec 2026 12:16:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-133326 · 7.5 HIGH — fastify vulnerable to authentication bypass via an early client disconnect during an async hook</title>
+      <link>https://vulnogram.org/CVE-2026-133326</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133326</guid>
+      <description>fastify is a fast and low overhead web framework for Node.js. In versions 5.0.0 through 5.12.8, when an async hook rejects a request by sending a response, such as an authentication hook returning a 401, and a later async hook that performs I/O still…</description>
+      <category>High</category>
+      <pubDate>Fri, 11 Dec 2026 12:13:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147723 · 6.8 MEDIUM — @fastify/session vulnerable to session cookie exposure via a missing Secure attribute with secure &apos;auto&apos;</title>
+      <link>https://vulnogram.org/CVE-2026-147723</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147723</guid>
+      <description>@fastify/session is a session plugin for the Fastify web framework. In versions through 11.2.1, when the session cookie is configured with secure set to &apos;auto&apos;, a session first created over plain HTTP stores the cookie attributes resolved for that re…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 11 Dec 2026 12:04:28 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-144283 · 5.9 MEDIUM — Node.js is vulnerable to an authorization bypass via HTTPS and HTTP/2 requests dispatched after socket.destroy() in a &apos;secureConnection&apos; listener</title>
       <link>https://vulnogram.org/CVE-2026-144283</link>
@@ -371,46 +411,6 @@
       <description>@fastify/swagger-ui is the plugin that serves Swagger UI documentation for Fastify applications. In versions 2.1.0 through 6.1.4, the authentication hooks that applications register to protect the documentation are applied to every route the plugin a…</description>
       <category>Low</category>
       <pubDate>Sat, 21 Nov 2026 16:50:48 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133250 · 9.1 CRITICAL — @fastify/middie vulnerable to path-scoped middleware bypass via request path matching mismatches</title>
-      <link>https://vulnogram.org/CVE-2026-133250</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133250</guid>
-      <description>@fastify/middie is the middleware engine for the Fastify web framework. In versions up to and including 9.3.7, middie matches path-scoped middleware against its own reading of the request path, which can differ from the path Fastify&apos;s router uses to…</description>
-      <category>Critical</category>
-      <pubDate>Sat, 21 Nov 2026 16:46:44 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133212 · 9 CRITICAL — @fastify/reply-from vulnerable to request smuggling via an unsatisfied forwarded Content-Length</title>
-      <link>https://vulnogram.org/CVE-2026-133212</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133212</guid>
-      <description>@fastify/reply-from is a Fastify plugin that forwards an incoming HTTP request to an upstream server. In versions before 12.9.1, when the plugin forwards a request whose body is not written to the upstream connection, such as a GET, HEAD, or TRACE re…</description>
-      <category>Critical</category>
-      <pubDate>Fri, 20 Nov 2026 17:42:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129500 · 7.5 HIGH — @fastify/http-proxy vulnerable to Denial of Service via unhandled error on the WebSocket upgrade socket</title>
-      <link>https://vulnogram.org/CVE-2026-129500</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129500</guid>
-      <description>@fastify/http-proxy is a Fastify plugin that proxies HTTP and WebSocket traffic to an upstream server. In versions from 9.0.0 up to but not including 11.6.10, when the plugin is registered with websocket support enabled, it takes every upgraded socke…</description>
-      <category>High</category>
-      <pubDate>Thu, 19 Nov 2026 18:23:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129502 · 7.5 HIGH — @fastify/http-proxy vulnerable to Denial of Service via a URL fragment in a WebSocket upgrade</title>
-      <link>https://vulnogram.org/CVE-2026-129502</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129502</guid>
-      <description>@fastify/http-proxy is a Fastify plugin that proxies HTTP and WebSocket traffic to an upstream server. In versions from 9.4.0 up to but not including 11.6.10, when the plugin is registered with websocket support enabled, a WebSocket upgrade request w…</description>
-      <category>High</category>
-      <pubDate>Thu, 19 Nov 2026 18:20:55 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-127060 · 6.5 MEDIUM — @fastify/http-proxy vulnerable to prefix escape via semicolon path-parameter dot-segments</title>
-      <link>https://vulnogram.org/CVE-2026-127060</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-127060</guid>
-      <description>@fastify/http-proxy is a Fastify plugin that proxies HTTP and WebSocket traffic to an upstream server. In versions before 11.6.10, it rejects destinations containing parent-directory path segments by an exact string match, so a segment that carries a…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 19 Nov 2026 18:18:57 GMT</pubDate>
     </item>
   </channel>
 </rss>
