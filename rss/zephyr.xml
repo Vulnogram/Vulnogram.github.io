@@ -11,7 +11,47 @@
       <title>Zephyr Project — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Sat, 12 Dec 2026 19:20:30 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:40:03 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-111176 · 8.1 HIGH — Attacker-controlled pointer write in PTP management TLV forwarding (tlv_mgmt_pre_send)</title>
+      <link>https://vulnogram.org/CVE-2026-111176</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-111176</guid>
+      <description>The PTP stack&apos;s tlv_mgmt_pre_send() in subsys/net/lib/ptp/tlv.c recovers the TLV container for a CLOCK_DESCRIPTION management TLV with CONTAINER_OF() applied to the TLV pointer itself rather than to the container&apos;s tlv member. The computed container-…</description>
+      <category>High</category>
+      <pubDate>Sun, 13 Dec 2026 04:59:26 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-112925 · 3.7 LOW — Type confusion in PTP CLOCK_DESCRIPTION management TLV parsing corrupts the received message and dereferences a corrupted pointer</title>
+      <link>https://vulnogram.org/CVE-2026-112925</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-112925</guid>
+      <description>The PTP stack&apos;s management TLV parser, tlv_mgmt_post_recv() in subsys/net/lib/ptp/tlv.c, finds the struct ptp_tlv_container for a received PTP_MGMT_CLOCK_DESCRIPTION TLV by applying CONTAINER_OF() to the TLV pointer itself. That pointer points into t…</description>
+      <category>Low</category>
+      <pubDate>Sun, 13 Dec 2026 04:59:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-110731 · 5.5 MEDIUM — Type confusion in I2C target register/unregister syscalls allows user-mode kernel crash</title>
+      <link>https://vulnogram.org/CVE-2026-110731</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-110731</guid>
+      <description>The system-call verifiers z_vrfy_i2c_target_driver_register() and z_vrfy_i2c_target_driver_unregister() in drivers/i2c/i2c_handlers.c validated the device argument as K_OBJ_DRIVER_I2C, which is the kernel-object type of I2C controller devices. The im…</description>
+      <category>Medium</category>
+      <pubDate>Sun, 13 Dec 2026 04:59:23 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-108512 · 4.8 MEDIUM — Out-of-bounds write in Quectel BG9x modem driver ICCID response handling</title>
+      <link>https://vulnogram.org/CVE-2026-108512</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-108512</guid>
+      <description>The Quectel BG9x offloaded modem driver strips the +QCCID: prefix from the modem&apos;s ICCID response in on_cmd_atcmdinfo_iccid() (drivers/modem/vendor_standalone/quectel/bg9x/quectel-bg9x.c) using memmove(). The length passed to memmove() was the length…</description>
+      <category>Medium</category>
+      <pubDate>Sun, 13 Dec 2026 04:59:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-102958 · 5.5 MEDIUM — NULL pointer dereference in I3C CCC handling reachable from user mode via the i3c_do_ccc() syscall</title>
+      <link>https://vulnogram.org/CVE-2026-102958</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-102958</guid>
+      <description>i3c_do_ccc() is a system call. Its verification handler, z_vrfy_i3c_do_ccc() in drivers/i3c/i3c_handlers.c, range-checks the Common Command Code data buffer payload-&gt;ccc.data and the target array payload-&gt;targets.payloads only when they are non-NULL,…</description>
+      <category>Medium</category>
+      <pubDate>Sun, 13 Dec 2026 04:59:19 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-110175 · 5.3 MEDIUM — Bluetooth host TX processor self-deadlock and assert when an HCI send fails</title>
       <link>https://vulnogram.org/CVE-2026-110175</link>
@@ -371,46 +411,6 @@
       <description>The OpenThread PSA crypto platform backend in modules/openthread/platform/crypto_psa.c only supported PSA key references. otPlatCryptoAesSetKey() copied aKey-&gt;mKeyRef into the AES context unconditionally. On an OpenThread Radio Co-Processor (RCP) bui…</description>
       <category>Low</category>
       <pubDate>Mon, 23 Nov 2026 18:02:55 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-102954 · 6.8 MEDIUM — Out-of-bounds write from peripheral-supplied block count in STM32 SMBus driver</title>
-      <link>https://vulnogram.org/CVE-2026-102954</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-102954</guid>
-      <description>The STM32 SMBus driver (drivers/smbus/smbus_stm32.c) implements smbus_block_read() and smbus_block_pcall() by issuing a single i2c_transfer() in which the byte-count byte returned by the peripheral is read directly into the len field of the following…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 18:02:53 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-102953 · 6 MEDIUM — Use-after-free of control transfer buffer on timeout in USB host usbh_req_setup</title>
-      <link>https://vulnogram.org/CVE-2026-102953</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-102953</guid>
-      <description>usbh_req_setup() in subsys/usb/host/usbh_ch9.c returns -ETIMEDOUT as soon as a control request times out, even though the transfer is still in flight. usbh_xfer_dequeue() only requests cancellation, and the host controller driver keeps the transfer a…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 18:02:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-102952 · 4.8 MEDIUM — TFTP client accepts a transfer from any source, allowing hijack of TFTP get/put</title>
-      <link>https://vulnogram.org/CVE-2026-102952</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-102952</guid>
-      <description>The Zephyr TFTP client in subsys/net/lib/tftp/tftp_client.c does not check where the reply to its request comes from. After sending a read or write request to the configured server, send_request() accepts the first UDP datagram that arrives on the cl…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 18:02:50 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-102951 · 6.6 MEDIUM — Agilex5 System Manager registers mapped read/write for user mode threads</title>
-      <link>https://vulnogram.org/CVE-2026-102951</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-102951</guid>
-      <description>The Intel SoC FPGA Agilex5 SoC&apos;s static MMU region table in soc/intel/intel_socfpga/agilex5/mmu_regions.c mapped the System Manager peripheral (sysmgr) with MT_P_RW_U_RW. That sets the EL0 access-permission bit in the page-table descriptor, so user m…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 18:02:48 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-102950 · 5.9 MEDIUM — ZMS mount recovery treats stored value data as allocation table entries, allowing forged entries and storage corruption</title>
-      <link>https://vulnogram.org/CVE-2026-102950</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-102950</guid>
-      <description>The mount-time recovery scan of the Zephyr Memory Storage (ZMS) key-value store, zms_recover_last_ate() in subsys/kvss/zms/zms.c (subsys/fs/zms/zms.c in older releases), computes the end of the sector&apos;s data area incorrectly. Every valid allocation t…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 23 Nov 2026 18:02:46 GMT</pubDate>
     </item>
   </channel>
 </rss>
