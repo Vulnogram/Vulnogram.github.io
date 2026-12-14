@@ -11,7 +11,316 @@
       <title>Apache Software Foundation — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Mon, 14 Dec 2026 00:34:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:16:30 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-144932 · 6.1 MEDIUM 🌩️ — Apache OFBiz: Reflected Cross-site Scripting in Order Search via the hideFields Parameter</title>
+      <link>https://vulnogram.org/CVE-2026-144932</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144932</guid>
+      <description>Improper Neutralization of Input During Web Page Generation (&apos;Cross-site Scripting&apos;) in the order search screen of the Order Manager in Apache OFBiz 24.09 before 24.09.08 on all platforms allows a remote attacker to execute arbitrary JavaScript in th…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Mon, 14 Dec 2026 13:07:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-111983 — Apache JSPWIKI: Blog RSS may disclose ACL-protected entries</title>
+      <link>https://vulnogram.org/CVE-2026-111983</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-111983</guid>
+      <description>Access Control List bypass in Default RSS Generator in Apache JSPWIKI 2.12.5 and earlier and 3.0.0 on all platforms allows access to information that may bypass page level access control lists via the RSS and ATOM feeds (if enabled). Users are recomm…</description>
+      <pubDate>Mon, 14 Dec 2026 12:56:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144929 — Apache OFBiz: Missing Authorization in Web Analytics Configuration Enables Stored Cross-site Scripting</title>
+      <link>https://vulnogram.org/CVE-2026-144929</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144929</guid>
+      <description>Missing Authorization in the web analytics configuration services in Apache OFBiz 24.09 before 24.09.08 on all platforms allows a remote authenticated back-office user with only view access to the Content application to store JavaScript that runs in…</description>
+      <pubDate>Mon, 14 Dec 2026 12:55:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146860 — Apache Airflow: Connections test endpoint reuses stored credentials with a caller-supplied extra or schema</title>
+      <link>https://vulnogram.org/CVE-2026-146860</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146860</guid>
+      <description>When connection testing is enabled ([core] test_connection, disabled by default), a user allowed to test Connections but not to read their stored secrets could call POST /api/v2/connections/test for an existing Connection with a modified extra, or wi…</description>
+      <pubDate>Mon, 14 Dec 2026 12:54:37 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146862 — Apache Airflow: Execution API: deferred-task trigger kwargs stored unencrypted in the metadata database</title>
+      <link>https://vulnogram.org/CVE-2026-146862</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146862</guid>
+      <description>Since Airflow 3.0, the trigger kwargs of deferred tasks were written to the metadata database in plaintext instead of being Fernet-encrypted as documented. Anyone who could read the metadata database without holding the Fernet key, such as a read-onl…</description>
+      <pubDate>Mon, 14 Dec 2026 12:54:10 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-140279 — Apache Airflow: Logout: revoked API token accepted again when revocation cleanup runs inside the expiry leeway</title>
+      <link>https://vulnogram.org/CVE-2026-140279</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140279</guid>
+      <description>In Apache Airflow, when the periodic revoked-token cleanup ran within `[api_auth] jwt_leeway` (default 10 seconds) of a logged-out token&apos;s expiry, the API accepted that token again. Anyone holding a copy of a user&apos;s token after logout could use it to…</description>
+      <pubDate>Mon, 14 Dec 2026 12:53:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-140278 — Apache Airflow: Logout revokes only one of several same-named _token cookies</title>
+      <link>https://vulnogram.org/CVE-2026-140278</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140278</guid>
+      <description>In Apache Airflow, logout revoked only one of several same-named `_token` cookies set at different paths (for example after a deployment moved from / to a subpath). An attacker who already held the other token kept API access after the user logged ou…</description>
+      <pubDate>Mon, 14 Dec 2026 12:53:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-140277 — Apache Airflow: HITL detail API returns task instances without Task Instance read</title>
+      <link>https://vulnogram.org/CVE-2026-140277</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140277</guid>
+      <description>In Apache Airflow, the Human-in-the-loop (HITL) detail API endpoints checked only the HITL detail permission and not Task Instance read, so an authenticated user allowed to read HITL details for a Dag could obtain details of task instances they were…</description>
+      <pubDate>Mon, 14 Dec 2026 12:52:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146861 — Apache Airflow: DagWarnings API leaks code from co-located Dags the user cannot read</title>
+      <link>https://vulnogram.org/CVE-2026-146861</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146861</guid>
+      <description>When several Dags are defined in one Dag file, the &quot;runtime varying value&quot; Dag warning quotes the source of every flagged call in that file and is stored on every Dag the file produces. GET /api/v2/dagWarnings returned that text to any user who could…</description>
+      <pubDate>Mon, 14 Dec 2026 12:52:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-129508 — Apache Airflow: API: GET /backfills authorizes on the body dag_id but lists backfills for the query dag_id</title>
+      <link>https://vulnogram.org/CVE-2026-129508</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129508</guid>
+      <description>In Apache Airflow, the list backfills API endpoint checked permissions against the Dag named in the request body but returned the backfills of the Dag named in the query string. An authenticated user who could read the runs of any one Dag could read…</description>
+      <pubDate>Mon, 14 Dec 2026 12:51:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-101030 — Apache Airflow: Incomplete redaction allowlist exposes provider-declared Connection extras via the connections API</title>
+      <link>https://vulnogram.org/CVE-2026-101030</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-101030</guid>
+      <description>The Apache Airflow connections API masked secrets in Connection `extra` fields by matching field names against a fixed list, which did not cover several credential fields that providers declare as secrets (for example `kube_config`, `keytab`, `certif…</description>
+      <pubDate>Mon, 14 Dec 2026 12:46:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-136121 · 5.4 MEDIUM — Apache Velocity Engine: SecureUberspector lets templates read system properties</title>
+      <link>https://vulnogram.org/CVE-2026-136121</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136121</guid>
+      <description>Incomplete list of disallowed inputs in the SecureUberspector of Apache Velocity Engine 1.5 through 2.4.1 allows a template author to read JVM system properties via Integer.getInteger(), Long.getLong() and Boolean.getBoolean(). Applications that let…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 14 Dec 2026 12:45:19 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-129460 — Apache StreamPipes: Missing privilege check allows deletion of shared pipeline element templates</title>
+      <link>https://vulnogram.org/CVE-2026-129460</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129460</guid>
+      <description>Missing Authorization in Apache StreamPipes allows authenticated users without pipeline-write or adapter-write privileges to delete shared pipeline element templates by identifier. Templates are intentionally shared resources, but their deletion lack…</description>
+      <pubDate>Mon, 14 Dec 2026 12:44:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-129459 — Apache StreamPipes: Missing authorization exposes data-lake pipeline metadata</title>
+      <link>https://vulnogram.org/CVE-2026-129459</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129459</guid>
+      <description>Missing Authorization in Apache StreamPipes allows an authenticated user to retrieve pipeline metadata associated with a data-lake measurement without the intended resource permissions. A legacy single-item endpoint searches pipeline metadata across…</description>
+      <pubDate>Mon, 14 Dec 2026 12:43:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-59699 — Apache StreamPipes: Missing authorization checks allow low-privilege REST access</title>
+      <link>https://vulnogram.org/CVE-2026-59699</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-59699</guid>
+      <description>Apache StreamPipes hardens method-level authorization checks on several REST resources. These allowed an authenticated low-privilege user to access operations, including function registry, mail, and shared template endpoints, that should require stro…</description>
+      <pubDate>Mon, 14 Dec 2026 12:36:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-63049 — Apache StreamPipes: Missing object-level authorization for Data Lake measurement writes</title>
+      <link>https://vulnogram.org/CVE-2026-63049</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-63049</guid>
+      <description>Missing object-level authorization vulnerability in Apache StreamPipes Data Lake measurement writes allows an authenticated user with dataset write privileges to write data into measurements they do not have access to. This issue affects Apache Strea…</description>
+      <pubDate>Mon, 14 Dec 2026 12:36:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-101297 — Apache StreamPipes: Privilege escalation via role and privilege management endpoints</title>
+      <link>https://vulnogram.org/CVE-2026-101297</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-101297</guid>
+      <description>Missing Authorization vulnerability in Apache StreamPipes. The REST endpoints for managing roles and privileges did not enforce the intended administrator-only authorization check. This issue affects Apache StreamPipes: from 0.97.0 before 0.99.0. Use…</description>
+      <pubDate>Mon, 14 Dec 2026 12:36:05 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-102482 — Apache StreamPipes: OAuth login does not check for conflicts with existing accounts</title>
+      <link>https://vulnogram.org/CVE-2026-102482</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-102482</guid>
+      <description>When OAuth login is enabled, accounts provisioned from identity provider claims were not checked for conflicts with existing accounts. A user of the configured identity provider could be authenticated as an existing account. This issue affects Apache…</description>
+      <pubDate>Mon, 14 Dec 2026 12:35:44 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-103240 — Apache StreamPipes: Missing pipeline privilege check in compact adapter creation</title>
+      <link>https://vulnogram.org/CVE-2026-103240</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-103240</guid>
+      <description>Missing Authorization vulnerability in the compact adapter API of Apache StreamPipes. An authenticated user with the privilege to create adapters, but without the privilege to manage pipelines, can create and start a pipeline by requesting that the a…</description>
+      <pubDate>Mon, 14 Dec 2026 12:35:33 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-103874 — Apache StreamPipes: Missing Authorization vulnerability in the pipeline element REST API</title>
+      <link>https://vulnogram.org/CVE-2026-103874</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-103874</guid>
+      <description>Missing Authorization vulnerability in the pipeline element REST API of Apache StreamPipes. An authenticated user with the general privilege to read or write pipeline elements, but without permission on a specific data stream, data processor or data…</description>
+      <pubDate>Mon, 14 Dec 2026 12:35:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-104987 — Apache StreamPipes: Improper neutralization of column and filter identifiers in data explorer queries</title>
+      <link>https://vulnogram.org/CVE-2026-104987</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-104987</guid>
+      <description>Improper Neutralization of Special Elements in Data Query Logic vulnerability in Apache StreamPipes. This issue affects Apache StreamPipes: from 0.90.0 before 0.99.0. Users are recommended to upgrade to version 0.99.0, which fixes the issue.</description>
+      <pubDate>Mon, 14 Dec 2026 12:35:05 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-105940 — Apache StreamPipes: Deserialization of untrusted data in the OAuth login cookie</title>
+      <link>https://vulnogram.org/CVE-2026-105940</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-105940</guid>
+      <description>Deserialization of untrusted data vulnerability in Apache StreamPipes. With OAuth login enabled, unauthenticated attackers can trigger Java deserialization of a crafted cookie, leading to denial of service and server-side request forgery. This issue…</description>
+      <pubDate>Mon, 14 Dec 2026 12:33:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-53443 — Apache StreamPipes: Non-admin users can trigger system reset</title>
+      <link>https://vulnogram.org/CVE-2026-53443</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-53443</guid>
+      <description>Non-admin users can trigger system reset via the API. This issue affects Apache StreamPipes: from 0.69.0 through 0.98.0. Users are recommended to upgrade to version 0.99.0, which fixes the issue.</description>
+      <pubDate>Mon, 14 Dec 2026 12:33:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-129458 — Apache StreamPipes: Incorrect authorization allows modification of another user&apos;s adapter</title>
+      <link>https://vulnogram.org/CVE-2026-129458</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129458</guid>
+      <description>Incorrect Authorization in Apache StreamPipes allows an authenticated user with adapter-write privileges to modify another user&apos;s adapter. The update endpoint checks access using a stream identifier supplied in the request, while updating the adapter…</description>
+      <pubDate>Mon, 14 Dec 2026 12:32:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-46742 — Apache StreamPipes: Data Explorer: InfluxQL Injection via Unsanitized Input</title>
+      <link>https://vulnogram.org/CVE-2026-46742</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-46742</guid>
+      <description>Improper Neutralization of Special Elements in Data Query Logic vulnerability. Authenticated users could exploit a query injection issue in the Apache StreamPipes data explorer, where untrusted REST query parameters were insufficiently neutralized be…</description>
+      <pubDate>Mon, 14 Dec 2026 12:32:34 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146495 — Apache CXF: Code injection in wsdl2java-generated source via unescaped WSDL values</title>
+      <link>https://vulnogram.org/CVE-2026-146495</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146495</guid>
+      <description>Apache CXF&apos;s wsdl2java tool (and the cxf-codegen-plugin Maven plugin) did not escape several values taken from the input WSDL before writing them into Java string literals and annotation values in the generated source. A WSDL author could include a d…</description>
+      <pubDate>Mon, 14 Dec 2026 12:31:52 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145155 — Apache CXF: Subject certificate constraints not applied to SAML tokens processed by SamlTokenInterceptor</title>
+      <link>https://vulnogram.org/CVE-2026-145155</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145155</guid>
+      <description>When a SOAP endpoint is secured with a WS-SecurityPolicy SamlToken policy without a security binding, and the request is processed in the default (DOM, non-streaming) mode, the SamlTokenInterceptor validates the signature of the SAML assertion withou…</description>
+      <pubDate>Mon, 14 Dec 2026 12:31:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145151 — Apache CXF: OAuth2 identity confusion in the encrypting data providers due to unescaped token serialization</title>
+      <link>https://vulnogram.org/CVE-2026-145151</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145151</guid>
+      <description>In Apache CXF, the OAuth2 DefaultEncryptingOAuthDataProvider and DefaultEncryptingCodeDataProvider, and JoseSessionTokenProvider, serialize token, authorization code and session state using separator characters without escaping the values. A user who…</description>
+      <pubDate>Mon, 14 Dec 2026 12:31:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141273 — Apache CXF: SAML token restrictions not enforced for SamlToken policies without a security binding</title>
+      <link>https://vulnogram.org/CVE-2026-141273</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141273</guid>
+      <description>When a SOAP endpoint’s WS-SecurityPolicy contains a SamlToken assertion but no Transport, Symmetric or Asymmetric binding, Apache CXF validates the SAML assertion without applying the configured audience restriction checks, the SAML OneTimeUse replay…</description>
+      <pubDate>Mon, 14 Dec 2026 12:31:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-118950 — Apache CXF: JSONP callback parameter allows injection of attacker-controlled script</title>
+      <link>https://vulnogram.org/CVE-2026-118950</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-118950</guid>
+      <description>The JSONP support in Apache CXF&apos;s JAX-RS providers (JsonpInInterceptor, JsonpPreStreamInterceptor and JsonpJaxrsWriterInterceptor) does not validate the callback name taken from the &quot;_jsonp&quot; query parameter. The value is written verbatim at the start…</description>
+      <pubDate>Mon, 14 Dec 2026 12:27:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-130642 — Apache CXF: Denial of service via oversized sequence length in the CORBA binding</title>
+      <link>https://vulnogram.org/CVE-2026-130642</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-130642</guid>
+      <description>The CORBA binding read the length of a CORBA sequence from the incoming message and allocated memory for it before reading any of the data, without checking it against the sequence’s declared bound. An unauthenticated attacker could send a small requ…</description>
+      <pubDate>Mon, 14 Dec 2026 12:20:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-130013 — Apache CXF: Denial of service via oversized SOAP-encoded array in the Aegis databinding</title>
+      <link>https://vulnogram.org/CVE-2026-130013</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-130013</guid>
+      <description>In Apache CXF, the Aegis databinding created SOAP-encoded arrays at the size declared in the message’s arrayType attribute, regardless of how many elements the message actually contained. An unauthenticated attacker could send a small request declari…</description>
+      <pubDate>Mon, 14 Dec 2026 12:20:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-126696 — Apache CXF: Denial of service via long MIME boundary in multipart messages</title>
+      <link>https://vulnogram.org/CVE-2026-126696</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-126696</guid>
+      <description>When Apache CXF reads a multipart message, such as a SOAP message with attachments or an MTOM message, it searches the body for the MIME boundary named in the message. The time this search takes grows with the length of the boundary multiplied by the…</description>
+      <pubDate>Mon, 14 Dec 2026 12:19:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-123795 — Apache CXF: ClaimsAuthorizingInterceptor may skip @Claim requirements</title>
+      <link>https://vulnogram.org/CVE-2026-123795</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-123795</guid>
+      <description>In Apache CXF, ClaimsAuthorizingInterceptor stored @Claim rules by method name only, and recorded an empty rule for every method without a @Claim annotation. As a result, an unannotated overload could remove the claim requirements of an annotated met…</description>
+      <pubDate>Mon, 14 Dec 2026 12:19:25 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-129457 — Apache StreamPipes: Missing object-level authorization exposes pipeline status messages</title>
+      <link>https://vulnogram.org/CVE-2026-129457</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129457</guid>
+      <description>Incorrect Authorization in Apache StreamPipes allows an authenticated user with pipeline-read privileges to retrieve recent status messages for a pipeline they are not permitted to access, if its identifier is known. The status endpoint checks the ge…</description>
+      <pubDate>Mon, 14 Dec 2026 12:17:51 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-135912 · 9.8 CRITICAL 🌩️ — Apache CXF: JMS StreamMessage deserialization bypasses the allowObjectMessages restriction</title>
+      <link>https://vulnogram.org/CVE-2026-135912</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135912</guid>
+      <description>Apache CXF’s JMS transport refuses inbound ObjectMessages unless allowObjectMessages is enabled, but it always read inbound StreamMessages with StreamMessage.readObject(). With JMS providers whose StreamMessage implementation can decode serialized Ja…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
+      <pubDate>Mon, 14 Dec 2026 11:32:52 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-123794 — Apache CXF: OAuthScopesFilter can apply the wrong @Scopes rule to overloaded or overridden methods</title>
+      <link>https://vulnogram.org/CVE-2026-123794</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-123794</guid>
+      <description>In Apache CXF, OAuthScopesFilter stored @Scopes rules by method name only, so overloaded or overridden JAX-RS resource methods could share one rule. As a result, a method requiring a privileged scope could be invoked with a token holding only a weake…</description>
+      <pubDate>Mon, 14 Dec 2026 11:31:57 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-149058 · 6.3 MEDIUM 🌩️ — Apache Tika: Crafted file can make Tesseract OCR read other image files on the host</title>
+      <link>https://vulnogram.org/CVE-2026-149058</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-149058</guid>
+      <description>External Control of File Name or Path in the Tesseract OCR parser in Apache Tika 1.7 through 3.3.3 and 4.0.0-alpha-1 through 4.2.0 on all platforms allows an attacker who can supply a file to obtain the recognized text of other image files readable b…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Mon, 14 Dec 2026 11:23:09 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-149053 · 6.9 MEDIUM 🌩️ — Apache Tika: tika-server chunked uploads exceed maxRequestSizeBytes on disk</title>
+      <link>https://vulnogram.org/CVE-2026-149053</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-149053</guid>
+      <description>Allocation of Resources Without Limits or Throttling in tika-server in Apache Tika 4.0.0 through 4.1.0 on all platforms allows a client to consume temporary disk space beyond the configured maxRequestSizeBytes limit via a request body sent with chunk…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Mon, 14 Dec 2026 11:21:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-149050 · 6.9 MEDIUM 🌩️ — Apache Tika: Package-depth and expansion-ratio limits not enforced in RecursiveParserWrapper</title>
+      <link>https://vulnogram.org/CVE-2026-149050</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-149050</guid>
+      <description>Allocation of Resources Without Limits or Throttling in RecursiveParserWrapper in Apache Tika 3.0.0-BETA2 through 3.3.3 and 4.0.0-alpha-1 through 4.1.0 on all platforms allows an attacker who can supply a file to exceed the documented limits on neste…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Mon, 14 Dec 2026 11:20:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-149049 · 6.3 MEDIUM 🌩️ — Apache Tika: tika-server validates client certificates against the JVM default trust store when none is configured</title>
+      <link>https://vulnogram.org/CVE-2026-149049</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-149049</guid>
+      <description>Improper Certificate Validation in tika-server in Apache Tika 4.0.0-alpha-1 and 4.0.0-beta-1 on all platforms allows a client holding a certificate issued by any public certificate authority to authenticate to the server via a configuration in which…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Mon, 14 Dec 2026 11:18:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-148997 · 8.3 HIGH 🌩️ — Apache Tika: tika-grpc does not enforce client-certificate requirement when trust collection is missing</title>
+      <link>https://vulnogram.org/CVE-2026-148997</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-148997</guid>
+      <description>Missing Authentication for Critical Function in tika-grpc in Apache Tika 3.0.0-BETA2 through 3.3.2, 4.0.0-alpha-1 and 4.0.0-beta-1 on all platforms allows a client with network access to call the gRPC service without a client certificate via a server…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Mon, 14 Dec 2026 11:17:31 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-149051 — Apache Airflow Amazon provider: AwsToAwsBaseOperator renders dest_aws_conn_id twice, evaluating Dag run conf as Jinja</title>
       <link>https://vulnogram.org/CVE-2026-149051</link>
@@ -71,348 +380,6 @@
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-130902</guid>
       <description>Race condition enabling link following in htcacheclean in Apache HTTP Server 2.4.71 and earlier on Unix platforms allows a local user with write access to the cache directory to delete files outside the cache directory if the htcacheclean process is…</description>
       <pubDate>Thu, 10 Dec 2026 12:50:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-58577 — Apache HTTP Server: mod_http2 Use-After-Free in nghttp2 user_data</title>
-      <link>https://vulnogram.org/CVE-2026-58577</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-58577</guid>
-      <description>Incomplete cleanup in mod_http2 in Apache HTTP Server 2.4.58 through 2.4.71 leaves a stale reference to an HTTP/2 stream reset by the client before request processing starts. This issue affects Apache HTTP Server: from 2.4.58 through 2.4.71. GitHub r…</description>
-      <pubDate>Thu, 10 Dec 2026 12:49:55 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-137884 · 5.9 MEDIUM 🌩️ — Apache HTTP Server: mod_http2 mmap() use-after-free</title>
-      <link>https://vulnogram.org/CVE-2026-137884</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-137884</guid>
-      <description>Use after free (race condition on shared apr_mmap_t state) in mod_http2 in Apache HTTP Server 2.4.55 through 2.4.71 on all platforms allows an unauthenticated client to cause a denial of service (child process crash) via crafted HTTP/2 requests for c…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 10 Dec 2026 12:49:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136280 · 3.7 LOW 🌩️ — Apache HTTP Server: event MPM defer_linger_chain UAF</title>
-      <link>https://vulnogram.org/CVE-2026-136280</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136280</guid>
-      <description>Race condition in the event MPM of Apache Software Foundation Apache HTTP Server 2.4.28 through 2.4.71 allows an unauthenticated remote client to trigger a use after free and crash a child process via sustained keep-alive connections that are closed…</description>
-      <category>Low</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 10 Dec 2026 12:49:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-128881 · 3.7 LOW 🌩️ — Apache HTTP Server: mod_authn_socache race conditions</title>
-      <link>https://vulnogram.org/CVE-2026-128881</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-128881</guid>
-      <description>A race condition in the socache retrieval path of mod_authn_socache in Apache HTTP Server 2.4.x through 2.4.71 on all platforms allows an unauthenticated client to crash worker processes, and probabilistically bypass Basic/Digest authentication to pr…</description>
-      <category>Low</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 10 Dec 2026 12:49:37 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-106165 · 5.9 MEDIUM 🌩️ — Apache HTTP Server: mod_ssl HTTP/2 per-location authentication bypass</title>
-      <link>https://vulnogram.org/CVE-2026-106165</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-106165</guid>
-      <description>Race condition in mod_ssl in Apache HTTP Server 2.4.23 through 2.4.71 allows an unauthenticated client to bypass a per-directory or per-location SSLVerifyClient require setting, or cause a denial of service, via concurrent HTTP/2 requests on a single…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 10 Dec 2026 12:49:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-141404 · 7.5 HIGH 🌩️ — Apache HTTP Server: mod_http2 assertion in stream setup</title>
-      <link>https://vulnogram.org/CVE-2026-141404</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141404</guid>
-      <description>Reachable assertion in mod_http2 in Apache HTTP Server 2.4.55 through 2.4.71 allows an unauthenticated client to cause a denial of service (child process abort, dropping concurrent connections) via a crafted HTTP/2 connection that sends DATA for a st…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 10 Dec 2026 12:48:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-138782 · 7.5 HIGH 🌩️ — Apache HTTP Server: mod_http2 method pseudo-header NULL pointer dereference</title>
-      <link>https://vulnogram.org/CVE-2026-138782</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-138782</guid>
-      <description>NULL pointer dereference in mod_http2 in Apache HTTP Server 2.4.47 through 2.4.71 allows an unauthenticated client to cause a denial of service (child process crash) via an HTTP/2 request whose :method pseudo-header field exceeds LimitRequestLine and…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 10 Dec 2026 12:48:38 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-130807 · 9.8 CRITICAL 🌩️ — Apache HTTP Server: mod_ssl UAF in connection shutdown with HTTP/2</title>
-      <link>https://vulnogram.org/CVE-2026-130807</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-130807</guid>
-      <description>Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated client to crash a child process or possibly execute arbitrary code via a TLS protocol error sent on an HTTP/2…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 10 Dec 2026 12:48:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-121991 · 5.3 MEDIUM 🌩️ — Apache HTTP Server: mod_ssl: use after free affecting ssl_callback_SSLVerify with per-directory SSLVerifyClient</title>
-      <link>https://vulnogram.org/CVE-2026-121991</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-121991</guid>
-      <description>Use after free in mod_ssl in Apache HTTP Server 2.4.26 through 2.4.71 allows a remote unauthenticated attacker to crash a child process, or to have an unverified client certificate accepted for the connection and so bypass access control based on the…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 10 Dec 2026 12:48:24 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-137827 · 9.8 CRITICAL 🌩️ — Apache HTTP Server: mod_http2 RCE via host name lookups</title>
-      <link>https://vulnogram.org/CVE-2026-137827</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-137827</guid>
-      <description>Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that r…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 10 Dec 2026 12:48:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-141125 — Apache Airflow Huggingface provider: Hugging Face StreamDatasetOperator: push_to_hub publishes worker files named in an outside dataset</title>
-      <link>https://vulnogram.org/CVE-2026-141125</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141125</guid>
-      <description>In the Apache Airflow Hugging Face provider (apache-airflow-providers-huggingface), when a Dag uses StreamDatasetOperator to copy a dataset from the Hugging Face Hub, anyone who can commit to that source dataset could name local files or URLs in a me…</description>
-      <pubDate>Thu, 10 Dec 2026 11:42:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-141403 — Apache Airflow FAB provider: FAB auth manager: get_authorized_assets returns all assets to users without Assets read</title>
-      <link>https://vulnogram.org/CVE-2026-141403</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141403</guid>
-      <description>In the Apache Airflow FAB provider (apache-airflow-providers-fab), the FAB auth manager returned every asset as readable to any authenticated user, including users whose role does not grant read access to Assets. A user whose role allows reading Dags…</description>
-      <pubDate>Thu, 10 Dec 2026 11:41:20 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-141357 — Apache Airflow FAB provider: FAB auth manager: the /pluginsv2 app uses signed-cookie sessions that password reset cannot revoke</title>
-      <link>https://vulnogram.org/CVE-2026-141357</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141357</guid>
-      <description>With the Apache Airflow FAB auth manager and an Airflow 2 style plugin mounted at /pluginsv2, sessions opened at /pluginsv2 were signed-cookie sessions not stored in the session table. A password reset, logout or the session&apos;s maximum lifetime did no…</description>
-      <pubDate>Thu, 10 Dec 2026 11:40:52 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-120352 — Apache Airflow FAB provider: FAB auth manager issues API tokens without a valid password for accounts that have no local password</title>
-      <link>https://vulnogram.org/CVE-2026-120352</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120352</guid>
-      <description>In the Apache Airflow FAB provider (apache-airflow-providers-fab), the FAB auth manager&apos;s API token endpoint (POST /auth/token) fell back to checking the local password database for every configured authentication type, and its password check could b…</description>
-      <pubDate>Thu, 10 Dec 2026 11:40:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-140280 — Apache Airflow FAB provider: FAB auth manager: password change does not revoke outstanding API JWTs</title>
-      <link>https://vulnogram.org/CVE-2026-140280</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140280</guid>
-      <description>In the Apache Airflow FAB auth manager (apache-airflow-providers-fab), changing or resetting a user&apos;s password did not end the access that user already held: the API/UI JWTs already issued to them stayed valid, and once the session table grew past it…</description>
-      <pubDate>Thu, 10 Dec 2026 11:39:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-48963 · 6.5 MEDIUM — Apache Solr: Rule-Based Authorization &apos;READ&apos; permission gives unexpected access</title>
-      <link>https://vulnogram.org/CVE-2026-48963</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-48963</guid>
-      <description>Solr&apos;s RuleBasedAuthorizationPlugin associates the wrong permission with several endpoints in versions 6.0.0 through 9.10.1 (as well as 10.0.0). Because of this mis-association, in two specific cases &quot;read&quot;-permissioned users were able to access endp…</description>
-      <category>Medium</category>
-      <pubDate>Sat, 05 Dec 2026 09:18:58 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-130019 · 8.7 HIGH — Apache Polaris: Improper verification of table metadata</title>
-      <link>https://vulnogram.org/CVE-2026-130019</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-130019</guid>
-      <description>When a table is loaded or committed, Polaris read the table metadata file from the table&apos;s own storage and used the location and the write.data.path / write.metadata.path values it contained, without comparing them to the locations recorded for the t…</description>
-      <category>High</category>
-      <pubDate>Fri, 04 Dec 2026 20:59:33 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-130017 · 6.1 MEDIUM — Apache Polaris: Improper validation of file paths in cleanup operations</title>
-      <link>https://vulnogram.org/CVE-2026-130017</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-130017</guid>
-      <description>When a table is dropped with purge, and when old metadata files are deleted after a commit (write.metadata.delete-after-commit.enabled), Polaris deleted file paths that it read from files stored in the table&apos;s own storage (the table metadata file, ma…</description>
-      <category>Medium</category>
-      <pubDate>Fri, 04 Dec 2026 20:58:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-130015 · 2.3 LOW — Apache Polaris: Incorrect authorization in location overlap validation</title>
-      <link>https://vulnogram.org/CVE-2026-130015</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-130015</guid>
-      <description>An Iceberg table may keep data or metadata outside its base location through the write.data.path and write.metadata.path properties, and storage credentials vended for the table cover those paths. The overlap checks that run when a table or namespace…</description>
-      <category>Low</category>
-      <pubDate>Fri, 04 Dec 2026 20:55:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129974 · 7.7 HIGH — Apache Polaris: Incorrect authorization in table rename operation</title>
-      <link>https://vulnogram.org/CVE-2026-129974</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129974</guid>
-      <description>When a table was renamed into a different namespace, Polaris did not validate the table&apos;s stored locations against the destination namespace, as it does when a table is created: neither the catalog&apos;s allowed locations, nor the namespace boundary (unl…</description>
-      <category>High</category>
-      <pubDate>Fri, 04 Dec 2026 20:46:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129962 · 2.1 LOW — Apache Polaris: Incorrect validation in handling of catalog allowed locations</title>
-      <link>https://vulnogram.org/CVE-2026-129962</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129962</guid>
-      <description>When a catalog is created or updated, Polaris rejects allowed locations that overlap those of another catalog, comparing them as supplied. When a table location is later validated against the catalog&apos;s allowed locations, Polaris removed one trailing…</description>
-      <category>Low</category>
-      <pubDate>Fri, 04 Dec 2026 20:40:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129921 · 2.3 LOW — Apache Polaris: Incorrect authorization in location-overlap validation</title>
-      <link>https://vulnogram.org/CVE-2026-129921</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129921</guid>
-      <description>When creating or updating a table or namespace, the default (list-based) sibling check skipped any sibling whose name equaled the entity being validated, regardless of whether the sibling was a table or a namespace. Because a table and a namespace ma…</description>
-      <category>Low</category>
-      <pubDate>Fri, 04 Dec 2026 20:36:48 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-55109 · 8.8 HIGH — Apache Ozone: Missing Authorization on some Ozone Recon endpoints</title>
-      <link>https://vulnogram.org/CVE-2026-55109</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-55109</guid>
-      <description>Missing Authorization vulnerability in Apache Ozone Recon. Recon exposes a state-changing administrative endpoint, PUT /api/v1/datanodes/remove, to any authenticated but non-administrative user. This issue affects Apache Ozone: 2.0.0, from 2.1.0 thro…</description>
-      <category>High</category>
-      <pubDate>Fri, 04 Dec 2026 20:34:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-144427 · 7.5 HIGH 🌩️ — Apache ActiveMQ Client, Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ: CVE-2026-39304: Correction to affected versions</title>
-      <link>https://vulnogram.org/CVE-2026-144427</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144427</guid>
-      <description>Note: CVE-2026-144427 corrects the affected versions in the original advisory for CVE-2026-39304. That advisory incorrectly listed the affected Apache ActiveMQ Classic 5.x versions as &quot;before 5.19.4&quot;. Version 5.19.4 is affected. The fix was released…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Fri, 04 Dec 2026 20:30:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-137442 · 5.4 MEDIUM — Apache OFBiz: Direct Request in Order Confirmation Email Enables System Property Tampering and SMTP Credential Disclosure</title>
-      <link>https://vulnogram.org/CVE-2026-137442</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-137442</guid>
-      <description>Direct Request (&apos;Forced Browsing&apos;) in the order manager confirmation email request in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated back-office user with order manager view access to set arbitrary JVM system proper…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 03 Dec 2026 19:45:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136829 · 7.5 HIGH 🌩️ — Apache OFBiz: Use of Non-Canonical URL Paths in Password-Reset Sessions Enables Access to Restricted Views</title>
-      <link>https://vulnogram.org/CVE-2026-136829</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136829</guid>
-      <description>Use of Non-Canonical URL Paths for Authorization Decisions in the password-reset session check in Apache OFBiz 24.09 before 24.09.09 on all platforms allows an attacker holding a valid password-reset token for an account to render other views with th…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 03 Dec 2026 19:45:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136828 · 8.1 HIGH — Apache OFBiz: Authorization Bypass Through User-Controlled Key in Work Effort Associations Enables Disclosure of Private Tasks</title>
-      <link>https://vulnogram.org/CVE-2026-136828</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136828</guid>
-      <description>Authorization Bypass Through User-Controlled Key in the work effort association services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated user with the work effort role permission to associate work efforts they do…</description>
-      <category>High</category>
-      <pubDate>Thu, 03 Dec 2026 19:44:42 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136827 — Apache OFBiz: Direct Request in Manufacturing Production Run Services Enables Unauthorized Production Run Changes</title>
-      <link>https://vulnogram.org/CVE-2026-136827</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136827</guid>
-      <description>Direct Request (&apos;Forced Browsing&apos;) in the manufacturing production run services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote user with only manufacturing view access to create, update, schedule, cancel and run any production…</description>
-      <pubDate>Thu, 03 Dec 2026 19:44:20 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136826 — Apache OFBiz: Direct Request in Order Requirement Services Enables Unauthorized Requirement Changes, Approval and Deletion</title>
-      <link>https://vulnogram.org/CVE-2026-136826</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136826</guid>
-      <description>Direct Request (&apos;Forced Browsing&apos;) in the order requirement services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote user with only order manager view access to update, approve or delete any requirement via direct requests to u…</description>
-      <pubDate>Thu, 03 Dec 2026 19:44:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136820 — Apache OFBiz: Direct Request in Customer Request Services Enables Unauthorized Status, Party and Note Changes</title>
-      <link>https://vulnogram.org/CVE-2026-136820</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136820</guid>
-      <description>Direct Request (&apos;Forced Browsing&apos;) in the customer request services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated user with only order manager view access to change the status of any customer request, modify or…</description>
-      <pubDate>Thu, 03 Dec 2026 19:44:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136819 · 6.5 MEDIUM — Apache OFBiz: Authorization Bypass Through User-Controlled Key in Payment Method Address Update Enables Tampering With Other Parties&apos; Payment Methods</title>
-      <link>https://vulnogram.org/CVE-2026-136819</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136819</guid>
-      <description>Authorization Bypass Through User-Controlled Key in the payment method address service in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated user, including an ecommerce customer, to attach an address of their choosing…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 03 Dec 2026 19:43:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136804 · 7.5 HIGH 🌩️ — Apache OFBiz: Missing Verification Step in PayPal Payment Notifications Enables Unauthenticated Order Approval and Payment Forging</title>
-      <link>https://vulnogram.org/CVE-2026-136804</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136804</guid>
-      <description>Missing Critical Step in Authentication in the PayPal payment notification handler in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote unauthenticated attacker to approve unpaid orders and record forged payments for them via forged…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 03 Dec 2026 19:43:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136802 · 7.5 HIGH 🌩️ — Apache OFBiz: Missing Authentication in WorldPay Payment Notifications Enables Unauthenticated Order Approval and Cancellation</title>
-      <link>https://vulnogram.org/CVE-2026-136802</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136802</guid>
-      <description>Missing Authentication for Critical Function in the WorldPay payment notification handler in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote unauthenticated attacker to approve unpaid orders or cancel other customers&apos; orders via f…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 03 Dec 2026 19:43:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135093 · 6.5 MEDIUM — Apache OFBiz: Direct Request in Accounting Financial Account Authorizations Enables Unauthorized Release of Held Funds</title>
-      <link>https://vulnogram.org/CVE-2026-135093</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135093</guid>
-      <description>Direct Request (&apos;Forced Browsing&apos;) in the accounting financial account authorization service in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated user without accounting permissions to expire any financial account auth…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 03 Dec 2026 19:42:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135086 · 8.1 HIGH — Apache OFBiz: Direct Request in Accounting Financial Account Roles Enables Unauthorized Role Changes</title>
-      <link>https://vulnogram.org/CVE-2026-135086</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135086</guid>
-      <description>Direct Request (&apos;Forced Browsing&apos;) in the accounting financial account role services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated user without accounting update or delete permissions to modify, expire or delete…</description>
-      <category>High</category>
-      <pubDate>Thu, 03 Dec 2026 19:42:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135085 · 6.5 MEDIUM — Apache OFBiz: Direct Request in Accounting Financial Account Type GL Mappings Enables Unauthorized GL Account Assignment</title>
-      <link>https://vulnogram.org/CVE-2026-135085</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135085</guid>
-      <description>Direct Request (&apos;Forced Browsing&apos;) in the accounting GL account mapping services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated user without general ledger permissions to assign GL accounts to financial account t…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 03 Dec 2026 19:42:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135077 · 8.1 HIGH — Apache OFBiz: Direct Request in Accounting Party GL Account Mappings Enables Unauthorized Changes to GL Postings</title>
-      <link>https://vulnogram.org/CVE-2026-135077</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135077</guid>
-      <description>Direct Request (&apos;Forced Browsing&apos;) in the accounting party GL account services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated user without general ledger permissions to create, update or delete the GL account map…</description>
-      <category>High</category>
-      <pubDate>Thu, 03 Dec 2026 19:41:56 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135076 · 8.8 HIGH — Apache OFBiz: Direct Request in Catalog Image Management Enables Unauthorized Image Approval and Publication</title>
-      <link>https://vulnogram.org/CVE-2026-135076</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135076</guid>
-      <description>Direct Request (&apos;Forced Browsing&apos;) in the catalog image management services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated user with only catalog view permission to approve pending product images and make their p…</description>
-      <category>High</category>
-      <pubDate>Thu, 03 Dec 2026 19:41:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135074 · 6.5 MEDIUM — Apache OFBiz: Authorization Bypass Through User-Controlled Key in Order Checkout Enables Payment With Another Party&apos;s Stored Instruments</title>
-      <link>https://vulnogram.org/CVE-2026-135074</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135074</guid>
-      <description>Authorization Bypass Through User-Controlled Key in order checkout in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a remote authenticated user, including an ecommerce customer, to have their own order authorized against another party&apos;s…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 03 Dec 2026 19:41:37 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135072 · 7.5 HIGH 🌩️ — Apache OFBiz: Authorization Bypass Through User-Controlled Key in Ecommerce Content Views Enables Unauthenticated Content Disclosure</title>
-      <link>https://vulnogram.org/CVE-2026-135072</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135072</guid>
-      <description>Authorization Bypass Through User-Controlled Key in the ecommerce forum and blog content views in Apache OFBiz 24.09 before 24.09.09 on all platforms allows an unauthenticated remote attacker to read any content record, including unpublished content,…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 03 Dec 2026 19:41:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134928 · 7.5 HIGH 🌩️ — Apache OFBiz: Path Traversal in Catalog URL Filters Enables Unauthenticated WEB-INF File Disclosure</title>
-      <link>https://vulnogram.org/CVE-2026-134928</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134928</guid>
-      <description>Improper Limitation of a Pathname to a Restricted Directory (&apos;Path Traversal&apos;) in the catalog URL filters in Apache OFBiz 24.09 before 24.09.09 on all platforms allows an unauthenticated remote attacker to read files under a web application&apos;s WEB-INF…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 03 Dec 2026 19:41:18 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133741 · 8.8 HIGH — Apache OFBiz: Missing Critical Step in Authentication in Tomcat SSO Login Enables Account Takeover</title>
-      <link>https://vulnogram.org/CVE-2026-133741</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133741</guid>
-      <description>Missing Critical Step in Authentication in LoginServices in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a user who is already authenticated by the servlet container, on installations that enable Tomcat single sign-on (security.login.to…</description>
-      <category>High</category>
-      <pubDate>Thu, 03 Dec 2026 19:41:09 GMT</pubDate>
     </item>
   </channel>
 </rss>

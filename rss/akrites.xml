@@ -11,7 +11,71 @@
       <title>Akrites SIRT — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Mon, 14 Dec 2026 00:34:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:16:31 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-125947 · 7.2 HIGH — Valkey: Use-after-free of the running Lua state when a function calls CLUSTER REPLICATE NO ONE</title>
+      <link>https://vulnogram.org/CVE-2026-125947</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-125947</guid>
+      <description>In Valkey 9.0.x before 9.0.9, 9.1.x before 9.1.5 and 9.2.x before 9.2.2, CLUSTER REPLICATE lacks the NOSCRIPT flag, so a script or function can call it. On a cluster replica, CLUSTER REPLICATE NO ONE resets the function engine and closes the Lua stat…</description>
+      <category>High</category>
+      <pubDate>Mon, 14 Dec 2026 14:41:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-125946 · 7.6 HIGH — Valkey: Integer overflow in the HSETEX field count leaks memory and corrupts the propagation vector</title>
+      <link>https://vulnogram.org/CVE-2026-125946</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-125946</guid>
+      <description>In Valkey 9.0.x from 9.0.2 before 9.0.9, 9.1.x before 9.1.5 and 9.2.x before 9.2.2, hsetexCommand() does not reject a negative field count, and a count that wraps to zero makes HSETEX run with no field-value pairs. An authenticated user who can run H…</description>
+      <category>High</category>
+      <pubDate>Mon, 14 Dec 2026 14:41:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-125945 · 7.5 HIGH — Valkey: Sentinel configuration injection through a newline in the hello hostname</title>
+      <link>https://vulnogram.org/CVE-2026-125945</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-125945</guid>
+      <description>In Valkey before 7.2.17, 8.0.x before 8.0.14, 8.1.x before 8.1.13, 9.0.x before 9.0.9, 9.1.x before 9.1.5 and 9.2.x before 9.2.2, when Sentinel runs with both sentinel resolve-hostnames yes and sentinel announce-hostnames yes (both default to no), it…</description>
+      <category>High</category>
+      <pubDate>Mon, 14 Dec 2026 14:41:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-125944 · 8.3 HIGH — Valkey: Sentinel hello message discloses the primary&apos;s password and redirects monitoring to an attacker address</title>
+      <link>https://vulnogram.org/CVE-2026-125944</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-125944</guid>
+      <description>In Valkey before 7.2.17, 8.0.x before 8.0.14, 8.1.x before 8.1.13, 9.0.x before 9.0.9, 9.1.x before 9.1.5 and 9.2.x before 9.2.2, Sentinel trusts the configuration epoch carried in hello messages on the __sentinel__:hello channel. A user on a monitor…</description>
+      <category>High</category>
+      <pubDate>Mon, 14 Dec 2026 14:41:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-125943 · 8.8 HIGH — Valkey: Heap buffer overflow in the script debugger&apos;s print command after failed eval</title>
+      <link>https://vulnogram.org/CVE-2026-125943</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-125943</guid>
+      <description>In Valkey 9.1.x before 9.1.5 and 9.2.x before 9.2.2, the Lua script debugger&apos;s eval command leaves an error message on the Lua stack each time its argument fails to compile, and the print command then pushes values for nested tables without checking…</description>
+      <category>High</category>
+      <pubDate>Mon, 14 Dec 2026 14:41:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-125941 · 8.8 HIGH — Valkey: Heap buffer overflow in the argument splitter on tokens over 4 GiB, reachable through FUNCTION RESTORE</title>
+      <link>https://vulnogram.org/CVE-2026-125941</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-125941</guid>
+      <description>In Valkey 8.1.x before 8.1.13, 9.0.x before 9.0.9, 9.1.x before 9.1.5 and 9.2.x before 9.2.2, sdsnsplitargs_internal() counts a token&apos;s length in an unsigned int, so a token longer than 4 GiB gets an undersized heap buffer and is then copied into it…</description>
+      <category>High</category>
+      <pubDate>Mon, 14 Dec 2026 14:41:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-125940 · 8.8 HIGH — Valkey: Use-after-free via RESTORE of a hash with a duplicate expired field</title>
+      <link>https://vulnogram.org/CVE-2026-125940</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-125940</guid>
+      <description>In Valkey 9.0.x before 9.0.9, 9.1.x before 9.1.5 and 9.2.x before 9.2.2, RESTORE can load a hash that repeats an already-expired field, because the duplicate-field check in rdbLoadObject() treats expired entries as absent once the hash holds a field…</description>
+      <category>High</category>
+      <pubDate>Mon, 14 Dec 2026 14:41:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-125939 · 8.8 HIGH — Valkey: Use-after-free of a freed client connection in the script debugger</title>
+      <link>https://vulnogram.org/CVE-2026-125939</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-125939</guid>
+      <description>In Valkey before 7.2.17, 8.0.x before 8.0.14, 8.1.x before 8.1.13, 9.0.x before 9.0.9, 9.1.x before 9.1.5 and 9.2.x before 9.2.2, the script debugger stores the connection of the client that enabled it (SCRIPT DEBUG) in process-wide state and does no…</description>
+      <category>High</category>
+      <pubDate>Mon, 14 Dec 2026 14:41:34 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-145313 · 4.3 MEDIUM — agentgateway: Dynamic backend loopback and link-local restriction bypassed through CONNECT in route mode</title>
       <link>https://vulnogram.org/CVE-2026-145313</link>
