@@ -11,7 +11,41 @@
       <title>Computer Incident Response Center Luxembourg (CIRCL) — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Mon, 14 Dec 2026 15:16:30 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:31:38 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-152134 · 6.3 MEDIUM 🌩️ — Directorist &lt;= 8.7.3 - Unauthenticated User Registration via REST API Permission Bypass</title>
+      <link>https://vulnogram.org/CVE-2026-152134</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152134</guid>
+      <description>The Directorist plugin for WordPress, in versions up to and including 8.7.3, has a missing authorization vulnerability in the REST API user creation endpoint. The filter callback directorist_allow_read_context_permission() overrides the promote_users…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 15 Dec 2026 07:55:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-152133 · 6.9 MEDIUM 🌩️ — Directorist &lt;= 8.7.3 - Unauthenticated Persistent File Upload via temp-media-upload REST Endpoint</title>
+      <link>https://vulnogram.org/CVE-2026-152133</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152133</guid>
+      <description>The Directorist plugin for WordPress, in versions up to and including 8.7.3, is missing an authorization check on the POST /wp-json/directorist/v1/temp-media-upload REST endpoint. The permission callback create_item_permissions_check only validates t…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 15 Dec 2026 07:50:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-152132 · 7.1 HIGH — Directorist &lt;= 8.7.3 - Missing Authorization in REST API allows Subscribers to enumerate all orders and transaction metadata</title>
+      <link>https://vulnogram.org/CVE-2026-152132</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152132</guid>
+      <description>The Directorist plugin for WordPress, in versions up to and including 8.7.3, lets any authenticated user with Subscriber-level privileges retrieve the complete order database through the /wp-json/directorist/v1/orders REST endpoint. The orders contro…</description>
+      <category>High</category>
+      <pubDate>Tue, 15 Dec 2026 07:46:51 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-152130 · 7.5 HIGH — Directorist &lt;= 8.7.3 - Authenticated (Administrator+) PHP Object Injection via CSV Listings Import</title>
+      <link>https://vulnogram.org/CVE-2026-152130</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152130</guid>
+      <description>The Directorist plugin for WordPress is vulnerable to PHP Object Injection in all versions up to and including 8.7.3, through the directorist_import_listings AJAX action. The maybe_unserialize_csv_string() method in includes/classes/class-tools.php c…</description>
+      <category>High</category>
+      <pubDate>Tue, 15 Dec 2026 07:41:23 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-150727 · 4.8 MEDIUM — ssldump exposes private key passphrase through command-line arguments</title>
       <link>https://vulnogram.org/CVE-2026-150727</link>
@@ -392,41 +426,6 @@
       <category>Medium</category>
       <category>Network Exploitable</category>
       <pubDate>Mon, 07 Dec 2026 07:28:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-146441 · 8.3 HIGH — Lookyloo Server-Side Request Forgery via Unrestricted Remote Lookyloo Push Endpoint</title>
-      <link>https://vulnogram.org/CVE-2026-146441</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146441</guid>
-      <description>A Server-Side Request Forgery (SSRF) vulnerability exists in Lookyloo&apos;s web interface in the web_lookyloo_push_view route handler (website/web/__init__.py), accessible via POST to /tree/{tree_uuid}/lookyloo_push. The route accepts a user-supplied rem…</description>
-      <category>High</category>
-      <pubDate>Mon, 07 Dec 2026 07:20:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-146439 · 6.9 MEDIUM 🌩️ — Missing Authorization in Pandora Task Routes Allows Unauthenticated Access to Observables and Extracted File Information</title>
-      <link>https://vulnogram.org/CVE-2026-146439</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146439</guid>
-      <description>Pandora&apos;s web interface exposes two task-scoped routes, /observables/{task_id} and /extracted/{task_id}, that render sensitive analysis data without performing any authorization check. The html_observables handler renders every observable extracted f…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 07 Dec 2026 07:09:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-146432 · 8.7 HIGH 🌩️ — Pandora Missing Authorization Checks Allow Unauthenticated Access to Submission Data via Task UUID</title>
-      <link>https://vulnogram.org/CVE-2026-146432</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146432</guid>
-      <description>Pandora&apos;s web application fails to enforce authorization checks on several routes that serve submission data. The api_task_download route in website/web/__init__.py does not verify that the requesting user holds the read_analysis permission before se…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 07 Dec 2026 07:01:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-146430 · 9.2 CRITICAL 🌩️ — Lookyloo CapturePrivate endpoint re-issues access seeds for already-private captures without authorization</title>
-      <link>https://vulnogram.org/CVE-2026-146430</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146430</guid>
-      <description>The CapturePrivate resource in website/web/genericapi.py handles POST requests to make a capture private and return an access seed. Prior to this patch, the handler unconditionally called lookyloo.change_visibility(capture_uuid, visibility=&apos;private&apos;)…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 07 Dec 2026 06:48:20 GMT</pubDate>
     </item>
   </channel>
 </rss>

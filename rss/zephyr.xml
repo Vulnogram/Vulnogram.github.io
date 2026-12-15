@@ -11,7 +11,80 @@
       <title>Zephyr Project — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Mon, 14 Dec 2026 15:16:30 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:31:37 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-152117 · 7.5 HIGH 🌩️ — net: Remote NULL dereference in TCP.  Three out-of-order segments free the reassembly queue but leave its cleanup timer armed</title>
+      <link>https://vulnogram.org/CVE-2026-152117</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152117</guid>
+      <description>In the Zephyr TCP stack, tcp_queue_recv_data() trims overlapping data from the out-of-order reassembly queue using an offset computed from the last fragment of the chain but applies it to the head fragment. The resulting sequence gap makes check_seq_…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 15 Dec 2026 06:19:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-112931 · 7.4 HIGH — IPv6 hosts relay foreign packets without hop-limit decrement, enabling a broadcast storm</title>
+      <link>https://vulnogram.org/CVE-2026-112931</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-112931</guid>
+      <description>In the Zephyr IPv6 stack, net_ipv6_input() passes every unicast packet not addressed to the receiving interface to ipv6_route_packet() in subsys/net/ip/ipv6.c. That function was built whenever CONFIG_NET_ROUTE / CONFIG_NET_IPV6_ROUTE was set, and tha…</description>
+      <category>High</category>
+      <pubDate>Mon, 14 Dec 2026 22:55:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-92242 · 6.5 MEDIUM — Permanent Bluetooth host hang via GOEP L2CAP RX buffer pool exhaustion</title>
+      <link>https://vulnogram.org/CVE-2026-92242</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-92242</guid>
+      <description>The GOEP (OBEX) L2CAP transport in subsys/bluetooth/host/classic/goep.c supplies l2cap_alloc_buf() as the .alloc_buf receive-buffer operation for every GOEP v2 channel, and it allocates from the shared, statically sized goep_rx_pool with K_FOREVER. T…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 14 Dec 2026 22:55:37 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-112930 · 7.5 HIGH — Websocket context refcount corruption on non-final CLOSE frame enables remote denial of service</title>
+      <link>https://vulnogram.org/CVE-2026-112930</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-112930</guid>
+      <description>websocket_recv_msg() in subsys/net/lib/websocket/websocket.c called websocket_internal_disconnect() whenever the parsed message_type was exactly WEBSOCKET_FLAG_CLOSE. That only happens for a CLOSE frame with the FIN bit clear. The disconnect sent a C…</description>
+      <category>High</category>
+      <pubDate>Mon, 14 Dec 2026 22:55:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-112929 · 7.5 HIGH — Remote deadlock of the PTP stack via a message with many TLVs</title>
+      <link>https://vulnogram.org/CVE-2026-112929</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-112929</guid>
+      <description>The PTP stack in subsys/net/lib/ptp allocates one TLV container from the fixed-size tlv_slab (default 2 * CONFIG_PTP_MSG_POLL_SIZE = 20 blocks) for every TLV of a received message. ptp_tlv_alloc() called k_mem_slab_alloc() with K_FOREVER, so when the…</description>
+      <category>High</category>
+      <pubDate>Mon, 14 Dec 2026 22:55:34 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-112928 · 7.5 HIGH — PTP message pool exhaustion permanently deadlocks the PTP thread</title>
+      <link>https://vulnogram.org/CVE-2026-112928</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-112928</guid>
+      <description>ptp_msg_alloc() in subsys/net/lib/ptp/msg.c allocates every PTP message from a fixed k_mem_slab (CONFIG_PTP_MSG_POLL_SIZE, 10 by default) with K_FOREVER. Allocations and the release of retained messages both happen on the single PTP thread. If the po…</description>
+      <category>High</category>
+      <pubDate>Mon, 14 Dec 2026 22:55:33 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-112927 · 7.7 HIGH — Unchecked control message length in NET_CMSG_NXTHDR allows kernel hang and out-of-bounds write from user mode via sendmsg/recvmsg</title>
+      <link>https://vulnogram.org/CVE-2026-112927</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-112927</guid>
+      <description>The NET_CMSG_NXTHDR() macro in include/zephyr/net/net_ip.h advances to the next ancillary-data header by the cmsg_len value stored in the current header, and only checks that the resulting pointer plus a header size does not pass the end of the contr…</description>
+      <category>High</category>
+      <pubDate>Mon, 14 Dec 2026 22:55:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-111177 · 4.8 MEDIUM — Use-after-free of USB transfer buffers in RP2040 and Renesas RA UDC drivers on transfer start failure</title>
+      <link>https://vulnogram.org/CVE-2026-111177</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-111177</guid>
+      <description>The udc_rpi_pico and udc_renesas_ra USB device controller drivers handle a failed transfer start incorrectly. rpi_pico_handle_xfer_next() and udc_event_xfer_next() take the next request with udc_buf_peek(), which leaves the net_buf in the endpoint FI…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 14 Dec 2026 22:55:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-112926 · 6.8 MEDIUM — Out-of-bounds write in Bluetooth Host HCI command completion when a Command Complete response exceeds the command buffer</title>
+      <link>https://vulnogram.org/CVE-2026-112926</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-112926</guid>
+      <description>hci_cmd_done() in subsys/bluetooth/host/hci_core.c copies the return parameters of an HCI Command Complete event into the original command buffer with net_buf_add_mem() and does not check the length. Command buffers come from hci_cmd_pool and are siz…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 14 Dec 2026 22:55:28 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-111176 · 8.1 HIGH — Attacker-controlled pointer write in PTP management TLV forwarding (tlv_mgmt_pre_send)</title>
       <link>https://vulnogram.org/CVE-2026-111176</link>
@@ -339,78 +412,6 @@
       <description>MCUboot&apos;s PSA-crypto ECDSA adapter parses the RFC 5480 DER signature with parse_signature_from_rfc5480_encoding() in boot/bootutil/include/bootutil/crypto/ecdsa.h, which takes no length argument. bootutil_ecdsa_verify() explicitly discards the signat…</description>
       <category>Medium</category>
       <pubDate>Tue, 24 Nov 2026 23:37:55 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-16669 · 2 LOW — Espressif flash-encryption provisioning leaves eFuse key material and plaintext sector buffers on the bootloader stack</title>
-      <link>https://vulnogram.org/CVE-2026-16669</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-16669</guid>
-      <description>MCUboot&apos;s Espressif port omits zeroization of two sensitive stack buffers in boot/espressif/hal/src/flash_encrypt.c. In check_and_generate_encryption_keys(), the freshly generated XTS-AES flash-encryption key is held in the stack array keys[BLOCKS_NE…</description>
-      <category>Low</category>
-      <pubDate>Tue, 24 Nov 2026 23:37:54 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-16667 · 6.2 MEDIUM — Cypress/PSoC6 flash backend fails to bounds-check flash accesses, allowing pre-auth out-of-bounds reads</title>
-      <link>https://vulnogram.org/CVE-2026-16667</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-16667</guid>
-      <description>The Cypress/PSoC6 flash-map backend in boot/cypress/cy_flash_pal/cy_flash_map.c guards every flash access with assert() against the wrong struct field. flash_area_read(), flash_area_write(), and flash_area_erase() check assert(off &lt; fa-&gt;fa_off) and a…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 24 Nov 2026 23:37:52 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-16666 · 5.7 MEDIUM — MCUboot swap resume trusts a flash-resident swap_size, allowing pre-authentication out-of-bounds flash operations</title>
-      <link>https://vulnogram.org/CVE-2026-16666</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-16666</guid>
-      <description>When MCUboot resumes an interrupted image swap it takes the number of bytes to move straight from the flash-resident status trailer. In boot_swap_image() (boot/bootutil/src/loader.c) the fresh-swap branch recomputes copy_size from the image headers a…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 24 Nov 2026 23:37:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-16668 · 2.4 LOW — Unbounded CBOR recursion in MCUboot serial recovery allows pre-authentication stack exhaustion</title>
-      <link>https://vulnogram.org/CVE-2026-16668</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-16668</guid>
-      <description>The vendored zcbor decoder&apos;s zcbor_any_skip() in boot/zcbor/src/zcbor_decode.c descends one C-stack frame per level of CBOR nesting. On a list or map it copies the decoder state (memcpy(&amp;state_copy, state, sizeof(zcbor_state_t))) and recurses once pe…</description>
-      <category>Low</category>
-      <pubDate>Tue, 24 Nov 2026 22:39:47 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-16665 · 7.4 HIGH — MCUboot uses assert() as a security guard on the boot/swap/validation path; under NDEBUG (release builds) these checks are compiled out, so an inconsistent/attacker-influenced swap status is not aborted and the swap completes on bad state</title>
-      <link>https://vulnogram.org/CVE-2026-16665</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-16665</guid>
-      <description>Summary MCUboot enforces several security-critical invariants on the boot, image-swap, and validation paths using assert(). In a standard release/production build (NDEBUG defined) assert() expands to a no-op, so an invariant the code intends to halt…</description>
-      <category>High</category>
-      <pubDate>Tue, 24 Nov 2026 21:39:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-16663 · 8.4 HIGH — Pre-authentication out-of-bounds write in MCUboot encrypted serial recovery image decryption</title>
-      <link>https://vulnogram.org/CVE-2026-16663</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-16663</guid>
-      <description>MCUboot&apos;s encrypted serial-recovery path contains an attacker-controlled out-of-bounds stack write in decrypt_region_inplace() in boot/boot_serial/src/boot_serial_encryption.c. The routine decrypts an uploaded encrypted image one flash sector at a ti…</description>
-      <category>High</category>
-      <pubDate>Tue, 24 Nov 2026 21:39:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-102956 · 3.1 LOW — Ethernet L2 net_pkt reference-count error on ARP request send failure can free an unrelated packet</title>
-      <link>https://vulnogram.org/CVE-2026-102956</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-102956</guid>
-      <description>ethernet_send() in subsys/net/l2/ethernet/ethernet.c dropped the caller&apos;s reference on an IPv4 packet whenever net_arp_prepare() returned NET_ARP_PKT_REPLACED. That return value is also used when ARP could not queue the packet because every ARP cache…</description>
-      <category>Low</category>
-      <pubDate>Mon, 23 Nov 2026 18:02:58 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-100374 · 7.8 HIGH — Missing user buffer validation in SMBus block read and block process call syscalls allows kernel memory writes</title>
-      <link>https://vulnogram.org/CVE-2026-100374</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-100374</guid>
-      <description>The system call verification handlers for smbus_block_read() and smbus_block_pcall() in drivers/smbus/smbus_handlers.c (z_vrfy_smbus_block_read() and z_vrfy_smbus_block_pcall()) validated the device object, the count pointers and (for process call) t…</description>
-      <category>High</category>
-      <pubDate>Mon, 23 Nov 2026 18:02:56 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-102955 · 3.1 LOW — OpenThread RCP transmits MAC-secured 802.15.4 frames without applying the MAC key when using the PSA crypto backend</title>
-      <link>https://vulnogram.org/CVE-2026-102955</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-102955</guid>
-      <description>The OpenThread PSA crypto platform backend in modules/openthread/platform/crypto_psa.c only supported PSA key references. otPlatCryptoAesSetKey() copied aKey-&gt;mKeyRef into the AES context unconditionally. On an OpenThread Radio Co-Processor (RCP) bui…</description>
-      <category>Low</category>
-      <pubDate>Mon, 23 Nov 2026 18:02:55 GMT</pubDate>
     </item>
   </channel>
 </rss>
