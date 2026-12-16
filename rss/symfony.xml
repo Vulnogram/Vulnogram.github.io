@@ -11,377 +11,406 @@
       <title>Symfony — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 06:28:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:04:30 GMT</lastBuildDate>
     <item>
-      <title>CVE-2026-134792 · 8.3 HIGH — HttpClient Lets the Proxy Header of a Request Choose the Proxy of Outgoing Requests in HTTP Workers That Run Under the CLI SAPI</title>
-      <link>https://vulnogram.org/CVE-2026-134792</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134792</guid>
-      <description>When the proxy option isn&apos;t set, HttpClient takes the proxy from environment variables like http_proxy or HTTP_PROXY. On web servers, it ignores HTTP_PROXY, because PHP puts the Proxy request header there (the httpoxy issue). On the CLI SAPI, it read…</description>
-      <category>High</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134791 · 8.7 HIGH — Unclosed Comments Make the Lexer of ExpressionLanguage Quadratic, Letting Untrusted Expressions Hold a Process</title>
-      <link>https://vulnogram.org/CVE-2026-134791</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134791</guid>
-      <description>Since Symfony 7.2, expressions can contain comments. The lexer used a regular expression to find the end of a comment. When a /* was never closed, this regular expression scanned the rest of the expression, and the lexer then went on with the next ch…</description>
-      <category>High</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:22 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134790 · 5.3 MEDIUM — Login Redirects Can Still Reach Another Host When the Session Cookie Domain Is Set: Incomplete Fix for CVE-2017-16652</title>
-      <link>https://vulnogram.org/CVE-2026-134790</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134790</guid>
-      <description>The fix for CVE-2017-16652 restricts the redirects of HttpUtils::createRedirectResponse() to the host of the request. When framework.session.cookie_domain is set, it also allows the subdomains of that domain. To check a target, it read the host of th…</description>
+      <title>CVE-2026-153407 · 6.3 MEDIUM — Information Disclosure in symfony/ux-live-component via the Fingerprint of Child Components</title>
+      <link>https://vulnogram.org/CVE-2026-153407</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-153407</guid>
+      <description>A parent live component can pass props to a child component. The parent computes a fingerprint of these props, to decide whether the child needs to be rendered again. The fingerprint was an HMAC of serialize() of the props. For a Doctrine entity, thi…</description>
       <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:21 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 10:38:10 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-133762 · 6 MEDIUM — Without APP_RUNTIME_MODE, HTTP Workers Running Under the CLI SAPI Return Full Exception Dumps in Production</title>
-      <link>https://vulnogram.org/CVE-2026-133762</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133762</guid>
-      <description>Since Symfony 7.4.0, FrameworkBundle chooses the error renderer from the runtime mode of the application, which comes from the APP_RUNTIME_MODE env var. When this variable isn&apos;t set, the cli, phpdbg and embed SAPIs default to the CLI mode, and errors…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:20 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133761 · 8.7 HIGH — CsvEncoder Nests Rows Once per Key Separator of a Header, Letting a Small CSV Payload Crash PHP</title>
-      <link>https://vulnogram.org/CVE-2026-133761</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133761</guid>
-      <description>CsvEncoder::decode() splits each header cell on the key separator, . by default, and nests the decoded rows one level per separator, with no limit. PHP frees nested arrays recursively, so freeing data that is nested deeply enough overflows the C stac…</description>
-      <category>High</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:20 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133760 · 8.7 HIGH — Nested Short Ternaries Make the Nesting Check of the Expression Parser Exponential, Letting Untrusted Expressions Hang It</title>
-      <link>https://vulnogram.org/CVE-2026-133760</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133760</guid>
-      <description>The fix for CVE-2026-109449 made the expression parser check the nesting level of long expressions. This check exists since Symfony 5.4.54, 6.4.48, 7.4.21 and 8.1.9. The parser builds a ?: b with the node of a used twice, and the check walked every p…</description>
-      <category>High</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133759 · 6.3 MEDIUM — Doctrine Remember-Me Token Provider Accepts Outdated Tokens Under the Series of Their Copy, Also After Logout</title>
-      <link>https://vulnogram.org/CVE-2026-133759</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133759</guid>
-      <description>DoctrineTokenProvider keeps a copy of the previous token of a remember-me cookie. This way, concurrent requests sent with that token are still accepted for 60 seconds. The copy is stored in another row, under a series derived from the series of the c…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:18 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133758 · 6.3 MEDIUM — NoPrivateNetworkHttpClient Makes the Client It Decorates Ignore Its Own Default Options, Like Certificate Pinning</title>
-      <link>https://vulnogram.org/CVE-2026-133758</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133758</guid>
-      <description>Since Symfony 5.4.48, 6.4.16, 7.1.9 and 7.2.0, NoPrivateNetworkHttpClient prepares each request with the default options of the library. The decorator then passes all these options to the decorated client. Every option is then already set, so that cl…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133757 · 8.2 HIGH — NoPrivateNetworkHttpClient Sends the Default Credentials of the Client It Decorates to Other Origins on Redirects</title>
-      <link>https://vulnogram.org/CVE-2026-133757</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133757</guid>
-      <description>Since Symfony 5.4.48, 6.4.16, 7.1.9 and 7.2.0, NoPrivateNetworkHttpClient follows redirects itself, and sends each hop as a new request through the client it decorates. Before a redirect to another origin, it removes the Authorization and Cookie head…</description>
-      <category>High</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133756 · 5.3 MEDIUM — HtmlSanitizer Doesn&apos;t Check Meta Refresh URLs Whose Time Follows a Vertical Tab or a Unicode Space: Incomplete Fix for CVE-2026-121373</title>
-      <link>https://vulnogram.org/CVE-2026-133756</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133756</guid>
-      <description>MetaRefreshAttributeSanitizer checks the URL of a &lt;meta http-equiv=&quot;refresh&quot;&gt; directive only when its content starts with a refresh time. Since the fix for CVE-2026-121373, only the ASCII whitespace of the HTML specification could come before that ti…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:15 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133755 · 6.3 MEDIUM — Mailer Trusts Replies That a Man in the Middle Injects Right After STARTTLS</title>
-      <link>https://vulnogram.org/CVE-2026-133755</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133755</guid>
-      <description>Since Symfony 7.3, the require_tls option of EsmtpTransport refuses to send a message over a connection that isn&apos;t encrypted. It prevents a network attacker from stripping STARTTLS. But after the server&apos;s 220 reply to STARTTLS, the transport started…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:14 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133754 · 5.3 MEDIUM — UrlGenerator Lets Host Placeholder Values Send Generated URLs to Another Host</title>
-      <link>https://vulnogram.org/CVE-2026-133754</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133754</guid>
-      <description>UrlGenerator puts the values of host placeholders into the generated URL without encoding them. Their default requirement, [^.]++, accepts /, @, #, ?, \, % and :. With the host {tenant}.example.com, the value evil%2Ecom# gives https://evil%2Ecom#.exa…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133753 · 5.3 MEDIUM — The Unanimous Strategy Grants access_control Rules When Only One of Their Roles Matches: Regression of CVE-2020-5275</title>
-      <link>https://vulnogram.org/CVE-2026-133753</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133753</guid>
-      <description>With the unanimous access decision strategy, an access_control rule that lists several roles requires all of them. That&apos;s the behavior restored by the fix for CVE-2020-5275. Since Symfony 5.4, the access decision manager asked each voter once about a…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133752 · 6.3 MEDIUM — The Serializer Doesn&apos;t Enforce #[Ignore] on the Class Picked by a Discriminator Map or object_to_populate</title>
-      <link>https://vulnogram.org/CVE-2026-133752</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133752</guid>
-      <description>When it denormalizes data into a class, the Serializer computes which attributes it may write from the #[Ignore] and #[Groups] metadata. It did that for the requested class, but wrote into another class in two cases. The first case is the class that…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133751 · 6.3 MEDIUM — Mailer&apos;s require_tls Can Be Bypassed by a Man in the Middle</title>
-      <link>https://vulnogram.org/CVE-2026-133751</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133751</guid>
-      <description>Since Symfony 7.3, the require_tls option of EsmtpTransport refuses to send a message over a connection that isn&apos;t encrypted. It prevents a network attacker from stripping STARTTLS. But when the server rejected the EHLO command, the transport fell ba…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133750 · 6.3 MEDIUM — CachingHttpClient Shares Responses Between Users When Credentials Are Set With withOptions()</title>
-      <link>https://vulnogram.org/CVE-2026-133750</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133750</guid>
-      <description>Since Symfony 7.4, CachingHttpClient can cache the responses of HTTP clients, for example when caching is enabled in framework.http_client. Its withOptions() method passes the options to the decorated client only. So credentials set with withOptions(…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133749 · 2.3 LOW — Programmatic Logins With Guard Skip the checkPostAuth() Method of User Checkers</title>
-      <link>https://vulnogram.org/CVE-2026-133749</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133749</guid>
-      <description>GuardAuthenticatorHandler::authenticateUserAndHandleSuccess() logs a user in programmatically with a Guard authenticator, for example in the registration controllers that MakerBundle generated. This method creates the token and stores it, but it call…</description>
+      <title>CVE-2026-152734 · 2.3 LOW — XSS in symfony/ux-live-component via Text and JSON Responses That the Error Modal Parses as HTML</title>
+      <link>https://vulnogram.org/CVE-2026-152734</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152734</guid>
+      <description>When the response to a live request isn&apos;t a component, LiveComponent shows its body in an error modal. This modal is enabled by default, also in production. The modal wrote the body in an iframe that has the origin of the page. It parsed the body as…</description>
       <category>Low</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:09 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 10:38:09 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-133748 · 6.3 MEDIUM — NoPrivateNetworkHttpClient With Custom Subnets Lets IPv4-Mapped Addresses Through</title>
-      <link>https://vulnogram.org/CVE-2026-133748</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133748</guid>
-      <description>NoPrivateNetworkHttpClient accepts a list of subnets to block instead of its default one. When that list contains an IPv6 entry, the client lets IpUtils::checkIp() decide for every address. Before Symfony 6.4.50, 7.4.23 and 8.1.11, checkIp() didn&apos;t m…</description>
+      <title>CVE-2026-152733 · 2.3 LOW — XSS in symfony/ux-live-component via Redirects of Live Actions to javascript: URLs</title>
+      <link>https://vulnogram.org/CVE-2026-152733</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152733</guid>
+      <description>When a LiveAction or a LiveListener returns a redirect, the JavaScript controller of symfony/ux-live-component navigates to its Location header. It didn&apos;t check the scheme of that URL, so a javascript: URL ran in the page. A browser refuses such a UR…</description>
+      <category>Low</category>
+      <pubDate>Wed, 16 Dec 2026 10:38:08 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-152732 · 5.3 MEDIUM — XSS in symfony/ux-icons via data-* Attributes That Start Stimulus Controllers: Incomplete Fix for CVE-2026-55877</title>
+      <link>https://vulnogram.org/CVE-2026-152732</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152732</guid>
+      <description>The fix for CVE-2026-55877 (GHSA-6v8j-33hc-mv84) sanitizes the SVG of icons before they are rendered inline. The sanitizer removed on* attributes, but kept data-* attributes. Stimulus, Turbo and LiveComponent attach behavior to elements through these…</description>
       <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:08 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 10:38:07 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-133747 · 6.3 MEDIUM — Scoped HTTP Clients With Caching Enabled Send Their Credentials to Any Origin</title>
-      <link>https://vulnogram.org/CVE-2026-133747</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133747</guid>
-      <description>Since Symfony 7.4, framework.http_client.scoped_clients can enable caching on a scoped client. FrameworkBundle then puts a CachingHttpClient inside the ScopingHttpClient, with the options of the scope as default options. CachingHttpClient merges them…</description>
+      <title>CVE-2026-152731 · 5.3 MEDIUM — XSS in symfony/ux-icons via a NUL Byte in Iconify Icon Bodies: Incomplete Fix for CVE-2026-55877</title>
+      <link>https://vulnogram.org/CVE-2026-152731</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152731</guid>
+      <description>The fix for CVE-2026-55877 (GHSA-6v8j-33hc-mv84) sanitizes the body of Iconify icons before they are rendered inline. IconFactory::fromBody() wraps the body in an &lt;svg&gt; element and parses it. When the parsed tree had nothing to remove, it returned th…</description>
       <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:07 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 10:38:07 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-133746 · 5.3 MEDIUM — UrlGenerator Can Still Generate URLs to Another Host: Incomplete Fix for CVE-2026-45065</title>
-      <link>https://vulnogram.org/CVE-2026-133746</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133746</guid>
-      <description>The fix for CVE-2026-45065 (GHSA-72xp-p242-47p9) anchored the requirements that UrlGenerator checks parameter values against. That check doesn&apos;t run when framework.router.strict_requirements is null, which the routing recipe sets in the prod environm…</description>
+      <title>CVE-2026-152730 · 2.3 LOW — XSS in symfony/ux-icons via Non-SVG Elements That Pages Turn Into HTML: Incomplete Fix for CVE-2026-55877</title>
+      <link>https://vulnogram.org/CVE-2026-152730</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152730</guid>
+      <description>The fix for CVE-2026-55877 (GHSA-6v8j-33hc-mv84) sanitizes the SVG of icons before they are rendered inline. The sanitizer removed a list of dangerous elements, like &lt;script&gt; or &lt;foreignObject&gt;, and kept any other element. Elements like &lt;frame src=&quot;j…</description>
+      <category>Low</category>
+      <pubDate>Wed, 16 Dec 2026 10:38:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-152729 · 5.1 MEDIUM — XSS in symfony/ux-icons via DTD Entities That Hide JavaScript URLs: Incomplete Fix for CVE-2026-55877</title>
+      <link>https://vulnogram.org/CVE-2026-152729</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152729</guid>
+      <description>The fix for CVE-2026-55877 (GHSA-6v8j-33hc-mv84) sanitizes the SVG of icons before they are rendered inline. An icon file can declare entities in its DOCTYPE. The sanitizer checked attribute values with these entities replaced, but wrote their refere…</description>
       <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:06 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 10:38:05 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-133745 · 5.3 MEDIUM — Trailing-Slash and Scheme Redirects Send Paths Starting With // to Another Host</title>
-      <link>https://vulnogram.org/CVE-2026-133745</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133745</guid>
-      <description>The router redirects a request to the same URL with or without its trailing slash, or with the scheme that a route requires. To do so, the matcher returns RedirectController::urlRedirectAction() with the path info of the request as path. Since Symfon…</description>
+      <title>CVE-2026-152728 · 2.3 LOW — XSS in symfony/ux-icons via Attribute Names That Are Printed Unescaped</title>
+      <link>https://vulnogram.org/CVE-2026-152728</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152728</guid>
+      <description>ux_icon() and &lt;twig:ux:icon&gt; didn&apos;t validate attribute names correctly, and printed them without escaping. A name was rejected only when it wasn&apos;t alphanumeric and had no hyphen. A name that contains a hyphen could then contain any character, close t…</description>
+      <category>Low</category>
+      <pubDate>Wed, 16 Dec 2026 10:38:04 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-152727 · 6 MEDIUM — Unauthorized Entity Changes in symfony/ux-live-component via Nested Paths of Fully Writable Arrays</title>
+      <link>https://vulnogram.org/CVE-2026-152727</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152727</guid>
+      <description>An array LiveProp can be fully writable, with #[LiveProp(writable: true)]. The client can then change, add or remove any key of the array. The client can&apos;t change the properties of an entity, unless the LiveProp lists them as writable. Since 2.19.0,…</description>
       <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:05 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 10:38:03 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-133744 · 6.3 MEDIUM — JsonPath Queries Can Still Hold a Process Through Duplicated Nodes and Repeated Work: Incomplete Fix for CVE-2026-135804</title>
-      <link>https://vulnogram.org/CVE-2026-133744</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133744</guid>
-      <description>The fixes for CVE-2026-135804 (GHSA-cpww-5vpx-72x7) bound the regex work of a JsonCrawler::find() call, and evaluate filters and absolute queries once per call. Chained recursive descent isn&apos;t bounded. Each ..* segment takes the descendants of every…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 10:00:04 GMT</pubDate>
+      <title>CVE-2026-152726 · 2.3 LOW — Transformation Injection in symfony/ux-cloudinary-image via Public IDs That Get Signed as Transformations</title>
+      <link>https://vulnogram.org/CVE-2026-152726</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152726</guid>
+      <description>An attacker who controls a Cloudinary public ID that an application renders can get signed URLs for transformations that the application never asked for. Signed URLs are meant to prevent this. Applications are affected when their DSN sets an api_secr…</description>
+      <category>Low</category>
+      <pubDate>Wed, 16 Dec 2026 10:38:02 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-133743 · 7 HIGH — Inline Fragments Let Untrusted Forwarded Headers Change the URLs of asset() and absolute_url(): Incomplete Fix for CVE-2026-123339</title>
-      <link>https://vulnogram.org/CVE-2026-133743</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133743</guid>
-      <description>The fix for CVE-2026-123339 (GHSA-wg5q-m2ww-f3c9) restores the router context of the main request after an inline fragment, but the cause of that issue is still there. A page can render an inline fragment with render() in Twig, or with an ESI tag whe…</description>
+      <title>CVE-2026-152725 · 2.3 LOW — Temporary Directory Exhaustion in symfony/ux-upload via the Same Upload Submitted Many Times in One Form</title>
+      <link>https://vulnogram.org/CVE-2026-152725</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152725</guid>
+      <description>A user who is allowed to upload files can complete one upload, then submit the token of this upload thousands of times in one form. Each entry makes a local copy of the upload in the temporary directory. Submitting the token of a 1 MB upload 3300 tim…</description>
+      <category>Low</category>
+      <pubDate>Wed, 16 Dec 2026 10:38:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-152724 · 2.3 LOW — Storage Exhaustion in symfony/ux-upload via Failed Completions That Keep the Assembled File</title>
+      <link>https://vulnogram.org/CVE-2026-152724</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152724</guid>
+      <description>A user who is allowed to upload files can send a file once. Then each completion request makes the server store a new full copy of the file. One upload of 100 MiB adds 100 MiB to the storage with every request, at up to one request per second. A conf…</description>
+      <category>Low</category>
+      <pubDate>Wed, 16 Dec 2026 10:38:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-152723 · 7.2 HIGH — Signature Bypass in symfony/ux-upload via a NUL Byte in Upload Tokens</title>
+      <link>https://vulnogram.org/CVE-2026-152723</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152723</guid>
+      <description>A user who is allowed to upload files can change the values of their own upload tokens without knowing the secret that signs them. With the default local storage, one request can delete the completed uploads of all users. A form can also be made to a…</description>
       <category>High</category>
-      <pubDate>Wed, 25 Nov 2026 09:59:54 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 10:37:59 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-133773 · 2.3 LOW — Unbounded Converter Memoisation in twig/markdown-extra Keyed on Template-Controlled Options</title>
-      <link>https://vulnogram.org/CVE-2026-133773</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133773</guid>
-      <description>The html_to_markdown filter of twig/markdown-extra keeps an HtmlConverter for each distinct mapping of options it receives. They&apos;re kept in a static array, with no size limit and no eviction. The options are an argument of the filter. A template that…</description>
+      <title>CVE-2026-152722 · 2.3 LOW — Read-Only Prop Tampering in symfony/ux-live-component via Props From a Parent Replayed on Another Child</title>
+      <link>https://vulnogram.org/CVE-2026-152722</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152722</guid>
+      <description>A child component can declare #[LiveProp(updateFromParent: true)] props. When its parent re-renders, the parent sends the new values of these props to the child. The values are signed, so that the client can&apos;t change them. The signature covered the n…</description>
       <category>Low</category>
-      <pubDate>Tue, 24 Nov 2026 13:07:55 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 10:37:58 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-133772 · 2.3 LOW — Sandbox Tag Allow-List Bypass via the Branch of a `guard` Tag That Isn&apos;t Selected</title>
-      <link>https://vulnogram.org/CVE-2026-133772</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133772</guid>
-      <description>The guard tag compiles only one of its branches, depending on whether a callable exists. The other branch was still parsed, though. The extends, use, macro and block tags in it registered their effects on the template. The sandbox doesn&apos;t see these t…</description>
-      <category>Low</category>
-      <pubDate>Tue, 24 Nov 2026 13:07:54 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133771 · 2.3 LOW — Missing autoescaping for a variable named like a macro import alias of another scope</title>
-      <link>https://vulnogram.org/CVE-2026-133771</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133771</guid>
-      <description>The escaper considered x.attr, x[&apos;key&apos;] and x.method() safe whenever {% import ... as x %} appeared anywhere in the template. Macro calls haven&apos;t needed this rule since Twig 3.0. It only matched ordinary variables that have the name of an alias impor…</description>
-      <category>Low</category>
-      <pubDate>Tue, 24 Nov 2026 13:07:54 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133770 · 2.1 LOW — Sandboxed templates can rewrite application-owned `Markup` objects through their constructor</title>
-      <link>https://vulnogram.org/CVE-2026-133770</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133770</guid>
-      <description>The sandbox allows every method of Twig\Markup objects, including their public constructor. A sandboxed template can therefore call __construct() on any Markup object that it reaches, and replace its content: {% do banner.__construct(&apos;&lt;script&gt;alert(1…</description>
-      <category>Low</category>
-      <pubDate>Tue, 24 Nov 2026 13:07:53 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133769 · 2.3 LOW — Sandbox property allow-list bypass via `html_cva()` variant values</title>
-      <link>https://vulnogram.org/CVE-2026-133769</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133769</guid>
-      <description>Cva::apply() converted the values of variants, default variants and compound variants with (array). These values come from the arguments of html_cva(). A sandboxed template could therefore pass any object of its context, and print the private and pro…</description>
-      <category>Low</category>
-      <pubDate>Tue, 24 Nov 2026 13:07:52 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133768 · 5.3 MEDIUM — Sandbox property allow-list bypass via the `join` filter on non-iterable objects</title>
-      <link>https://vulnogram.org/CVE-2026-133768</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133768</guid>
-      <description>The join filter converted a value that isn&apos;t iterable with (array) $value. For an object, that gives every property, including the private and protected ones. A sandboxed template allowed to use join could therefore print properties that the policy d…</description>
+      <title>CVE-2026-152721 · 5.3 MEDIUM — Open Redirect in symfony/ux-router via Parameters That Make Generated Paths Start With //</title>
+      <link>https://vulnogram.org/CVE-2026-152721</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152721</guid>
+      <description>The JavaScript URL generator of symfony/ux-router can return a path that starts with //, which browsers read as a URL to another host. This happens on a route that starts with a parameter whose requirement accepts /, like /{path} with .+: path(&apos;app_p…</description>
       <category>Medium</category>
-      <pubDate>Tue, 24 Nov 2026 13:07:51 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 10:37:57 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-133767 · 5.3 MEDIUM — Sandbox allow-list and `__toString()` bypass via a dynamic `embed` parent expression</title>
-      <link>https://vulnogram.org/CVE-2026-133767</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133767</guid>
-      <description>When the parent of an embed tag was an expression other than a string or a variable, the sandbox didn&apos;t see that expression. The functions, filters and tests of the expression weren&apos;t checked against the policy, and neither were its conversions to st…</description>
+      <title>CVE-2026-152720 · 5.3 MEDIUM — Open Redirect in symfony/ux-router via Host Parameters That Contain Characters Forbidden in a Host</title>
+      <link>https://vulnogram.org/CVE-2026-152720</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152720</guid>
+      <description>The JavaScript URL generator of symfony/ux-router puts the values of host parameters into the generated URL without checking them. The requirement of a host parameter, [^.]+ by default, accepts characters like /, #, ? and @. With the host {tenant}.ex…</description>
       <category>Medium</category>
-      <pubDate>Tue, 24 Nov 2026 13:07:50 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 10:37:56 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-133766 · 2.3 LOW — Sandbox `__toString()` policy bypass via spread arguments</title>
-      <link>https://vulnogram.org/CVE-2026-133766</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133766</guid>
-      <description>Since Twig 3.28.0, the sandbox skips the toString() check of an argument whose PHP parameter can&apos;t hold a string, like an int. A spread argument was mapped to a single parameter, although it fills every parameter from its position on. A sandboxed tem…</description>
+      <title>CVE-2026-152719 · 2.3 LOW — Information Exposure in symfony/ux-autocomplete via Extra Options Signed for Another Field</title>
+      <link>https://vulnogram.org/CVE-2026-152719</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152719</guid>
+      <description>A form field can pass extra options to its autocomplete endpoint with the extra_options option. The options are signed with kernel.secret (APP_SECRET), so that clients can&apos;t change them. But the signature didn&apos;t depend on the field. The endpoint of a…</description>
       <category>Low</category>
-      <pubDate>Tue, 24 Nov 2026 13:07:49 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 10:37:55 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-133765 · 5.3 MEDIUM — Sandbox `__toString()` policy bypass via assignment and destructuring expressions</title>
-      <link>https://vulnogram.org/CVE-2026-133765</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133765</guid>
-      <description>The sandbox checks that a template may call toString() on an object before converting it to a string. Since Twig 3.23.0, assignments like x = obj, and the destructuring forms [a] = list and {a} = obj, evaluate to the value that they assign. The sandb…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 24 Nov 2026 13:07:48 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-133764 · 2.3 LOW — Sandbox `__toString()` policy bypass via the input of custom tests</title>
-      <link>https://vulnogram.org/CVE-2026-133764</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133764</guid>
-      <description>The sandbox checks that a template may call toString() on an object before converting it to a string. It didn&apos;t check the input of tests. The PHP callable of a test may convert this input to a string, for example when its parameter is typed as string…</description>
+      <title>CVE-2026-152718 · 1.8 LOW — File Write Outside the Project in symfony/ux-toolkit via Existing Symbolic Links: Incomplete Fix for CVE-2026-55878</title>
+      <link>https://vulnogram.org/CVE-2026-152718</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152718</guid>
+      <description>The fix for CVE-2026-55878 (GHSA-p9xj-fpr2-jf2q) makes the ux:install command check that each file of a recipe stays in the destination directory. The check compared paths as strings, but writing a file follows the symbolic links on its path. A kit c…</description>
       <category>Low</category>
-      <pubDate>Tue, 24 Nov 2026 13:07:47 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 10:37:55 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-133763 · 5.3 MEDIUM — Sandbox `__toString()` policy bypass via the `is true` test</title>
-      <link>https://vulnogram.org/CVE-2026-133763</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133763</guid>
-      <description>The sandbox checks that a template may call toString() on an object before converting it to a string. For an object, the is true test evaluates to the object itself, and that result wasn&apos;t checked. A sandboxed template could therefore print an object…</description>
+      <title>CVE-2026-152717 · 2.3 LOW — Exposure of Private Updates in symfony/ux-turbo via Mercure Topics That Collide for Identifiers Made of Associations</title>
+      <link>https://vulnogram.org/CVE-2026-152717</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152717</guid>
+      <description>A logged-in user can receive the private Turbo Stream updates of an entity they can&apos;t access. To do so, they create an entity of their own whose identifier gives the same Mercure topic. They then get the HTML that the application renders for each upd…</description>
+      <category>Low</category>
+      <pubDate>Wed, 16 Dec 2026 10:37:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-152716 · 2.3 LOW — Exposure of Private Updates in symfony/ux-turbo via Mercure Topics That Collide for Composite Identifiers</title>
+      <link>https://vulnogram.org/CVE-2026-152716</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152716</guid>
+      <description>A logged-in user can receive the private Turbo Stream updates of an entity they can&apos;t access. To do so, they create an entity of their own whose composite identifier gives the same Mercure topic. They then get the HTML that the application renders fo…</description>
+      <category>Low</category>
+      <pubDate>Wed, 16 Dec 2026 10:37:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-152715 · 6.9 MEDIUM — Denial of Service in symfony/ux-cropperjs via Unbounded Crop Sizes</title>
+      <link>https://vulnogram.org/CVE-2026-152715</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152715</guid>
+      <description>Anyone who can submit a form with a CropperType field can tie up a PHP worker with one small request. A 10000x10000 crop of an 800x600 image takes about 5 seconds and 400 MB of memory with the GD driver. The cost grows with the square of the size. Cr…</description>
       <category>Medium</category>
-      <pubDate>Tue, 24 Nov 2026 13:07:46 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 10:37:52 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-135804 · 7.5 HIGH 🌩️ — Incomplete Fix for CVE-2026-45756: JsonPath Queries Can Still Hold a Process Through search(), match() and Chained Filters</title>
-      <link>https://vulnogram.org/CVE-2026-135804</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135804</guid>
-      <description>The fix for CVE-2026-45756 lowers pcre.backtrack_limit to 10000 around each preg_match() call of the match() and search() filter functions. That limit applies to one starting position, not to one call. PCRE resets its counter at every position it tri…</description>
+      <title>CVE-2026-152714 · 6.9 MEDIUM — Denial of Service in symfony/ux-cropperjs via Unbounded Crop Offsets With the GD Driver</title>
+      <link>https://vulnogram.org/CVE-2026-152714</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152714</guid>
+      <description>Anyone who can submit a form with a CropperType field can tie up a PHP worker with one small request. A 100x100 crop at (10, 10) takes 0.05 seconds. At (2000000000, 2000000000), it runs until PHP kills the process at max_execution_time, and forever w…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 16 Dec 2026 10:37:51 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-152713 · 6.3 MEDIUM — Denial of Service in symfony/ux-calendar-link via an Endless Loop When Folding Malformed UTF-8</title>
+      <link>https://vulnogram.org/CVE-2026-152713</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152713</guid>
+      <description>Malformed UTF-8 in the text of an event can make the pages that render its .ics link end with a fatal error. 74 consecutive UTF-8 continuation bytes (0x80 to 0xBF) in the title, description, location, URL or reminder description are enough. Each rend…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 16 Dec 2026 10:37:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-152712 · 6.3 MEDIUM — Denial of Service in symfony/ux-autocomplete via Malformed Submits That Make ParentEntityAutocompleteType Load the Whole Table</title>
+      <link>https://vulnogram.org/CVE-2026-152712</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152712</guid>
+      <description>ParentEntityAutocompleteType, deprecated since 2.13, loads the submitted entities when its form is submitted. With the multiple option, the submitted value can be a string instead of a list, like product[tags][autocomplete]=abc, or an empty list. The…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 16 Dec 2026 10:37:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-152711 · 2.1 LOW — CRLF Injection in symfony/ux-calendar-link via Line Breaks in the Event URL Written to ICS Files</title>
+      <link>https://vulnogram.org/CVE-2026-152711</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152711</guid>
+      <description>symfony/ux-calendar-link wrote the URL of an event to the ICS file without escaping it, while it escapes the title, the description and the location. CalendarEvent didn&apos;t validate the URL either. A line break in the URL could then add any line to the…</description>
+      <category>Low</category>
+      <pubDate>Wed, 16 Dec 2026 10:37:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-152710 · 2.3 LOW — Bypass of Field Size and Type Limits in symfony/ux-upload via Live Upload Targets</title>
+      <link>https://vulnogram.org/CVE-2026-152710</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152710</guid>
+      <description>A Live Component property marked #[UploadTarget] accepted any completed upload of its uploader. The max_size and allowed_types options of the UploadType field reach the server only in the signed policy token of the field. A client can leave this toke…</description>
+      <category>Low</category>
+      <pubDate>Wed, 16 Dec 2026 10:37:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-152709 · 6.3 MEDIUM — Authorization Bypass in symfony/ux-live-component via LiveActions Named Like the Mutator of a Prop</title>
+      <link>https://vulnogram.org/CVE-2026-152709</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152709</guid>
+      <description>The client can set the props of a live component in several ways. It can update the writable props in a live request, and the props bound to the URL in the query string. A parent component can also pass its writable props to a child. Symfony&apos;s Proper…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 16 Dec 2026 10:37:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-152708 · 2.3 LOW — Authorization Bypass in symfony/ux-live-component via Edits Saved on the Previous Entity of a LiveProp</title>
+      <link>https://vulnogram.org/CVE-2026-152708</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152708</guid>
+      <description>An entity LiveProp can let the client change both its identity and some of its fields, like #[LiveProp(writable: [LiveProp::IDENTITY, &apos;price&apos;])]. The values of these fields are sent back with the signed props of the component, so that edits are kept…</description>
+      <category>Low</category>
+      <pubDate>Wed, 16 Dec 2026 10:37:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-152707 · 6.3 MEDIUM — Authorization Bypass in symfony/ux-autocomplete via the Default Route of Fields Configured With a Custom Route</title>
+      <link>https://vulnogram.org/CVE-2026-152707</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152707</guid>
+      <description>The route argument of #[AsEntityAutocompleteField], and of #[AsAutocompleteField] since 3.5, makes a field send its requests to another route. The documentation suggests it to put the field under a specific firewall, for example. The default /autocom…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 16 Dec 2026 10:37:44 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-151803 · 2.3 LOW — MarkdownWidget Lets Escape Sequences Written as HTML Entities Reach the Terminal</title>
+      <link>https://vulnogram.org/CVE-2026-151803</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151803</guid>
+      <description>MarkdownWidget strips the control bytes of the text it renders, so that the text can&apos;t send escape sequences to the terminal. But the CommonMark parser decodes HTML entities after that, and the decoded text was written as it is. An entity like &amp;#27;…</description>
+      <category>Low</category>
+      <pubDate>Wed, 16 Dec 2026 08:55:15 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-151746 · 6.3 MEDIUM — Operators Inside String Literals Let Client Values Rewrite JsonPath Filters</title>
+      <link>https://vulnogram.org/CVE-2026-151746</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151746</guid>
+      <description>RFC 9535 lets a JsonPath filter compare a node with a string literal, like $[?@.owner == &quot;alice&quot;]. An application can put a value sent by the client in such a literal, quoted with json_encode(). But the loops that split a filter into its operands did…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 16 Dec 2026 08:55:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-151745 · 2.3 LOW — NoPrivateNetworkHttpClient Makes the Client It Decorates Follow Redirects Despite Its max_redirects Option: Incomplete Fix for CVE-2026-133758</title>
+      <link>https://vulnogram.org/CVE-2026-151745</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151745</guid>
+      <description>NoPrivateNetworkHttpClient follows redirects itself, so that it can check each new host before connecting. The fix for CVE-2026-133758 lets the decorated client apply its own default options again. But the decorator still used its own default for max…</description>
+      <category>Low</category>
+      <pubDate>Wed, 16 Dec 2026 08:55:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-151744 · 8.2 HIGH — The Image Constraint Decodes Images It Already Rejected, Exhausting Memory Outside memory_limit</title>
+      <link>https://vulnogram.org/CVE-2026-151744</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151744</guid>
+      <description>With detectCorrupted, the Image constraint decodes the whole image with GD to check that the image isn&apos;t corrupted. It did so even after maxHeight, minPixels, maxPixels, a ratio or an orientation option had rejected the image. A small PNG can declare…</description>
       <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 24 Nov 2026 08:55:17 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 08:55:12 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-135803 · 9.1 CRITICAL 🌩️ — Filesystem Path Treats Any Prefix Before &quot;://&quot; as a Root, Letting Paths Escape Their Base Directory</title>
-      <link>https://vulnogram.org/CVE-2026-135803</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135803</guid>
-      <description>Most methods of Symfony\Component\Filesystem\Path rely on Path::split(), which takes everything before the first :// as the root of a path. It doesn&apos;t check that this prefix is a URI scheme, so the .. segments in that prefix are never resolved. PHP s…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 24 Nov 2026 08:55:16 GMT</pubDate>
+      <title>CVE-2026-151743 · 2.3 LOW — The target Option of #[Cache] Lets CDNs Cache Responses That the Controller Made Private</title>
+      <link>https://vulnogram.org/CVE-2026-151743</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151743</guid>
+      <description>Symfony 8.2 added targeted cache fields, like CDN-Cache-Control, which tell a given cache how to store a response. The target option of #[Cache] sets these fields. It set them even when the controller made the response private or no-store. A CDN that…</description>
+      <category>Low</category>
+      <pubDate>Wed, 16 Dec 2026 08:55:11 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-135802 · 8.1 HIGH 🌩️ — Generated URLs Can Point to a Host Chosen by the Client</title>
-      <link>https://vulnogram.org/CVE-2026-135802</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135802</guid>
-      <description>When Request::getBaseUrl() does not find the script name at the start of the request URI, it looks for it further into the path. This supports web servers that rewrite every URL to a front controller in a subdirectory. The base URL then kept everythi…</description>
+      <title>CVE-2026-151742 · 6.3 MEDIUM — Compiled Security Expressions Miss Parentheses, Granting Access to Guests With Some Rules</title>
+      <link>https://vulnogram.org/CVE-2026-151742</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151742</guid>
+      <description>Since 8.2, the cache warmup compiles the expressions of access_control rules, of #[IsGranted] attributes and of workflow guards. Outside of debug mode, the application then runs the compiled code. The compiled code of is_fully_authenticated(), is_rec…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 16 Dec 2026 08:55:10 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-151741 · 6.3 MEDIUM — GuzzleHttpHandler Drops CURLOPT_PINNEDPUBLICKEY, Sending Requests Without Checking the Pinned Public Key</title>
+      <link>https://vulnogram.org/CVE-2026-151741</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151741</guid>
+      <description>Guzzle lets applications pin the public key of a server with CURLOPT_PINNEDPUBLICKEY in its curl request option. GuzzleHttpHandler, added in Symfony 8.1, sends Guzzle requests through a Symfony HTTP client. It dropped this option without any error, s…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 16 Dec 2026 08:55:09 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-151740 · 8.2 HIGH — GuzzleHttpHandler Sends the Default Credentials of Its Client to Other Origins on Long Redirect Chains</title>
+      <link>https://vulnogram.org/CVE-2026-151740</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151740</guid>
+      <description>GuzzleHttpHandler, added in Symfony 8.1, sends Guzzle requests through a Symfony HTTP client. It maps Guzzle&apos;s allow_redirects option to max_redirects, so the Symfony client follows the first redirects itself, 5 by default. It removes the credentials…</description>
       <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 24 Nov 2026 08:55:16 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 08:55:08 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-135801 · 7.2 HIGH — Path Rules Enforced in Front of PHP Can Be Bypassed by Appending the Path to the Script Name</title>
-      <link>https://vulnogram.org/CVE-2026-135801</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135801</guid>
-      <description>Since the fix for CVE-2025-64500, Request::getPathInfo() strips the script name from the start of the URL. It does so even when the script name is only the start of a longer path segment. With SCRIPT_NAME set to /index.php, a request to /index.phpadm…</description>
+      <title>CVE-2026-151739 · 2.3 LOW — #[IsCsrfTokenValid] Isn&apos;t Checked by Kernels That Don&apos;t Dispatch Events Named After Controller Attributes</title>
+      <link>https://vulnogram.org/CVE-2026-151739</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151739</guid>
+      <description>Since 8.1, the listeners of controller attributes listen to events named after each attribute. ControllerAttributesListener dispatches these events. When this listener doesn&apos;t exist, the attribute listeners fall back to kernel.controller_arguments. B…</description>
+      <category>Low</category>
+      <pubDate>Wed, 16 Dec 2026 08:55:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-151738 · 8.2 HIGH — The Xml Constraint Lets libxml Process the Document Type of Untrusted Values, Exhausting Memory Outside memory_limit</title>
+      <link>https://vulnogram.org/CVE-2026-151738</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151738</guid>
+      <description>The Xml constraint, added in Symfony 8.1, parses the value with simplexml_load_string() to check that it&apos;s well-formed. libxml processes the internal subset of the document type first. Before libxml 2.11, the entities declared there make parsing cost…</description>
       <category>High</category>
-      <pubDate>Tue, 24 Nov 2026 08:55:15 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 08:55:06 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-133781 · 7.3 HIGH — Build-time Code Execution in @symfony/stimulus-bridge via a Controller Package That Maps Its package.json to a Script</title>
-      <link>https://vulnogram.org/CVE-2026-133781</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133781</guid>
-      <description>The controllers.json loader of @symfony/stimulus-bridge loads the package.json file of each package listed in controllers.json with require(). Node resolves this path through the exports field of the package, which can map ./package.json to a script.…</description>
+      <title>CVE-2026-151737 · 6.3 MEDIUM — Psr18Client, HttplugClient and GuzzleHttpHandler Can Smuggle a Request When a Request Body Forwards a Downloaded Response</title>
+      <link>https://vulnogram.org/CVE-2026-151737</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151737</guid>
+      <description>Since Symfony 7.2, Psr18Client and HttplugClient stream PSR-7 request bodies, and announce StreamInterface::getSize() as their Content-Length. GuzzleHttpHandler does the same since Symfony 8.1. When the body is the stream of a response that Symfony&apos;s…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 16 Dec 2026 08:55:05 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-151736 · 8.7 HIGH — Unclosed Formatting Elements Make HtmlSanitizer Exhaust the Memory on PHP 8.4 and Higher</title>
+      <link>https://vulnogram.org/CVE-2026-151736</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151736</guid>
+      <description>Since Symfony 7.4, HtmlSanitizer uses the native HTML5 parser of PHP 8.4 and higher. As the HTML5 specification says, this parser creates the unclosed formatting elements, like &lt;b&gt;, again in each block that follows them. The specification caps the co…</description>
       <category>High</category>
-      <pubDate>Tue, 24 Nov 2026 08:41:50 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 08:55:04 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-133780 · 7.3 HIGH — @symfony/stimulus-bridge lazy-controller-loader: arbitrary code execution via unsanitized Stimulus magic comments</title>
-      <link>https://vulnogram.org/CVE-2026-133780</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133780</guid>
-      <description>The @symfony/stimulus-bridge npm package includes a Webpack loader called lazy-controller-loader that supports &quot;magic comments&quot; placed above a Stimulus controller import, for example /* stimulusFetch: &apos;lazy&apos; */, to control lazy loading behavior. To r…</description>
-      <category>High</category>
-      <pubDate>Tue, 24 Nov 2026 08:41:49 GMT</pubDate>
+      <title>CVE-2026-151735 · 2.3 LOW — Smsense Notifier Doesn&apos;t Encode the Text of an SMS in Its Request URL, Letting the Text Change the Recipient</title>
+      <link>https://vulnogram.org/CVE-2026-151735</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151735</guid>
+      <description>SmsenseTransport built the query string of its request with sprintf(), from the raw sender, text and phone number. A &amp; or a # in the text could then add parameters to the request, or cut the parameters that follow. For example, the text Hello Bob&amp;to=…</description>
+      <category>Low</category>
+      <pubDate>Wed, 16 Dec 2026 08:55:03 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-133779 · 5.3 MEDIUM — XSS in symfony/ux-icons via Attribute Names That the Sanitizer Reads Differently Than Browsers: Incomplete Fix for CVE-2026-55877</title>
-      <link>https://vulnogram.org/CVE-2026-133779</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133779</guid>
-      <description>The fix for CVE-2026-55877 (GHSA-6v8j-33hc-mv84) sanitizes the SVG of icons before they are rendered inline. The checks matched attribute names as written in the icon, while browsers and the renderer read some names differently. On 2.x, fromFile() ke…</description>
+      <title>CVE-2026-151734 · 6.3 MEDIUM — Clients Can Make CollectionType Skip the Validation of Entries When keep_as_list Is Enabled</title>
+      <link>https://vulnogram.org/CVE-2026-151734</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151734</guid>
+      <description>Since Symfony 7.1, the keep_as_list option of CollectionType renumbers the entries of a submitted collection. ResizeFormListener replaced the entries from the first misplaced one with new forms built after the submission. These forms weren&apos;t submitte…</description>
       <category>Medium</category>
-      <pubDate>Tue, 24 Nov 2026 08:24:12 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 08:55:02 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-133778 · 6.3 MEDIUM — Live Components Configured With a Custom Route Can Still Be Reached Through the Default Route</title>
-      <link>https://vulnogram.org/CVE-2026-133778</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133778</guid>
-      <description>#[AsLiveComponent(route: &apos;...&apos;)] makes a live component send its requests to another route. The documentation suggests it so that the component lives under a specific firewall, for example. The default /_components/{_live_component}/{_live_action} ro…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 24 Nov 2026 08:24:11 GMT</pubDate>
+      <title>CVE-2026-151733 · 2.3 LOW — S/MIME Encrypted Messages Reveal Their Blind Copies to the Other Recipients</title>
+      <link>https://vulnogram.org/CVE-2026-151733</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151733</guid>
+      <description>An S/MIME encrypted message lists the issuer and the serial number of the certificate of each of its recipients, in clear text. SmimeEncryptedMessageListener encrypted one message for all the recipients of the envelope, blind copies included. The rec…</description>
+      <category>Low</category>
+      <pubDate>Wed, 16 Dec 2026 08:55:01 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-133777 · 5.3 MEDIUM — XSS in symfony/ux-icons via SVG Content That Browsers Parse as HTML: Incomplete Fix for CVE-2026-55877</title>
-      <link>https://vulnogram.org/CVE-2026-133777</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133777</guid>
-      <description>The fix for CVE-2026-55877 (GHSA-6v8j-33hc-mv84) sanitizes the SVG of icons before they are rendered inline. Browsers parse an inline &lt;svg&gt; element with the rules of SVG, until they meet a start tag like &lt;p&gt;, &lt;img&gt; or &lt;meta&gt;. They then parse the rest…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 24 Nov 2026 08:24:10 GMT</pubDate>
+      <title>CVE-2026-151732 · 2.1 LOW — HtmlSanitizer Applies No URL Policy to xlink:href on PHP 8.4 and Higher: Incomplete Fix for CVE-2026-48761</title>
+      <link>https://vulnogram.org/CVE-2026-151732</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151732</guid>
+      <description>Since Symfony 7.4, HtmlSanitizer uses the native HTML5 parser of PHP 8.4 and higher. This parser calls the SVG link attribute xlink:href. This name wasn&apos;t in the list of URL attributes, so no URL policy applied to it. MastermindsParser, the parser of…</description>
+      <category>Low</category>
+      <pubDate>Wed, 16 Dec 2026 08:55:00 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-133776 · 5.3 MEDIUM — XSS in symfony/ux-icons via Text That Sanitized Icons Contain Unescaped: Incomplete Fix for CVE-2026-55877</title>
-      <link>https://vulnogram.org/CVE-2026-133776</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133776</guid>
-      <description>The fix for CVE-2026-55877 (GHSA-6v8j-33hc-mv84) sanitizes the SVG of icons before they are rendered inline. When the sanitizer changes an icon, it writes the icon out again as HTML. HTML writes the content of some elements, like &lt;style&gt;, without esc…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 24 Nov 2026 08:24:09 GMT</pubDate>
+      <title>CVE-2026-151731 · 2.3 LOW — HtmlSanitizer Ignores dropElement() and blockElement() for Elements of Another Context When the Default Action Is Allow</title>
+      <link>https://vulnogram.org/CVE-2026-151731</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151731</guid>
+      <description>Since Symfony 7.2, HtmlSanitizerConfig::defaultAction() can keep the elements that the configuration doesn&apos;t list. With HtmlSanitizerAction::Allow, dropElement() and blockElement() are the way to remove dangerous elements, as the documentation says.…</description>
+      <category>Low</category>
+      <pubDate>Wed, 16 Dec 2026 08:54:59 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-133775 · 5.3 MEDIUM — XSS in symfony/ux-icons via Scripts Nested in SVG Style Elements: Incomplete Fix for CVE-2026-55877</title>
-      <link>https://vulnogram.org/CVE-2026-133775</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133775</guid>
-      <description>The fix for CVE-2026-55877 (GHSA-6v8j-33hc-mv84) sanitizes the SVG of icons before they are rendered inline. It removes scripts and event handlers everywhere, except inside &lt;style&gt; elements. Unlike in HTML, the content of an SVG &lt;style&gt; element is pa…</description>
+      <title>CVE-2026-151730 · 6.3 MEDIUM — JsonPath Queries Can Still Hold a Process Through Unions and Filters: Incomplete Fix for CVE-2026-133744</title>
+      <link>https://vulnogram.org/CVE-2026-151730</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151730</guid>
+      <description>The fix for CVE-2026-133744 bounds the work of one JsonCrawler::find() call with a node budget. Some work that a query chosen by the client can repeat wasn&apos;t charged to this budget, or not in full: - Unions, and filters whose operands don&apos;t refer to…</description>
       <category>Medium</category>
-      <pubDate>Tue, 24 Nov 2026 08:24:08 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 08:54:58 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-133774 · 6.3 MEDIUM — Authorization bypass in symfony/ux-live-component via an empty batch action request</title>
-      <link>https://vulnogram.org/CVE-2026-133774</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133774</guid>
-      <description>A live component protected by #[IsGranted], on its class or on its default action, can be rendered by a caller who is not granted access. POST /_components/{name}/_batch is handled by Symfony\UX\LiveComponent\Controller\BatchActionController, which h…</description>
+      <title>CVE-2026-151729 · 6.3 MEDIUM — Crafted JSON Documents Exhaust the Memory or the Time of JsonPath Queries Written by the Application</title>
+      <link>https://vulnogram.org/CVE-2026-151729</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151729</guid>
+      <description>In this flaw, the JsonPath query is written by the developer, and the client only sends the JSON document. Two steps of JsonCrawler::find() used memory or time without charging the node budget that CVE-2026-133744 added: - Converting the nodes found…</description>
       <category>Medium</category>
-      <pubDate>Tue, 24 Nov 2026 08:24:08 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 08:54:57 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-151728 · 6.3 MEDIUM — Security::logout() Doesn&apos;t Destroy a Session That the Application Saved Before</title>
+      <link>https://vulnogram.org/CVE-2026-151728</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151728</guid>
+      <description>Security::logout() dispatches the logout event, and SessionLogoutListener then invalidates the session. When the application saved the session earlier in the request, PHP had no session open anymore. An application can do that with $session-&gt;save() t…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 16 Dec 2026 08:54:56 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-151727 · 2.1 LOW — HtmlSanitizer Keeps the SVG Animations That Set a javascript: Link</title>
+      <link>https://vulnogram.org/CVE-2026-151727</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151727</guid>
+      <description>SVG set and animate elements change an attribute of their parent element, or of the element that their href targets. An animation whose attributeName is href sets the link of this element from its to, values or from attribute. These attributes hold n…</description>
+      <category>Low</category>
+      <pubDate>Wed, 16 Dec 2026 08:54:55 GMT</pubDate>
     </item>
   </channel>
 </rss>

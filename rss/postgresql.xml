@@ -11,7 +11,87 @@
       <title>PostgreSQL — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 06:28:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:04:28 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-145687 · 5.9 MEDIUM — PgBouncer use-after-free when logging too-long user name</title>
+      <link>https://vulnogram.org/CVE-2026-145687</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145687</guid>
+      <description>With log_connections enabled (the default), an unauthenticated remote attacker can make PgBouncer 1.23.0 through 1.26.1 read freed memory, and possibly crash, by sending a large StartupMessage with a too-long user name.</description>
+      <category>Medium</category>
+      <pubDate>Wed, 16 Dec 2026 14:23:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145686 · 7.5 HIGH — PgBouncer denial of service via over-long clear-text password</title>
+      <link>https://vulnogram.org/CVE-2026-145686</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145686</guid>
+      <description>An unauthenticated remote attacker can make PgBouncer before 1.26.2 unresponsive for all clients, or crash it, by sending an over-long clear-text password. This affects clear-text password authentication for users whose stored password is a SCRAM sec…</description>
+      <category>High</category>
+      <pubDate>Wed, 16 Dec 2026 14:23:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145685 · 5.9 MEDIUM — PgBouncer stack buffer overflow in SCRAM client-final-message</title>
+      <link>https://vulnogram.org/CVE-2026-145685</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145685</guid>
+      <description>The fix for CVE-2026-6665 in PgBouncer 1.25.2 was incomplete. A malicious PostgreSQL server that sends a SCRAM server-first-message with a long nonce can still cause a stack buffer overflow of up to 45 bytes in PgBouncer 1.25.2 through 1.26.1.</description>
+      <category>Medium</category>
+      <pubDate>Wed, 16 Dec 2026 14:23:15 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145684 · 8.4 HIGH — PgBouncer use-after-free when killing a database</title>
+      <link>https://vulnogram.org/CVE-2026-145684</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145684</guid>
+      <description>When a database is killed, using KILL or by removing it from the configuration and reloading, PgBouncer before 1.26.2 can leave a waiting client pointing to the freed pool. This leads to a use-after-free and a possible crash.</description>
+      <category>High</category>
+      <pubDate>Wed, 16 Dec 2026 14:23:15 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145683 · 9.9 CRITICAL — PgBouncer releases server connection mid-packet, allowing SQL execution as another user</title>
+      <link>https://vulnogram.org/CVE-2026-145683</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145683</guid>
+      <description>In transaction and statement pooling mode, PgBouncer before 1.26.2 can release a server connection back to the pool while its client is still forwarding a packet to it. The rest of that packet is then sent to whichever server connection next reuses t…</description>
+      <category>Critical</category>
+      <pubDate>Wed, 16 Dec 2026 14:23:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145682 · 8.8 HIGH — PgBouncer client queries can run as auth_user</title>
+      <link>https://vulnogram.org/CVE-2026-145682</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145682</guid>
+      <description>When auth_query is used, PgBouncer before 1.26.2 resumes a client&apos;s login before unlinking it from the auth_user server connection that ran the query. A client that has already sent the rest of its login can finish logging in while still holding that…</description>
+      <category>High</category>
+      <pubDate>Wed, 16 Dec 2026 14:23:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145681 · 8.5 HIGH — PgBouncer double free on out-of-memory while handling Parse message</title>
+      <link>https://vulnogram.org/CVE-2026-145681</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145681</guid>
+      <description>In PgBouncer 1.21.0 through 1.26.1, with prepared statement support enabled, an out-of-memory error while handling a Parse message can cause prepared statement data to be freed twice, and a server connection whose prepared statement state no longer m…</description>
+      <category>High</category>
+      <pubDate>Wed, 16 Dec 2026 14:23:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145680 · 9.8 CRITICAL — PgBouncer SCRAM authentication accepts empty password</title>
+      <link>https://vulnogram.org/CVE-2026-145680</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145680</guid>
+      <description>PgBouncer before 1.26.2 accepts a SCRAM login with an empty password for users whose stored password is empty. This includes users listed in auth_file without a password, users removed from auth_file followed by a reload, and, when auth_user is set,…</description>
+      <category>Critical</category>
+      <pubDate>Wed, 16 Dec 2026 14:23:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145679 · 9.8 CRITICAL — PgBouncer authentication bypass for replication connections with LDAP HBA rules</title>
+      <link>https://vulnogram.org/CVE-2026-145679</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145679</guid>
+      <description>In PgBouncer 1.25.0 through 1.26.1, with auth_type = hba and an HBA file containing ldap rules for non-replication connections, the wrong HBA rule is checked for replication connections. An unauthenticated remote attacker can use this to log in as an…</description>
+      <category>Critical</category>
+      <pubDate>Wed, 16 Dec 2026 14:23:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145678 · 9.1 CRITICAL — PgBouncer accepts &quot;md5&quot; as password when auth_query returns NULL password</title>
+      <link>https://vulnogram.org/CVE-2026-145678</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145678</guid>
+      <description>In PgBouncer 1.6.0 through 1.26.1, when auth_query returns a NULL password for a user, the string &quot;md5&quot; is stored as that user&apos;s password and accepted as valid. With the default auth_query, this applies to roles whose password has expired; with any a…</description>
+      <category>Critical</category>
+      <pubDate>Wed, 16 Dec 2026 14:23:11 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-136498 · 9.9 CRITICAL — PostgreSQL Anonymizer: privilege escalation to superuser via a pg_temp type shadowing an unqualified cast in SECURITY DEFINER functions</title>
       <link>https://vulnogram.org/CVE-2026-136498</link>
@@ -333,91 +413,6 @@
       <description>psqlODBC scans statement text itself to substitute parameters, translate ODBC escapes, join batched statements and rewrite queries for updatable cursors. Where it read the text differently from the server, text the driver took for data ran as SQL, or…</description>
       <category>High</category>
       <pubDate>Wed, 25 Nov 2026 22:25:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136501 · 7.1 HIGH — Positioned writes go to another user&apos;s table through name and case matching</title>
-      <link>https://vulnogram.org/CVE-2026-136501</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136501</guid>
-      <description>To build positioned updates and to describe columns, psqlODBC matches the names in a statement against the catalog. Where it matched differently from the server, it used another table or column: - Table and schema names were compared case-insensitive…</description>
-      <category>High</category>
-      <pubDate>Wed, 25 Nov 2026 22:25:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136500 · 8.1 HIGH — SQL injection with BIG5 aliases and the JOHAB, EUC_TW, EUC_CN and EUC_KR client encodings</title>
-      <link>https://vulnogram.org/CVE-2026-136500</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136500</guid>
-      <description>To escape a bound parameter, or a name passed to a catalog function, psqlODBC has to know where each multibyte character of the client encoding ends. It treated a client encoding named by an alias the server accepts, such as WIN950, Windows950 or big…</description>
-      <category>High</category>
-      <pubDate>Wed, 25 Nov 2026 22:25:44 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136499 · 5.9 MEDIUM — Driver sends application memory to the server or returns it to the caller</title>
-      <link>https://vulnogram.org/CVE-2026-136499</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136499</guid>
-      <description>psqlODBC read memory it had not written, or memory past the end of an application buffer, and sent it to the server or returned it to the application: - Text bound as SQL_C_CHAR to a large-object parameter was read past the end of the application&apos;s b…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 22:25:44 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134848 · 7.4 HIGH 🌩️ — pgjdbc lets a NUL character in a connection property add startup parameters</title>
-      <link>https://vulnogram.org/CVE-2026-134848</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134848</guid>
-      <description>pgjdbc, the PostgreSQL JDBC Driver, does not refuse a NUL character in a startup parameter. The StartupMessage is a list of NUL-terminated strings, so a NUL in the database name, user, currentSchema, options or ApplicationName adds further parameters…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 23 Nov 2026 16:59:18 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134847 · 6.5 MEDIUM 🌩️ — pgjdbc stores a different number for a BigDecimal outside the binary numeric range</title>
-      <link>https://vulnogram.org/CVE-2026-134847</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134847</guid>
-      <description>pgjdbc, the PostgreSQL JDBC Driver, cuts the weight and scale of a BigDecimal to 16 bits when it sends the value in binary, which is the default. The server then stores a different number without an error. For example 999999.99e-262144 is stored as 9…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 23 Nov 2026 16:59:18 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134846 · 6.5 MEDIUM 🌩️ — pgjdbc GSS encryption accepts replayed packets and can stop encrypting</title>
-      <link>https://vulnogram.org/CVE-2026-134846</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134846</guid>
-      <description>pgjdbc, the PostgreSQL JDBC Driver, does not check the token state that GSSContext.unwrap() reports on a GSS-encrypted connection. An attacker on the network path can replay an earlier server packet from the same connection, and the driver accepts it…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 23 Nov 2026 16:59:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134845 · 7.4 HIGH 🌩️ — pgjdbc does not enforce TLS for some ssl, service and DataSource settings</title>
-      <link>https://vulnogram.org/CVE-2026-134845</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134845</guid>
-      <description>pgjdbc, the PostgreSQL JDBC Driver, does not enforce TLS for some settings that ask for it. When sslmode is not set, an ssl value such as 1, on, yes or verify-full gives sslmode=prefer, or no TLS before 42.2.5. A service given in the Properties inste…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 23 Nov 2026 16:59:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134844 · 7.5 HIGH — pgjdbc catalog queries can run objects of other database roles</title>
-      <link>https://vulnogram.org/CVE-2026-134844</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134844</guid>
-      <description>pgjdbc, the PostgreSQL JDBC Driver, uses unqualified operators and functions in the catalog queries of DatabaseMetaData, ResultSetMetaData and TypeInfoCache. A role with CREATE on a schema of the application&apos;s search_path can add an operator with an…</description>
-      <category>High</category>
-      <pubDate>Mon, 23 Nov 2026 16:59:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134843 · 7.5 HIGH — pgjdbc leaves a half-written message on the connection after an unchecked exception</title>
-      <link>https://vulnogram.org/CVE-2026-134843</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134843</guid>
-      <description>pgjdbc, the PostgreSQL JDBC Driver, does not close the connection when an unchecked exception interrupts a request. Part of a Bind message stays in the send buffer, and the server reads the bytes that follow as the rest of it. The bytes of a value up…</description>
-      <category>High</category>
-      <pubDate>Mon, 23 Nov 2026 16:59:15 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134842 · 8.1 HIGH 🌩️ — pgjdbc simple query mode quotes parameters for the wrong standard_conforming_strings value</title>
-      <link>https://vulnogram.org/CVE-2026-134842</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134842</guid>
-      <description>pgjdbc, the PostgreSQL JDBC Driver, can quote a string parameter for the wrong value of standard_conforming_strings when preferQueryMode=simple is set. A statement, trigger or configuration reload can turn the setting off during a session. A paramete…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 23 Nov 2026 16:59:14 GMT</pubDate>
     </item>
   </channel>
 </rss>

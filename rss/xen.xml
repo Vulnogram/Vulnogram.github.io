@@ -11,7 +11,98 @@
       <title>Xen Project — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 06:28:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:04:29 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-142569 — x86: race between update and replacement of a vCPU&apos;s time area</title>
+      <link>https://vulnogram.org/CVE-2026-142569</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142569</guid>
+      <description>x86 guests can register, for each vCPU, an area of their memory which Xen keeps updated with time information. A guest can modify the registration for one vCPU from another vCPU, resulting in an update to the time information in the area. If multiple…</description>
+      <pubDate>Wed, 16 Dec 2026 09:47:44 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142568 — x86/pv: NULL cpu_policy pointer dereference during emulation</title>
+      <link>https://vulnogram.org/CVE-2026-142568</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142568</guid>
+      <description>Xen uses the x86 emulator for various cases when a PV guest hits a fault. Two paths did not set up the input state for the emulator correctly, causing the emulator to fall over a NULL pointer.</description>
+      <pubDate>Wed, 16 Dec 2026 09:47:34 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142567 — x86: Compat XENMEM_increase_reservation can hit BUG()</title>
+      <link>https://vulnogram.org/CVE-2026-142567</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142567</guid>
+      <description>Logic in compat_memory_op() takes the guest 32bit data format, converts it to the 64bit format to pass to the native do_memory_op() hypercall, then converts the results back to the guest&apos;s 32bit format. One check it makes is to confirm that no trunca…</description>
+      <pubDate>Wed, 16 Dec 2026 09:47:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142562 — Arm: incorrect unmap of grants</title>
+      <link>https://vulnogram.org/CVE-2026-142562</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142562</guid>
+      <description>On Arm, Xen does not check that the address given to GNTTABOP_unmap_grant_ref is where the grant is mapped. This allows a domain to keep a granted page mapped in its second stage translation after the grant has been released. No reference to the page…</description>
+      <pubDate>Wed, 16 Dec 2026 09:20:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142560 — x86: use-after-free of grant table v2 status frames</title>
+      <link>https://vulnogram.org/CVE-2026-142560</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142560</guid>
+      <description>Grant tables come in two versions, and domains are permitted to freely change between them (subject to certain constraints). For domains to use the facility, both the &quot;normal&quot; shared pages (applicable to v1 and v2) and the &quot;status&quot; pages (applicable…</description>
+      <pubDate>Wed, 16 Dec 2026 09:20:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-119788 — libxl: OoB write in libxl__ms_vm_genid_set()</title>
+      <link>https://vulnogram.org/CVE-2026-119788</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-119788</guid>
+      <description>The VM Generation ID lives at a fixed position in guest memory chosen by hvmloader, but the HVM_PARAM which hvmloader uses to communicates the location to the toolstack is generally writable by the guest kernel. When libxl comes to update the Generat…</description>
+      <pubDate>Wed, 16 Dec 2026 09:20:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-119787 — x86/NPT: use-after-free due to GFN truncation</title>
+      <link>https://vulnogram.org/CVE-2026-119787</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-119787</guid>
+      <description>When descending NPT page tables, truncation of the incoming GFN can occur, as it is expected that the upper bits are all zero. Due to a missing bounds check they may not be, resulting in P2M and IOMMU mappings to potentially go out of sync: An entry…</description>
+      <pubDate>Wed, 16 Dec 2026 09:20:23 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-119786 — x86: Incorrect IOMMU flushing in XENMEM_add_to_physmap and XEN_DMOP_relocate_memory</title>
+      <link>https://vulnogram.org/CVE-2026-119786</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-119786</guid>
+      <description>For HVM and PVH guests, Xen defers the IOMMU TLB flush done in xenmem_add_to_physmap_one() to its caller xenmem_add_to_physmap() which is used to implement XENMEM_add_to_physmap and XEN_DMOP_relocate_memory hypercalls. However the IOMMU flush done in…</description>
+      <pubDate>Wed, 16 Dec 2026 09:20:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-119784 — init-dom0less: Xenstore entries written with wrong permissions</title>
+      <link>https://vulnogram.org/CVE-2026-119784</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-119784</guid>
+      <description>The init-dom0less helper is used to write Xenstore entries related to domUs which have been started via the dom0less feature at system boot directly by the hypervisor. The Xenstore entries beneath the /local/domain path are all written with the respe…</description>
+      <pubDate>Wed, 16 Dec 2026 09:20:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142561 — x86: XPTI protection incomplete</title>
+      <link>https://vulnogram.org/CVE-2026-142561</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142561</guid>
+      <description>Xen Page Table Isolation (XPTI) was introduced to mitigate the Meltdown vulnerability (XSA-254, CVE-2017-5754). When XPTI is active 64-bit PV guests run on minimal page tables, to prevent them from obtaining information pertaining to other guests by…</description>
+      <pubDate>Wed, 16 Dec 2026 09:19:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-119785 — Xenstore-stubdom: UB in xen-9pfsd can break live update</title>
+      <link>https://vulnogram.org/CVE-2026-119785</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-119785</guid>
+      <description>Xenstore-stubdom uses xen-9pfsd as a file backend during live update. For writing data, xen-9pfsd is using memcpy() to copy the data to be written with potentially overlapping source and destination areas. This is undefined behavior for memcpy().</description>
+      <pubDate>Wed, 16 Dec 2026 09:19:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142566 — x86: HVM guest emulated MMIO access may crash Xen</title>
+      <link>https://vulnogram.org/CVE-2026-142566</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142566</guid>
+      <description>Guest accesses starting within the emulated virtual IO-APIC MMIO window but extending past its end will result in a NULL de-reference, crashing Xen. Userspace guest accesses crossing any emulated MMIO boundary may crash the VM.</description>
+      <pubDate>Wed, 16 Dec 2026 09:19:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142565 — x86: shared info page reference underflow on soft reset</title>
+      <link>https://vulnogram.org/CVE-2026-142565</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142565</guid>
+      <description>The shared info page of a domain belongs to Xen, and is only freed on domain destruction. An HVM or PVH guest can map the page into its physical address space and then release it again using XENMEM_decrease_reservation. This drops the only reference…</description>
+      <pubDate>Wed, 16 Dec 2026 09:18:48 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-119783 — x86: Incorrect ordering of page-freeing and p2m flush</title>
       <link>https://vulnogram.org/CVE-2026-119783</link>
@@ -316,111 +407,6 @@
       <description>[This CNA information record relates to multiple CVEs; the text explains which aspects/vulnerabilities correspond to which CVE.] XAPI can configure different users with different roles, using Role Based Access Control. For more details, see: https://…</description>
       <category>Critical</category>
       <pubDate>Thu, 09 Jul 2026 15:13:22 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-23560 · 9.4 CRITICAL — Multiple RBAC issues in XAPI</title>
-      <link>https://vulnogram.org/CVE-2026-23560</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-23560</guid>
-      <description>[This CNA information record relates to multiple CVEs; the text explains which aspects/vulnerabilities correspond to which CVE.] XAPI can configure different users with different roles, using Role Based Access Control. For more details, see: https://…</description>
-      <category>Critical</category>
-      <pubDate>Thu, 09 Jul 2026 15:12:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-23559 · 9.4 CRITICAL — Multiple RBAC issues in XAPI</title>
-      <link>https://vulnogram.org/CVE-2026-23559</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-23559</guid>
-      <description>[This CNA information record relates to multiple CVEs; the text explains which aspects/vulnerabilities correspond to which CVE.] XAPI can configure different users with different roles, using Role Based Access Control. For more details, see: https://…</description>
-      <category>Critical</category>
-      <pubDate>Thu, 09 Jul 2026 15:09:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-23556 · 9.4 CRITICAL — oxenstored keeps quota related use counts across domain destruction</title>
-      <link>https://vulnogram.org/CVE-2026-23556</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-23556</guid>
-      <description>When oxenstored is tearing a domain down, the node data is cleaned up but the usage counts are leaked. When the domain ID is eventually reused, the new domain can create fewer nodes before beeing deemed to be over quota.</description>
-      <category>Critical</category>
-      <pubDate>Thu, 09 Jul 2026 14:48:56 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2025-58151 · 9.4 CRITICAL — varstored: TOCTOU issues with mapped guest memory</title>
-      <link>https://vulnogram.org/CVE-2025-58151</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2025-58151</guid>
-      <description>varstored is a component of the Xapi toolstack handling UEFI Variables for a VM. It has a communication path with OVMF inside the VM involving mapping a buffer prepared by OVMF. Within varstored, there were insufficient compiler barriers, creating TO…</description>
-      <category>Critical</category>
-      <pubDate>Thu, 09 Jul 2026 14:45:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2025-58146 · 9.4 CRITICAL — XAPI UTF-8 string handling</title>
-      <link>https://vulnogram.org/CVE-2025-58146</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2025-58146</guid>
-      <description>There are multiple issues. 1. Updates to the XAPI database sanitise input strings, but try generating the notification using the unsanitised input. This causes the database&apos;s event thread to terminate and cease further processing. 2. XAPI&apos;s UTF-8 enc…</description>
-      <category>Critical</category>
-      <pubDate>Thu, 09 Jul 2026 14:42:22 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2025-27464 · 9.4 CRITICAL — WinPVDrivers: Excessive permissions on user-exposed devices</title>
-      <link>https://vulnogram.org/CVE-2025-27464</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2025-27464</guid>
-      <description>[This CNA information record relates to multiple CVEs; the text explains which aspects/vulnerabilities correspond to which CVE.] The Windows PV drivers expose various facilities to userspace. Several of these have no security descriptor, and are ther…</description>
-      <category>Critical</category>
-      <pubDate>Thu, 09 Jul 2026 14:35:38 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2025-27463 · 9.4 CRITICAL — WinPVDrivers: Excessive permissions on user-exposed devices</title>
-      <link>https://vulnogram.org/CVE-2025-27463</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2025-27463</guid>
-      <description>[This CNA information record relates to multiple CVEs; the text explains which aspects/vulnerabilities correspond to which CVE.] The Windows PV drivers expose various facilities to userspace. Several of these have no security descriptor, and are ther…</description>
-      <category>Critical</category>
-      <pubDate>Thu, 09 Jul 2026 14:29:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2025-27462 · 9.4 CRITICAL — WinPVDrivers: Excessive permissions on user-exposed devices</title>
-      <link>https://vulnogram.org/CVE-2025-27462</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2025-27462</guid>
-      <description>[This CNA information record relates to multiple CVEs; the text explains which aspects/vulnerabilities correspond to which CVE.] The Windows PV drivers expose various facilities to userspace. Several of these have no security descriptor, and are ther…</description>
-      <category>Critical</category>
-      <pubDate>Thu, 09 Jul 2026 14:27:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-42488 · 8.1 HIGH 🌩️ — x86: mismatched mapcache metadata</title>
-      <link>https://vulnogram.org/CVE-2026-42488</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-42488</guid>
-      <description>Some shadow paging errors paths will switch the page-tables without updating the currently running vCPU reference. This causes a mismatch between the loaded page-tables and the mapcache metadata which can lead to corruption of the mapcache.</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 18 Jun 2026 13:47:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-42490 · 6.5 MEDIUM — domctl lock open to abuse</title>
-      <link>https://vulnogram.org/CVE-2026-42490</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-42490</guid>
-      <description>[This CNA information record relates to multiple CVEs; the text explains which aspects/vulnerabilities correspond to which CVE.] To create and manage guests, domctl operations are used by the control domain, a possible Xenstore domain, or by a domain…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 18 Jun 2026 13:47:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-42489 · 5.3 MEDIUM — domctl lock open to abuse</title>
-      <link>https://vulnogram.org/CVE-2026-42489</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-42489</guid>
-      <description>[This CNA information record relates to multiple CVEs; the text explains which aspects/vulnerabilities correspond to which CVE.] To create and manage guests, domctl operations are used by the control domain, a possible Xenstore domain, or by a domain…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 18 Jun 2026 13:47:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-42487 · 7.9 HIGH — x86 HVM I/O port list traversal</title>
-      <link>https://vulnogram.org/CVE-2026-42487</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-42487</guid>
-      <description>HVM guest I/O port accesses are subject to either emulation or at least translation. Translations are managed by the device model (via XEN_DOMCTL_ioport_mapping), and hence the linked list used may changed at any time. Traversal of those lists (while…</description>
-      <category>High</category>
-      <pubDate>Thu, 18 Jun 2026 13:46:53 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-23558 · 7.8 HIGH — grant table v2 race in status page mapping</title>
-      <link>https://vulnogram.org/CVE-2026-23558</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-23558</guid>
-      <description>The adjustments made for XSA-379 as well as those subsequently becoming XSA-387 still left a race window, when a HVM or PVH guest does a grant table version change from v2 to v1 in parallel with mapping the status page(s) via XENMEM_add_to_physmap. S…</description>
-      <category>High</category>
-      <pubDate>Tue, 19 May 2026 12:49:54 GMT</pubDate>
     </item>
   </channel>
 </rss>
