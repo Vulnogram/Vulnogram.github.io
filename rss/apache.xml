@@ -11,7 +11,182 @@
       <title>Apache Software Foundation — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 04:01:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:53:06 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-145481 — Apache Pinot: Controller resource exhaustion during batch segment metadata archive extraction</title>
+      <link>https://vulnogram.org/CVE-2026-145481</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145481</guid>
+      <description>Apache Pinot versions 1.3.0 through 1.6.0 are affected by uncontrolled resource consumption in the controller. An authenticated user with segment upload permission can cause excessive controller resource use during batch segment metadata archive extr…</description>
+      <pubDate>Thu, 17 Dec 2026 09:48:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144415 — Apache Pinot: Controller schema validation can disclose table metadata before authorization</title>
+      <link>https://vulnogram.org/CVE-2026-144415</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144415</guid>
+      <description>Apache Pinot Controller validates submitted schemas against stored table configuration before enforcing controller authorization. Validation errors can disclose limited table metadata, including table names and types and, in later affected versions,…</description>
+      <pubDate>Thu, 17 Dec 2026 09:47:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-140182 — Apache Pinot: Broker response-store deletions are not confined to the response-store directory</title>
+      <link>https://vulnogram.org/CVE-2026-140182</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140182</guid>
+      <description>Apache Pinot 1.3.0 through 1.6.0 does not consistently confine broker filesystem response-store deletions to the configured response-store directory. The confirmed storage-layer defect can damage data accessible to the broker process or disrupt avail…</description>
+      <pubDate>Thu, 17 Dec 2026 09:46:44 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-140181 — Apache Pinot: Logical-table mapping updates omit authorization on the referenced physical tables</title>
+      <link>https://vulnogram.org/CVE-2026-140181</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140181</guid>
+      <description>Missing authorization in the Apache Pinot controller allows an authenticated user with permission to create or update a logical table to change its mapping without the required permissions on the referenced physical tables. This can change which phys…</description>
+      <pubDate>Thu, 17 Dec 2026 09:45:26 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-140183 — Apache Pinot: Controller resource exhaustion from deeply nested archive paths during segment upload</title>
+      <link>https://vulnogram.org/CVE-2026-140183</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140183</guid>
+      <description>Apache Pinot 0.5.0 through 1.6.0 can spend excessive controller worker time processing deeply nested archive paths during segment uploads. This can delay other controller work. Limit segment uploads to trusted ingestion principals and bound concurren…</description>
+      <pubDate>Thu, 17 Dec 2026 09:45:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-138353 — Apache Pinot: Incorrect dimension-table authorization in single-stage partitioned subqueries</title>
+      <link>https://vulnogram.org/CVE-2026-138353</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-138353</guid>
+      <description>When broker table-level access control is enabled, the Apache Pinot single-stage query engine can omit a dimension table from the authorization checks for a partitioned subquery. An authenticated user with permission to query a source table can infer…</description>
+      <pubDate>Thu, 17 Dec 2026 09:44:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-140191 — Apache Pinot: Unvalidated segment download URIs can disclose file metadata outside the authorized storage location</title>
+      <link>https://vulnogram.org/CVE-2026-140191</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140191</guid>
+      <description>Apache Pinot&apos;s controller did not adequately restrict the storage locations supplied with segment metadata uploads. An uploader may learn the existence or size of files outside the authorized storage location. Where access control is configured, the…</description>
+      <pubDate>Thu, 17 Dec 2026 09:44:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-140184 — Apache Pinot: Materialized-view segment uploads can alter rewritten source-table query results</title>
+      <link>https://vulnogram.org/CVE-2026-140184</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140184</guid>
+      <description>Incorrect authorization in Apache Pinot 1.6.0 allows an authenticated principal with permission to upload data to a managed materialized view to affect the integrity of source-table query results that the broker rewrites to that view. Materialized-vi…</description>
+      <pubDate>Thu, 17 Dec 2026 09:43:37 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-140134 — Apache Pinot: Materialized view creation permits reading source tables without read permission</title>
+      <link>https://vulnogram.org/CVE-2026-140134</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140134</guid>
+      <description>In Apache Pinot 1.6.0, a user who could create or update a materialized view could access data derived from a source table without read permission on that table. Apache Pinot 1.6.1 checks source-table read permissions when a view is created or update…</description>
+      <pubDate>Thu, 17 Dec 2026 09:43:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-140126 — Apache Pinot: Dimension-table row-level security bypass in multi-stage lookup joins</title>
+      <link>https://vulnogram.org/CVE-2026-140126</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140126</guid>
+      <description>Apache Pinot 1.4.0 through 1.6.0 can disclose values from rows excluded by a row-level security policy on an offline dimension table. The issue affects multi-stage lookup joins when broker row-level authorization is enabled, a row policy applies to t…</description>
+      <pubDate>Thu, 17 Dec 2026 09:43:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-148700 — Apache Pinot: Single-stage logical-table queries omit backing-table row policies</title>
+      <link>https://vulnogram.org/CVE-2026-148700</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-148700</guid>
+      <description>Incorrect authorization in the Apache Pinot single-stage query engine can disclose rows excluded by policies on physical tables behind a logical table. This requires an authenticated caller with READ access to the backing tables, a configured logical…</description>
+      <pubDate>Thu, 17 Dec 2026 09:42:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-140174 — Apache Pinot: Time-window segment deletion omits the configured segment-delete authorization check</title>
+      <link>https://vulnogram.org/CVE-2026-140174</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140174</guid>
+      <description>The Apache Pinot controller omits the table-scoped DeleteSegment authorization check for time-window segment deletion. In deployments with a custom action-aware authorization provider, an authenticated caller who has coarse DELETE access on the table…</description>
+      <pubDate>Thu, 17 Dec 2026 09:42:34 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-148701 — Apache Pinot: Groovy query policy bypass on the server gRPC listener</title>
+      <link>https://vulnogram.org/CVE-2026-148701</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-148701</guid>
+      <description>Apache Pinot 0.10.0 through 1.6.0 allows some direct single-stage server gRPC queries to invoke Groovy even when the broker or table query policy disables it. This affects deployments where a client can reach the server query listener and satisfy any…</description>
+      <pubDate>Thu, 17 Dec 2026 09:41:04 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-140135 — Apache Pinot: Multi-stage logical-table queries can read physical tables without read permission</title>
+      <link>https://vulnogram.org/CVE-2026-140135</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140135</guid>
+      <description>Missing authorization in the Apache Pinot multi-stage query engine can expose data from physical tables behind a logical table. In deployments that enforce table permissions, an authenticated user with permission to query a logical table can receive…</description>
+      <pubDate>Thu, 17 Dec 2026 09:40:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-138348 — Apache Pinot: Unsafe handling of time-series query plans in the server worker</title>
+      <link>https://vulnogram.org/CVE-2026-138348</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-138348</guid>
+      <description>Apache Pinot 1.3.0 through 1.6.0 accepts unregistered plan-node types during time-series worker plan deserialization and allows Groovy script functions in time-series leaf expressions. A caller who can submit plans to a worker configured to execute t…</description>
+      <pubDate>Thu, 17 Dec 2026 09:40:26 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-140173 — Apache Pinot: Segment metadata uploads can disclose controller-local file contents through deep-store copying</title>
+      <link>https://vulnogram.org/CVE-2026-140173</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140173</guid>
+      <description>Apache Pinot 0.11.0 through 1.6.0 insufficiently validates copy sources for segment metadata uploads. A caller who can upload segments can cause the controller to copy full contents of files it can read into deep storage using the controller’s creden…</description>
+      <pubDate>Thu, 17 Dec 2026 09:39:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-136456 — Apache Pinot: Broker administration authentication bypass with ZooKeeper-backed Basic Auth</title>
+      <link>https://vulnogram.org/CVE-2026-136456</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136456</guid>
+      <description>Apache Pinot versions 1.0.0 through 1.6.0 have an authentication bypass affecting broker administration when ZooKeeper-backed Basic Auth is enabled on the broker. In Pinot 1.6.0, a caller who can reach the broker administration API without passing an…</description>
+      <pubDate>Thu, 17 Dec 2026 09:39:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-136583 — Apache Pinot: Time-series broker queries can read tables outside the caller’s permissions</title>
+      <link>https://vulnogram.org/CVE-2026-136583</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136583</guid>
+      <description>Apache Pinot 1.3.0 through 1.6.0 can disclose protected time-series results when the time-series query engine is enabled. The engine is disabled by default. A broker user with restricted table permissions can retrieve metric and dimension values from…</description>
+      <pubDate>Thu, 17 Dec 2026 09:38:52 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-138349 — Apache Pinot: Controller privilege escalation through user account management with ZooKeeper-backed Basic Auth</title>
+      <link>https://vulnogram.org/CVE-2026-138349</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-138349</guid>
+      <description>In Apache Pinot 0.12.0 through 1.6.0, controllers configured with ZooKeeper-backed Basic Auth did not consistently require administrator authorization for changes to user accounts. An authenticated non-administrator with access to the relevant contro…</description>
+      <pubDate>Thu, 17 Dec 2026 09:38:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-138350 — Apache Pinot: Ingestion Groovy policy bypass in schema-defined transforms</title>
+      <link>https://vulnogram.org/CVE-2026-138350</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-138350</guid>
+      <description>Apache Pinot 0.10.0 through 1.6.0 inclusive does not enforce the ingestion Groovy setting on transforms defined in schema fields. A user with permission to create or update a table’s schema can cause arbitrary code to run with the permissions of the…</description>
+      <pubDate>Thu, 17 Dec 2026 09:38:09 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-149217 — Apache Pinot: Broker SQL routing debug endpoints can disclose routing metadata without Basic Auth authorization</title>
+      <link>https://vulnogram.org/CVE-2026-149217</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-149217</guid>
+      <description>Apache Pinot 1.6.0 is affected when the broker uses either built-in Basic Auth provider, whether backed by configured principals or ZooKeeper. The broker SQL routing debug endpoints can return routing metadata to callers without valid credentials or…</description>
+      <pubDate>Thu, 17 Dec 2026 09:37:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145482 — Apache Pinot: Stored cursor results can disclose LOOKUP dimension-table data without read permission</title>
+      <link>https://vulnogram.org/CVE-2026-145482</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145482</guid>
+      <description>Apache Pinot 1.6.0 is confirmed affected by an authorization flaw in the broker when serving stored cursor results derived from LOOKUP dimension tables. A caller without permission to read a dimension table may receive stored results derived from tha…</description>
+      <pubDate>Thu, 17 Dec 2026 09:37:04 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-138351 — Apache Pinot: Predictable administrator credentials during ZooKeeper Basic Auth initialization</title>
+      <link>https://vulnogram.org/CVE-2026-138351</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-138351</guid>
+      <description>Apache Pinot 0.11.0 through 1.6.0 uses a fixed bootstrap password when a controller configured for ZooKeeper Basic Auth initializes an empty user store and the operator omits access.control.init.password. The controller creates administrator records…</description>
+      <pubDate>Thu, 17 Dec 2026 09:36:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-138352 — Apache Pinot: Server code execution through untrusted Protobuf decoder artifacts</title>
+      <link>https://vulnogram.org/CVE-2026-138352</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-138352</guid>
+      <description>In Apache Pinot versions 1.2.0 through 1.6.0 inclusive, the Protobuf codegen decoder allowed a realtime table configuration to select a Java JAR from a location writable by an untrusted party. A caller able to configure such a table and supply the JA…</description>
+      <pubDate>Thu, 17 Dec 2026 09:36:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-154630 — Apache Grails GSP Core, Apache Grails Layout, Apache Grails SiteMesh 3, Apache Grails Views Core, Grails GSP, Grails Web SiteMesh, Grails Views Core: Path traversal and resource scheme resolution in layout, view and template names</title>
+      <link>https://vulnogram.org/CVE-2026-154630</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-154630</guid>
+      <description>Improper Limitation of a Pathname to a Restricted Directory (&apos;Path Traversal&apos;) vulnerability in Apache Grails layout, view and template resolution (grails-gsp-core, grails-layout, grails-views-core from 7.0.0-M4 through 7.0.17, from 7.1.0-RC1 through…</description>
+      <pubDate>Thu, 17 Dec 2026 09:32:32 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-152014 · 6.5 MEDIUM 🌩️ — Apache Pekko: HTTP Request Smuggling via Chunked Transfer-Encoding Processing</title>
       <link>https://vulnogram.org/CVE-2026-152014</link>
@@ -232,224 +407,6 @@
       <category>High</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 15 Dec 2026 16:46:18 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-118580 · 9.1 CRITICAL 🌩️ — Apache Tomcat: LockOutRealm bypass via leading and/or trailing space</title>
-      <link>https://vulnogram.org/CVE-2026-118580</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-118580</guid>
-      <description>Improper neutralization of whitespace vulnerability in Apache Tomcat allowed the LockoutRealm to be bypassed. This issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M1 through 9.0.124. The followi…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 15 Dec 2026 16:44:15 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-94232 · 9.8 CRITICAL 🌩️ — Apache Tomcat: Absolute domain name bypass of strict SNI validation</title>
-      <link>https://vulnogram.org/CVE-2026-94232</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-94232</guid>
-      <description>Improper input validation vulnerability in Apache Tomcat due to incomplete fix for CVE-2026-65637. This issue affects Apache Tomcat: from 11.0.25 through 11.0.29, from 10.1.58 through 10.1.62, from 9.0.121 through 9.0.124. Users are recommended to up…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 15 Dec 2026 16:42:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-138316 · 7.5 HIGH 🌩️ — Apache Grails Databinding Core, Grails Databinding: Denial of service via long number texts in data binding</title>
-      <link>https://vulnogram.org/CVE-2026-138316</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-138316</guid>
-      <description>Inefficient Algorithmic Complexity vulnerability in the data binding of Apache Grails Databinding Core from 7.0.0-M4 through 7.0.17, from 7.1.0-RC1 through 7.1.7, from 7.2.0 through 7.2.4, and from 8.0.0-M1 through 8.0.0 allows a remote attacker to h…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 15 Dec 2026 11:14:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-138232 · 7.5 HIGH 🌩️ — Apache Grails Databinding Core, Apache Grails Web Databinding, Apache Grails Controllers, Apache Grails Datamapping Validation, Grails Databinding: Denial of service via JSON numbers with a large exponent in data binding</title>
-      <link>https://vulnogram.org/CVE-2026-138232</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-138232</guid>
-      <description>Inefficient Algorithmic Complexity vulnerability in the data binding and validation of Apache Grails (grails-databinding-core, grails-web-databinding, grails-controllers and grails-datamapping-validation) from 7.0.0-M4 through 7.0.17, from 7.1.0-RC1…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 15 Dec 2026 11:12:40 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-138230 · 7.5 HIGH 🌩️ — Apache Grails Web Common, Grails Web Common: Denial of service via long numbers in JSON parsed by request.JSON or JSON.parse</title>
-      <link>https://vulnogram.org/CVE-2026-138230</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-138230</guid>
-      <description>Inefficient Algorithmic Complexity vulnerability in the JSON parsing of Apache Grails Web Common, which request.JSON and JSON.parse use, from 7.0.0-M4 through 7.0.17, from 7.1.0-RC1 through 7.1.7, from 7.2.0 through 7.2.4, and from 8.0.0-M1 through 8…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 15 Dec 2026 11:11:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129701 · 9.8 CRITICAL 🌩️ — Apache Grails Spring Security REST, Grails Spring Security REST Plugin: Encrypted JWTs are accepted without a signature</title>
-      <link>https://vulnogram.org/CVE-2026-129701</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129701</guid>
-      <description>Improper Verification of Cryptographic Signature vulnerability in the encrypted JWT support of Apache Grails Spring Security REST from 7.0.0-M4 through 7.0.17, from 7.1.0 through 7.1.7, from 7.2.0 through 7.2.4, and from 8.0.0-M1 through 8.0.0 allows…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 15 Dec 2026 11:11:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129108 · 6.1 MEDIUM 🌩️ — Apache Grails Spring Security REST, Grails Spring Security REST Plugin: OAuth login redirects the REST access token to a callback URL from the request</title>
-      <link>https://vulnogram.org/CVE-2026-129108</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129108</guid>
-      <description>URL Redirection to Untrusted Site (&apos;Open Redirect&apos;) vulnerability in the Apache Grails Spring Security REST plugin. When an application configures an OAuth provider, /oauth/authenticate/&lt;provider&gt; accepted any URL in its callback parameter. After the…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 15 Dec 2026 11:10:44 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-118031 · 9.1 CRITICAL 🌩️ — Apache Grails Spring Security, Grails Spring Security Plugin: Missing authorization during startup</title>
-      <link>https://vulnogram.org/CVE-2026-118031</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-118031</guid>
-      <description>Missing Authorization vulnerability in the security filter chain initialization in Apache Grails Spring Security from 7.0.0-M4 before 7.0.18, from 7.1.0 before 7.1.8, from 7.2.0 before 7.2.5, and from 8.0.0-M1 before 8.0.1 on embedded servlet contain…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 15 Dec 2026 11:10:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-113636 · 9.1 CRITICAL 🌩️ — Apache Grails Data Mapping Core: GORM tenant isolation bypass via lookups by id on MongoDB, the in-memory datastore and Neo4j</title>
-      <link>https://vulnogram.org/CVE-2026-113636</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-113636</guid>
-      <description>Authorization Bypass Through User-Controlled Key (tenant isolation bypass) in GORM DISCRIMINATOR multi-tenancy lookups by id (grails-datamapping-core) in Apache Grails 7.0.0 through 7.0.17, 7.1.0-RC1 through 7.1.7, 7.2.0 through 7.2.4, and 8.0.0-M1 t…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 15 Dec 2026 11:09:44 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-113635 · 7.5 HIGH 🌩️ — Apache Grails Data Mapping Core, Apache Grails Data Hibernate 5 Core, Apache Grails Data Hibernate 7 Core: GORM tenant isolation bypass via a tenant resolver that returns null</title>
-      <link>https://vulnogram.org/CVE-2026-113635</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-113635</guid>
-      <description>Incorrect Authorization (tenant isolation bypass) in GORM DISCRIMINATOR multi-tenancy (grails-datamapping-core, grails-data-hibernate5-core and grails-data-hibernate7-core) in Apache Grails 7.0.0 through 7.0.17, 7.1.0-RC1 through 7.1.7, 7.2.0 through…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 15 Dec 2026 11:09:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-113634 · 9.1 CRITICAL 🌩️ — Apache Grails Data Hibernate 5 Core, Apache Grails Data Hibernate 7 Core: GORM for Hibernate tenant isolation bypass via collections, load and proxy</title>
-      <link>https://vulnogram.org/CVE-2026-113634</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-113634</guid>
-      <description>Incorrect Authorization (tenant isolation bypass) in GORM for Hibernate DISCRIMINATOR multi-tenancy (grails-data-hibernate5-core and grails-data-hibernate7-core) in Apache Grails 7.0.0 through 7.0.17, 7.1.0-RC1 through 7.1.7, 7.2.0 through 7.2.4, and…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 15 Dec 2026 11:09:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-113467 · 7.5 HIGH 🌩️ — Apache Grails Data Mapping Core, Apache Grails Data Hibernate 5 Core, Apache Grails Data Hibernate 7 Core: GORM tenant isolation turned off by a resolved tenant id of &quot;DEFAULT&quot;</title>
-      <link>https://vulnogram.org/CVE-2026-113467</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-113467</guid>
-      <description>Incorrect Authorization (tenant isolation bypass) in GORM DISCRIMINATOR multi-tenancy (grails-datamapping-core, grails-data-hibernate5-core and grails-data-hibernate7-core) in Apache Grails 7.0.0 through 7.0.17, 7.1.0-RC1 through 7.1.7, 7.2.0 through…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 15 Dec 2026 11:08:56 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-93663 · 9.1 CRITICAL 🌩️ — Apache Grails Data MongoDB BSON, Apache Grails Data MongoDB Core: GORM for MongoDB query operator injection via Map criterion values</title>
-      <link>https://vulnogram.org/CVE-2026-93663</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-93663</guid>
-      <description>Improper Neutralization of Special Elements in Data Query Logic (NoSQL operator injection) in GORM for MongoDB query handling (grails-data-mongodb-bson and grails-data-mongodb-core) in Apache Grails 7.0.0 through 7.0.16, 7.1.0-RC1 through 7.1.6, 7.2.…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 15 Dec 2026 11:08:41 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-137659 · 7.2 HIGH 🌩️ — Apache Airflow: is_safe_url open redirect bypass via scheme-prefixed triple-slash and double-encoded backslash</title>
-      <link>https://vulnogram.org/CVE-2026-137659</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-137659</guid>
-      <description>The fix for CVE-2026-40961 in Apache Airflow was incomplete. is_safe_url, which checks the post-login redirect target, still accepted scheme-prefixed triple-slash targets (http:///host) and double-encoded backslash targets, and the login endpoints th…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 14 Dec 2026 15:59:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-144932 · 6.1 MEDIUM 🌩️ — Apache OFBiz: Reflected Cross-site Scripting in Order Search via the hideFields Parameter</title>
-      <link>https://vulnogram.org/CVE-2026-144932</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144932</guid>
-      <description>Improper Neutralization of Input During Web Page Generation (&apos;Cross-site Scripting&apos;) in the order search screen of the Order Manager in Apache OFBiz 24.09 before 24.09.08 on all platforms allows a remote attacker to execute arbitrary JavaScript in th…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 14 Dec 2026 13:07:47 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-111983 · 9.1 CRITICAL 🌩️ — Apache JSPWIKI: Blog RSS may disclose ACL-protected entries</title>
-      <link>https://vulnogram.org/CVE-2026-111983</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-111983</guid>
-      <description>Access Control List bypass in Default RSS Generator in Apache JSPWIKI 2.12.5 and earlier and 3.0.0 on all platforms allows access to information that may bypass page level access control lists via the RSS and ATOM feeds (if enabled). Users are recomm…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 14 Dec 2026 12:56:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-144929 · 5.4 MEDIUM — Apache OFBiz: Missing Authorization in Web Analytics Configuration Enables Stored Cross-site Scripting</title>
-      <link>https://vulnogram.org/CVE-2026-144929</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144929</guid>
-      <description>Missing Authorization in the web analytics configuration services in Apache OFBiz 24.09 before 24.09.08 on all platforms allows a remote authenticated back-office user with only view access to the Content application to store JavaScript that runs in…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 14 Dec 2026 12:55:14 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-146860 · 6.5 MEDIUM — Apache Airflow: Connections test endpoint reuses stored credentials with a caller-supplied extra or schema</title>
-      <link>https://vulnogram.org/CVE-2026-146860</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146860</guid>
-      <description>When connection testing is enabled ([core] test_connection, disabled by default), a user allowed to test Connections but not to read their stored secrets could call POST /api/v2/connections/test for an existing Connection with a modified extra, or wi…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 14 Dec 2026 12:54:37 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-146862 · 6.5 MEDIUM — Apache Airflow: Execution API: deferred-task trigger kwargs stored unencrypted in the metadata database</title>
-      <link>https://vulnogram.org/CVE-2026-146862</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146862</guid>
-      <description>Since Airflow 3.0, the trigger kwargs of deferred tasks were written to the metadata database in plaintext instead of being Fernet-encrypted as documented. Anyone who could read the metadata database without holding the Fernet key, such as a read-onl…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 14 Dec 2026 12:54:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-140279 · 7.5 HIGH 🌩️ — Apache Airflow: Logout: revoked API token accepted again when revocation cleanup runs inside the expiry leeway</title>
-      <link>https://vulnogram.org/CVE-2026-140279</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140279</guid>
-      <description>In Apache Airflow, when the periodic revoked-token cleanup ran within `[api_auth] jwt_leeway` (default 10 seconds) of a logged-out token&apos;s expiry, the API accepted that token again. Anyone holding a copy of a user&apos;s token after logout could use it to…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 14 Dec 2026 12:53:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-140278 · 7.5 HIGH 🌩️ — Apache Airflow: Logout revokes only one of several same-named _token cookies</title>
-      <link>https://vulnogram.org/CVE-2026-140278</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140278</guid>
-      <description>In Apache Airflow, logout revoked only one of several same-named `_token` cookies set at different paths (for example after a deployment moved from / to a subpath). An attacker who already held the other token kept API access after the user logged ou…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 14 Dec 2026 12:53:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-140277 · 4.3 MEDIUM — Apache Airflow: HITL detail API returns task instances without Task Instance read</title>
-      <link>https://vulnogram.org/CVE-2026-140277</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140277</guid>
-      <description>In Apache Airflow, the Human-in-the-loop (HITL) detail API endpoints checked only the HITL detail permission and not Task Instance read, so an authenticated user allowed to read HITL details for a Dag could obtain details of task instances they were…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 14 Dec 2026 12:52:55 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-146861 · 6.5 MEDIUM — Apache Airflow: DagWarnings API leaks code from co-located Dags the user cannot read</title>
-      <link>https://vulnogram.org/CVE-2026-146861</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146861</guid>
-      <description>When several Dags are defined in one Dag file, the &quot;runtime varying value&quot; Dag warning quotes the source of every flagged call in that file and is stored on every Dag the file produces. GET /api/v2/dagWarnings returned that text to any user who could…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 14 Dec 2026 12:52:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129508 · 6.5 MEDIUM — Apache Airflow: API: GET /backfills authorizes on the body dag_id but lists backfills for the query dag_id</title>
-      <link>https://vulnogram.org/CVE-2026-129508</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129508</guid>
-      <description>In Apache Airflow, the list backfills API endpoint checked permissions against the Dag named in the request body but returned the backfills of the Dag named in the query string. An authenticated user who could read the runs of any one Dag could read…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 14 Dec 2026 12:51:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-101030 · 6.5 MEDIUM — Apache Airflow: Incomplete redaction allowlist exposes provider-declared Connection extras via the connections API</title>
-      <link>https://vulnogram.org/CVE-2026-101030</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-101030</guid>
-      <description>The Apache Airflow connections API masked secrets in Connection `extra` fields by matching field names against a fixed list, which did not cover several credential fields that providers declare as secrets (for example `kube_config`, `keytab`, `certif…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 14 Dec 2026 12:46:22 GMT</pubDate>
     </item>
   </channel>
 </rss>
