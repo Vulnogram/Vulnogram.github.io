@@ -11,7 +11,31 @@
       <title>Red Hat, Inc. — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Fri, 18 Dec 2026 19:39:38 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 23:36:54 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-13085 · 7.8 HIGH — Packagekit: packagekit: classic dnf upgradesystem distro_id path traversal allows local privilege escalation</title>
+      <link>https://vulnogram.org/CVE-2026-13085</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-13085</guid>
+      <description>A flaw was found in PackageKit when used with the classic DNF backend. UpgradeSystem does not validate the caller-supplied distro_id before using it as release_ver in root-owned cache paths under /var/cache/PackageKit. A local unprivileged user can s…</description>
+      <category>High</category>
+      <pubDate>Fri, 18 Dec 2026 20:58:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-155799 · 5.4 MEDIUM — Dogtag-pki: pki-core: redhat-pki: missing authorization on tps change-status rest endpoints due to fail-open acl filter</title>
+      <link>https://vulnogram.org/CVE-2026-155799</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-155799</guid>
+      <description>A flaw was found in Dogtag PKI&apos;s Token Processing System (TPS). The REST Application Programming Interface (API) Access Control List (ACL) filter treats unmapped resources as unprotected, granting access without proper authorization. An authenticated…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 18 Dec 2026 19:57:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-155490 · 8.5 HIGH — Migration-toolkit-virtualization/mtv-controller-rhel9: migration-toolkit-virtualization/mtv-rhel9-operator: migration toolkit for virtualization: privilege escalation via olmv0 rbac role aggregation</title>
+      <link>https://vulnogram.org/CVE-2026-155490</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-155490</guid>
+      <description>A privilege escalation flaw was found in Migration Toolkit for Virtualization (MTV). Via OLMv0 role aggregation, a namespace-scoped user with edit permissions can access MTV custom resources that the forklift controller and operator process with clus…</description>
+      <category>High</category>
+      <pubDate>Fri, 18 Dec 2026 19:57:42 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-151697 · 8.8 HIGH — Aap-gateway: incorrect privilege assignment and denial of access after aap upgrade due to unset object_ansible_id on imported role assignments</title>
       <link>https://vulnogram.org/CVE-2026-151697</link>
@@ -127,10 +151,11 @@
       <pubDate>Fri, 18 Dec 2026 05:32:25 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-154656 — Rhosdt/opentelemetry-rhel8-operator: rhosdt/opentelemetry-rhel9-operator: opentelemetry-operator: potential privilege escalation due to olmv0 rbac role aggregation</title>
+      <title>CVE-2026-154656 · 6.5 MEDIUM — Rhosdt/opentelemetry-rhel8-operator: rhosdt/opentelemetry-rhel9-operator: opentelemetry-operator: potential privilege escalation due to olmv0 rbac role aggregation</title>
       <link>https://vulnogram.org/CVE-2026-154656</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-154656</guid>
       <description>Source review identified potential cross-namespace configuration disclosure through OpenTelemetry Operator&apos;s injection webhook. A tenant-controlled Pod annotation can reference a collector or instrumentation resource in another namespace and cause it…</description>
+      <category>Medium</category>
       <pubDate>Fri, 18 Dec 2026 01:57:47 GMT</pubDate>
     </item>
     <item>
@@ -391,33 +416,6 @@
       <description>A flaw was found in QEMU&apos;s xHCI controller sysbus variant. The runtime MMIO region is sized for 16 interrupters, but the numintrs property can be set as low as 1. The interrupter register index is not checked against numintrs, allowing a guest to tri…</description>
       <category>Medium</category>
       <pubDate>Thu, 17 Dec 2026 11:33:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-145199 · 7.5 HIGH 🌩️ — Gstreamer1: gstreamer: uncontrolled recursion in caps/value and flv amf metadata parsing leading to stack exhaustion</title>
-      <link>https://vulnogram.org/CVE-2026-145199</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-145199</guid>
-      <description>A flaw was found in GStreamer where uncontrolled recursion in caps/value string parsing and in FLV AMF metadata parsing can lead to stack exhaustion. A remote attacker could trigger this via crafted caps data or a crafted FLV file/stream, causing the…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 17 Dec 2026 10:50:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-127014 · 8.8 HIGH 🌩️ — Gstreamer: gstreamer: memory corruption via crafted mov/mp4 encryption metadata</title>
-      <link>https://vulnogram.org/CVE-2026-127014</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-127014</guid>
-      <description>A flaw was found in GStreamer. By convincing a user to open, play, or generate a thumbnail for a specially crafted MOV or MP4 media file, a remote attacker can trigger a type confusion vulnerability in the media demuxer due to conflicting encryption…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 17 Dec 2026 10:49:53 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-147386 · 9.8 CRITICAL 🌩️ — Wasmtime: cranelift: various jump offsets could overflow at extreme ends of ranges.</title>
-      <link>https://vulnogram.org/CVE-2026-147386</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147386</guid>
-      <description>A flaw was found in Wasmtime&apos;s Cranelift code generator component. An attacker could exploit an overflow vulnerability in jump offset calculations when processing code near extreme memory boundaries. This flaw allows an attacker to cause memory corru…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 17 Dec 2026 08:24:57 GMT</pubDate>
     </item>
   </channel>
 </rss>
