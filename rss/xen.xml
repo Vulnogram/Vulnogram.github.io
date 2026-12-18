@@ -11,68 +11,84 @@
       <title>Xen Project — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Fri, 18 Dec 2026 07:38:28 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:54:33 GMT</lastBuildDate>
     <item>
-      <title>CVE-2026-142569 — x86: race between update and replacement of a vCPU&apos;s time area</title>
+      <title>CVE-2026-142569 · 7.5 HIGH 🌩️ — x86: race between update and replacement of a vCPU&apos;s time area</title>
       <link>https://vulnogram.org/CVE-2026-142569</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142569</guid>
       <description>x86 guests can register, for each vCPU, an area of their memory which Xen keeps updated with time information. A guest can modify the registration for one vCPU from another vCPU, resulting in an update to the time information in the area. If multiple…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
       <pubDate>Wed, 16 Dec 2026 09:47:44 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-142568 — x86/pv: NULL cpu_policy pointer dereference during emulation</title>
+      <title>CVE-2026-142568 · 7.5 HIGH 🌩️ — x86/pv: NULL cpu_policy pointer dereference during emulation</title>
       <link>https://vulnogram.org/CVE-2026-142568</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142568</guid>
       <description>Xen uses the x86 emulator for various cases when a PV guest hits a fault. Two paths did not set up the input state for the emulator correctly, causing the emulator to fall over a NULL pointer.</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
       <pubDate>Wed, 16 Dec 2026 09:47:34 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-142567 — x86: Compat XENMEM_increase_reservation can hit BUG()</title>
+      <title>CVE-2026-142567 · 7.5 HIGH 🌩️ — x86: Compat XENMEM_increase_reservation can hit BUG()</title>
       <link>https://vulnogram.org/CVE-2026-142567</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142567</guid>
       <description>Logic in compat_memory_op() takes the guest 32bit data format, converts it to the 64bit format to pass to the native do_memory_op() hypercall, then converts the results back to the guest&apos;s 32bit format. One check it makes is to confirm that no trunca…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
       <pubDate>Wed, 16 Dec 2026 09:47:29 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-142562 — Arm: incorrect unmap of grants</title>
+      <title>CVE-2026-142562 · 9.8 CRITICAL 🌩️ — Arm: incorrect unmap of grants</title>
       <link>https://vulnogram.org/CVE-2026-142562</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142562</guid>
       <description>On Arm, Xen does not check that the address given to GNTTABOP_unmap_grant_ref is where the grant is mapped. This allows a domain to keep a granted page mapped in its second stage translation after the grant has been released. No reference to the page…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
       <pubDate>Wed, 16 Dec 2026 09:20:46 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-142560 — x86: use-after-free of grant table v2 status frames</title>
+      <title>CVE-2026-142560 · 7.5 HIGH 🌩️ — x86: use-after-free of grant table v2 status frames</title>
       <link>https://vulnogram.org/CVE-2026-142560</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142560</guid>
       <description>Grant tables come in two versions, and domains are permitted to freely change between them (subject to certain constraints). For domains to use the facility, both the &quot;normal&quot; shared pages (applicable to v1 and v2) and the &quot;status&quot; pages (applicable…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
       <pubDate>Wed, 16 Dec 2026 09:20:43 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-119788 — libxl: OoB write in libxl__ms_vm_genid_set()</title>
+      <title>CVE-2026-119788 · 7.3 HIGH — libxl: OoB write in libxl__ms_vm_genid_set()</title>
       <link>https://vulnogram.org/CVE-2026-119788</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-119788</guid>
       <description>The VM Generation ID lives at a fixed position in guest memory chosen by hvmloader, but the HVM_PARAM which hvmloader uses to communicates the location to the toolstack is generally writable by the guest kernel. When libxl comes to update the Generat…</description>
+      <category>High</category>
       <pubDate>Wed, 16 Dec 2026 09:20:27 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-119787 — x86/NPT: use-after-free due to GFN truncation</title>
+      <title>CVE-2026-119787 · 9.8 CRITICAL 🌩️ — x86/NPT: use-after-free due to GFN truncation</title>
       <link>https://vulnogram.org/CVE-2026-119787</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-119787</guid>
       <description>When descending NPT page tables, truncation of the incoming GFN can occur, as it is expected that the upper bits are all zero. Due to a missing bounds check they may not be, resulting in P2M and IOMMU mappings to potentially go out of sync: An entry…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
       <pubDate>Wed, 16 Dec 2026 09:20:23 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-119786 — x86: Incorrect IOMMU flushing in XENMEM_add_to_physmap and XEN_DMOP_relocate_memory</title>
+      <title>CVE-2026-119786 · 9.8 CRITICAL 🌩️ — x86: Incorrect IOMMU flushing in XENMEM_add_to_physmap and XEN_DMOP_relocate_memory</title>
       <link>https://vulnogram.org/CVE-2026-119786</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-119786</guid>
       <description>For HVM and PVH guests, Xen defers the IOMMU TLB flush done in xenmem_add_to_physmap_one() to its caller xenmem_add_to_physmap() which is used to implement XENMEM_add_to_physmap and XEN_DMOP_relocate_memory hypercalls. However the IOMMU flush done in…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
       <pubDate>Wed, 16 Dec 2026 09:20:07 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-119784 — init-dom0less: Xenstore entries written with wrong permissions</title>
+      <title>CVE-2026-119784 · 7.1 HIGH — init-dom0less: Xenstore entries written with wrong permissions</title>
       <link>https://vulnogram.org/CVE-2026-119784</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-119784</guid>
       <description>The init-dom0less helper is used to write Xenstore entries related to domUs which have been started via the dom0less feature at system boot directly by the hypervisor. The Xenstore entries beneath the /local/domain path are all written with the respe…</description>
+      <category>High</category>
       <pubDate>Wed, 16 Dec 2026 09:20:03 GMT</pubDate>
     </item>
     <item>
