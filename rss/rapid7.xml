@@ -11,7 +11,31 @@
       <title>Rapid7, Inc. — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 21:53:09 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:28:41 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-147838 · 7.7 HIGH — Mis-cased paths bypass the fs accessor deny list, exposing other orgs’ filestores and password hashes</title>
+      <link>https://vulnogram.org/CVE-2026-147838</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147838</guid>
+      <description>The fs and fs_sparse accessors need only READ_RESULTS. A deny list keeps VQL users out of /acl, /backups, /config, /orgs, /secrets and /users. That check runs on the path exactly as the user typed it, and the prefix tree is case-sensitive on every OS…</description>
+      <category>High</category>
+      <pubDate>Fri, 18 Dec 2026 00:27:34 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142704 · 8.7 HIGH — collect_client(org_id) leaks another org&apos;s ACL policy into the caller&apos;s org, allowing cross-tenant privilege escalation (endpoint command execution)</title>
+      <link>https://vulnogram.org/CVE-2026-142704</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142704</guid>
+      <description>The VQL function collect_client() accepts org_id. When set, it calls SwitchDefaultOrg() on the query&apos;s shared ServerACLManager before any validation and never restores it. Every later permission check in the same query (artifact_set, collect_client,…</description>
+      <category>High</category>
+      <pubDate>Fri, 18 Dec 2026 00:13:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142705 · 8.7 HIGH — Read-only API client can write and delete filestore files via FSWriteBuffer and FSDelete</title>
+      <link>https://vulnogram.org/CVE-2026-142705</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142705</guid>
+      <description>Release 0.77.4 added two gRPC methods for the remote filestore, FSWriteBuffer and FSDelete. Their permission check lists READ_RESULTS next to DATASTORE_ACCESS, and checkToken treats the listed permissions as alternatives. A principal that only has RE…</description>
+      <category>High</category>
+      <pubDate>Thu, 17 Dec 2026 23:54:40 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-93632 · 5 MEDIUM — Zimbra Collaboration Suite Authenticated Server-Side Request Forgery via Data Source Test Request</title>
       <link>https://vulnogram.org/CVE-2026-93632</link>
@@ -400,31 +424,6 @@
       <description>A local privilege escalation vulnerability in the Zimbra Collaboration Suite (ZCS) MTA package allows the Unix zimbra account to execute arbitrary commands as root. The installed sudo policy permits passwordless root execution of Postfix administrati…</description>
       <category>High</category>
       <pubDate>Fri, 23 Oct 2026 13:33:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-50056 · 7.8 HIGH — Zimbra Collaboration Suite Local Privilege Escalation via zmmailboxdmgr JVM Argument Injection</title>
-      <link>https://vulnogram.org/CVE-2026-50056</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-50056</guid>
-      <description>A local privilege escalation vulnerability in the zmmailboxdmgr launcher of Zimbra Collaboration Suite (ZCS) allows the Unix zimbra account to execute arbitrary commands as root. The passwordless sudo interface accepts JVM arguments that are not adeq…</description>
-      <category>High</category>
-      <pubDate>Fri, 23 Oct 2026 13:30:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-93639 · 8.7 HIGH — Zimbra Collaboration Suite Missing Authorization in ConfigureZimlet Enables Delegated Administrator Privilege Escalation</title>
-      <link>https://vulnogram.org/CVE-2026-93639</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-93639</guid>
-      <description>A missing authorization vulnerability in Zimbra Collaboration Suite (ZCS) allows a delegated administrator with no explicit administrative grants to overwrite global Zimlet configuration through ConfigureZimletRequest. The uploaded configuration can…</description>
-      <category>High</category>
-      <pubDate>Fri, 23 Oct 2026 13:29:25 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-93638 · 6.1 MEDIUM 🌩️ — Zimbra Collaboration Suite Pre-Authentication Reflected Cross-Site Scripting via Login Page zrememberme Parameter</title>
-      <link>https://vulnogram.org/CVE-2026-93638</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-93638</guid>
-      <description>A reflected cross-site scripting vulnerability in the login page of Zimbra Collaboration Suite (ZCS) allows an unauthenticated attacker to execute JavaScript through the zrememberme parameter. A crafted relogin URL selects a two-factor error display…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Fri, 23 Oct 2026 13:28:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
