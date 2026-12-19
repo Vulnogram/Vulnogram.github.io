@@ -11,7 +11,39 @@
       <title>Kubernetes — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Fri, 18 Dec 2026 23:36:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 03:00:24 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-153061 · 8.5 HIGH — cluster-api-provider-azure: AzureClusterIdentity userAssignedIdentityCredentialsPath allows authenticating as another managed identity</title>
+      <link>https://vulnogram.org/CVE-2026-153061</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-153061</guid>
+      <description>Two flaws were discovered in Cluster API Provider Azure (CAPZ) versions 1.19.0 and later affecting AzureClusterIdentity objects of type UserAssignedIdentityCredential: (1) spec.userAssignedIdentityCredentialsPath was not restricted to operator-allowe…</description>
+      <category>High</category>
+      <pubDate>Fri, 18 Dec 2026 23:43:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-153060 · 9.9 CRITICAL — cluster-api-provider-azure: AzureClusterIdentity spec.clientSecret allows reading and using Azure credentials from another namespace</title>
+      <link>https://vulnogram.org/CVE-2026-153060</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-153060</guid>
+      <description>A security issue was discovered in Cluster API Provider Azure (CAPZ) where the namespace field of AzureClusterIdentity.spec.clientSecret was not validated against the identity&apos;s own namespace. On management clusters where non-cluster-admin users can…</description>
+      <category>Critical</category>
+      <pubDate>Fri, 18 Dec 2026 23:42:51 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-153059 · 9.6 CRITICAL — cluster-api-provider-azure: AzureClusterIdentity spec.certPath allows reading arbitrary files from the CAPZ controller pod</title>
+      <link>https://vulnogram.org/CVE-2026-153059</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-153059</guid>
+      <description>A security issue was discovered in Cluster API Provider Azure (CAPZ) versions 1.18.0 and later where setting AzureClusterIdentity.spec.certPath causes the CAPZ controller manager to read an arbitrary file from its own pod filesystem, and the ASO cred…</description>
+      <category>Critical</category>
+      <pubDate>Fri, 18 Dec 2026 23:42:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-150035 · 9.9 CRITICAL — cluster-api-provider-azure: AzureClusterIdentity allowedNamespaces not enforced outside AzureCluster and AzureManagedControlPlane controllers</title>
+      <link>https://vulnogram.org/CVE-2026-150035</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-150035</guid>
+      <description>A security issue was discovered in Cluster API Provider Azure (CAPZ) where AzureClusterIdentity.spec.allowedNamespaces was enforced only in the AzureCluster and AzureManagedControlPlane controllers. Other controllers that convert an AzureClusterIdent…</description>
+      <category>Critical</category>
+      <pubDate>Fri, 18 Dec 2026 23:42:02 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-153332 · 6.7 MEDIUM — @kubernetes/client-node: legacy gcp and azure auth providers bypass ExecCredentialPluginPolicy</title>
       <link>https://vulnogram.org/CVE-2026-153332</link>
@@ -384,38 +416,6 @@
       <description>Ingress nginx annotation injection causes arbitrary command execution.</description>
       <category>High</category>
       <pubDate>Wed, 25 Oct 2023 19:18:57 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2022-4886 · 8.8 HIGH — Ingress-nginx `path` sanitization can be bypassed with `log_format` directive</title>
-      <link>https://vulnogram.org/CVE-2022-4886</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2022-4886</guid>
-      <description>Ingress-nginx `path` sanitization can be bypassed with `log_format` directive.</description>
-      <category>High</category>
-      <pubDate>Wed, 25 Oct 2023 19:18:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2023-1943 · 8 HIGH — Privilege Escalation in kOps using GCE/GCP Provider in Gossip Mode</title>
-      <link>https://vulnogram.org/CVE-2023-1943</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2023-1943</guid>
-      <description>Privilege Escalation in kOps using GCE/GCP Provider in Gossip Mode.</description>
-      <category>High</category>
-      <pubDate>Wed, 11 Oct 2023 23:01:50 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2023-2728 · 6.5 MEDIUM — Bypassing enforce mountable secrets policy imposed by the ServiceAccount admission plugin</title>
-      <link>https://vulnogram.org/CVE-2023-2728</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2023-2728</guid>
-      <description>Users may be able to launch containers that bypass the mountable secrets policy enforced by the ServiceAccount admission plugin when using ephemeral containers. The policy ensures pods running with a service account may only reference secrets specifi…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 03 Jul 2023 20:06:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2023-2727 · 6.5 MEDIUM — Bypassing policies imposed by the ImagePolicyWebhook admission plugin</title>
-      <link>https://vulnogram.org/CVE-2023-2727</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2023-2727</guid>
-      <description>Users may be able to launch containers using images that are restricted by ImagePolicyWebhook when using ephemeral containers. Kubernetes clusters are only affected if the ImagePolicyWebhook admission plugin is used together with ephemeral containers…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 03 Jul 2023 20:05:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
