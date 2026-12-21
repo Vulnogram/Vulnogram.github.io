@@ -11,7 +11,39 @@
       <title>Symfony — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 06:51:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:46:45 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-156288 · 5.3 MEDIUM — Sandbox `__toString()` policy bypass via the array union and arithmetic operators</title>
+      <link>https://vulnogram.org/CVE-2026-156288</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-156288</guid>
+      <description>When the sandbox is enabled, Twig checks that the security policy allows the __toString() method of an object before converting the object to a string. This check applies to the values passed to filters, functions, tests and assignments, but not to t…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 21 Dec 2026 08:21:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-156287 · 7.7 HIGH — Sandbox bypass when renders that use the `sandbox` tag or a sandboxed `include()` run interleaved</title>
+      <link>https://vulnogram.org/CVE-2026-156287</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-156287</guid>
+      <description>The deprecated sandbox tag and the deprecated sandboxed argument of the include() function enabled the sandbox with a single flag. Every render of the environment shared that flag, and leaving the tag or the function cleared it. Two renders of the sa…</description>
+      <category>High</category>
+      <pubDate>Mon, 21 Dec 2026 08:21:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-156286 · 2.3 LOW — Macros, and blocks defined in macros, ignore the strategy of an enclosing autoescape tag</title>
+      <link>https://vulnogram.org/CVE-2026-156286</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-156286</guid>
+      <description>A macro defined inside an autoescape tag was escaped with the default strategy of the template, and ignored that tag: {% autoescape &apos;js&apos; %} {% macro greet(name) %}const name = {{ name }};{% endmacro %} {% endautoescape %} Here, name is escaped for HT…</description>
+      <category>Low</category>
+      <pubDate>Mon, 21 Dec 2026 08:21:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-156285 · 2.3 LOW — Blocks of embed tags ignore the strategy of an enclosing autoescape tag</title>
+      <link>https://vulnogram.org/CVE-2026-156285</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-156285</guid>
+      <description>The blocks of an embed tag were escaped with the default strategy of the template, and ignored an enclosing autoescape tag: {% autoescape &apos;js&apos; %} {% embed &apos;layout.twig&apos; %} {% block content %}const name = {{ name }};{% endblock %} {% endembed %} {% en…</description>
+      <category>Low</category>
+      <pubDate>Mon, 21 Dec 2026 08:21:16 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-153407 · 6.3 MEDIUM — Information Disclosure in symfony/ux-live-component via the Fingerprint of Child Components</title>
       <link>https://vulnogram.org/CVE-2026-153407</link>
@@ -379,38 +411,6 @@
       <description>Since Symfony 7.2, HtmlSanitizerConfig::defaultAction() can keep the elements that the configuration doesn&apos;t list. With HtmlSanitizerAction::Allow, dropElement() and blockElement() are the way to remove dangerous elements, as the documentation says.…</description>
       <category>Low</category>
       <pubDate>Wed, 16 Dec 2026 08:54:59 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-151730 · 6.3 MEDIUM — JsonPath Queries Can Still Hold a Process Through Unions and Filters: Incomplete Fix for CVE-2026-133744</title>
-      <link>https://vulnogram.org/CVE-2026-151730</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151730</guid>
-      <description>The fix for CVE-2026-133744 bounds the work of one JsonCrawler::find() call with a node budget. Some work that a query chosen by the client can repeat wasn&apos;t charged to this budget, or not in full: - Unions, and filters whose operands don&apos;t refer to…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 16 Dec 2026 08:54:58 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-151729 · 6.3 MEDIUM — Crafted JSON Documents Exhaust the Memory or the Time of JsonPath Queries Written by the Application</title>
-      <link>https://vulnogram.org/CVE-2026-151729</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151729</guid>
-      <description>In this flaw, the JsonPath query is written by the developer, and the client only sends the JSON document. Two steps of JsonCrawler::find() used memory or time without charging the node budget that CVE-2026-133744 added: - Converting the nodes found…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 16 Dec 2026 08:54:57 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-151728 · 6.3 MEDIUM — Security::logout() Doesn&apos;t Destroy a Session That the Application Saved Before</title>
-      <link>https://vulnogram.org/CVE-2026-151728</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151728</guid>
-      <description>Security::logout() dispatches the logout event, and SessionLogoutListener then invalidates the session. When the application saved the session earlier in the request, PHP had no session open anymore. An application can do that with $session-&gt;save() t…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 16 Dec 2026 08:54:56 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-151727 · 2.1 LOW — HtmlSanitizer Keeps the SVG Animations That Set a javascript: Link</title>
-      <link>https://vulnogram.org/CVE-2026-151727</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151727</guid>
-      <description>SVG set and animate elements change an attribute of their parent element, or of the element that their href targets. An animation whose attributeName is href sets the link of this element from its to, values or from attribute. These attributes hold n…</description>
-      <category>Low</category>
-      <pubDate>Wed, 16 Dec 2026 08:54:55 GMT</pubDate>
     </item>
   </channel>
 </rss>

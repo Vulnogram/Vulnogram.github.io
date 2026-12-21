@@ -11,7 +11,47 @@
       <title>AISLE Incorporated — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 06:51:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:46:45 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-156671 · 8.8 HIGH — Cursor through 3.35.11 executes command: URIs from attacker-controlled Git commit metadata rendered in trusted Markdown hovers (1-click RCE)</title>
+      <link>https://vulnogram.org/CVE-2026-156671</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-156671</guid>
+      <description>Cursor renders Git commit metadata (author name, author email and commit message) into Markdown hovers for the blame, timeline and source-control graph views with the MarkdownString marked isTrusted=true. The author fields are appended without neutra…</description>
+      <category>High</category>
+      <pubDate>Mon, 21 Dec 2026 16:05:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-156670 · 8.7 HIGH — Elysia before 1.4.30 fails open on Standard Schema validation in dynamic mode (aot:false), letting invalid request data reach route handlers</title>
+      <link>https://vulnogram.org/CVE-2026-156670</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-156670</guid>
+      <description>In Elysia instantiated with aot:false, request and response validation decides failure by comparing the validator result to boolean false. Standard Schema validators (Zod, Valibot and others) do not return false on failure; they return an object carr…</description>
+      <category>High</category>
+      <pubDate>Mon, 21 Dec 2026 16:05:51 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-156669 · 8.8 HIGH — Elysia 1.4.22 before 1.4.31 skips lifecycle hooks for mount()-registered routes in dynamic mode (aot:false), bypassing onBeforeHandle guards</title>
+      <link>https://vulnogram.org/CVE-2026-156669</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-156669</guid>
+      <description>mount() registers a catch-all route. When aot is false, the dynamic handler answers a mounted route through an early return that runs before the lifecycle, so onBeforeHandle, derive, resolve, onTransform and onAfterHandle never execute for mounted ro…</description>
+      <category>High</category>
+      <pubDate>Mon, 21 Dec 2026 16:05:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-156668 · 4.8 MEDIUM — AppArmor libapparmor before 6.0.0-alpha3 writes one byte past a heap buffer in aa_query_link_path_len() (off-by-one)</title>
+      <link>https://vulnogram.org/CVE-2026-156668</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-156668</guid>
+      <description>aa_query_link_path_len() in libraries/libapparmor/src/kernel.c builds a query of the form &lt;cmd&gt;&lt;label&gt;\0&lt;class&gt;&lt;link&gt;\0&lt;target&gt; but computes the allocation size without the one-byte AA_CLASS_FILE class marker it then writes. The allocation is one byt…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 21 Dec 2026 16:05:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-156667 · 8.3 HIGH — Elysia 1.4.0 before 1.4.28 does not merge app-level cookie config into per-route cookie validators, dropping the signing secret and HttpOnly/Secure attributes</title>
+      <link>https://vulnogram.org/CVE-2026-156667</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-156667</guid>
+      <description>In composeHandler, the per-route cookie validator config was merged with itself (mergeCookie(validator.cookie.config, validator.cookie?.config ?? {})) instead of with the application-level cookie config. As a result, a route that declares a cookie sc…</description>
+      <category>High</category>
+      <pubDate>Mon, 21 Dec 2026 16:05:42 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-144471 · 9.1 CRITICAL — dcm4che through 5.35.2 Arbitrary File Write via StoreSCP SOP Instance UID Path Traversal</title>
       <link>https://vulnogram.org/CVE-2026-144471</link>
@@ -371,46 +411,6 @@
       <description>FFmpeg 7.1 through 9.1 contains a heap out-of-bounds read vulnerability in query_formats() in libavfilter/af_headphone.c that constrains only the first HRIR input to stereo, while convert_coeffs() treats every HRIR input as interleaved stereo. Attack…</description>
       <category>Medium</category>
       <pubDate>Sun, 13 Dec 2026 01:46:47 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-151029 · 7.3 HIGH — FFmpeg through 9.1 Heap Out-of-Bounds Write via showfreqs Filter Channel Selection</title>
-      <link>https://vulnogram.org/CVE-2026-151029</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151029</guid>
-      <description>FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability in plot_freq() in libavfilter/avf_showfreqs.c that positions each channel in separate mode by its input index while dividing the height by the number of drawn channels. Attackers wh…</description>
-      <category>High</category>
-      <pubDate>Sun, 13 Dec 2026 01:46:44 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-151028 · 6.9 MEDIUM — FFmpeg through 9.1 Out-of-Bounds Read via vaguedenoiser Filter Tiny Frames</title>
-      <link>https://vulnogram.org/CVE-2026-151028</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151028</guid>
-      <description>FFmpeg through 9.1 contains an out-of-bounds read vulnerability in config_input() in libavfilter/vf_vaguedenoiser.c that lets the number of transform steps become negative for planes 2 pixels or smaller. In builds configured with --enable-gpl, attack…</description>
-      <category>Medium</category>
-      <pubDate>Sun, 13 Dec 2026 01:46:40 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-151027 · 2.5 LOW — FFmpeg 8.1 through 9.1 Stack Memory Disclosure via drawvg Procedure Arguments</title>
-      <link>https://vulnogram.org/CVE-2026-151027</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151027</guid>
-      <description>FFmpeg 8.1 through 9.1 contains a use of uninitialized memory vulnerability in vgs_eval() in libavfilter/vf_drawvg.c that sets only the numeric value of numeric procedure arguments and leaves the matching color slot uninitialized. Attackers who can s…</description>
-      <category>Low</category>
-      <pubDate>Sun, 13 Dec 2026 01:46:37 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-151026 · 5.7 MEDIUM — FFmpeg through 9.1 NULL Pointer Dereference via mcompand Filter Band Delay</title>
-      <link>https://vulnogram.org/CVE-2026-151026</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151026</guid>
-      <description>FFmpeg through 9.1 contains a NULL pointer dereference vulnerability in config_output() in libavfilter/af_mcompand.c that converts each band delay multiplied by the sample rate to an int without checking that it is finite and in range. Attackers who…</description>
-      <category>Medium</category>
-      <pubDate>Sun, 13 Dec 2026 01:46:33 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-151025 · 7.3 HIGH — FFmpeg 3.0 through 9.1 Heap Out-of-Bounds Access via stereo3d Filter Previous Frame Stride</title>
-      <link>https://vulnogram.org/CVE-2026-151025</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-151025</guid>
-      <description>FFmpeg 3.0 through 9.1 contains a heap out-of-bounds access vulnerability in filter_frame() in libavfilter/vf_stereo3d.c that offsets the views taken from the previous frame using the current frame&apos;s linesize. Attackers who supply stereo video whose…</description>
-      <category>High</category>
-      <pubDate>Sun, 13 Dec 2026 01:46:30 GMT</pubDate>
     </item>
   </channel>
 </rss>

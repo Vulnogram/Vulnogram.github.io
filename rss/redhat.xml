@@ -11,7 +11,56 @@
       <title>Red Hat, Inc. — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 06:51:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:46:44 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-148288 · 8.2 HIGH 🌩️ — Iperf3: iperf3: unauthenticated remote out-of-bounds write via int64 json to int32 settings truncation</title>
+      <link>https://vulnogram.org/CVE-2026-148288</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-148288</guid>
+      <description>iperf3 before the fix for JSON parameter parsing validates some peer-controlled numeric values as 64-bit integers and then stores them into 32-bit settings fields (including blksize and GRO/GSO buffer sizes). A remote unauthenticated client can send…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Mon, 21 Dec 2026 14:49:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-156504 · 6.8 MEDIUM — Github.com/cri-o/crio-credential-provider: crio-credential-provider: tls certificate verification disabled while sending service-account token to the kubernetes api server</title>
+      <link>https://vulnogram.org/CVE-2026-156504</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-156504</guid>
+      <description>A flaw was found in crio-credential-provider, where TLS certificate verification is disabled while communicating with the Kubernetes API server. An adjacent-network attacker could intercept the connection and expose or modify service-account credenti…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 21 Dec 2026 14:48:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-155589 · 5.5 MEDIUM — Sssd: asn.1 type confusion in libsss_certmap pkinit san parsing</title>
+      <link>https://vulnogram.org/CVE-2026-155589</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-155589</guid>
+      <description>A flaw was found in SSSD&apos;s certificate mapping library (libsss_certmap). A local user can cause a Denial of Service (DoS) by submitting a specially crafted X.509 digital certificate containing malformed data structures. When processing certificate ma…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 21 Dec 2026 14:48:23 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-85465 · 7.4 HIGH 🌩️ — Quay-bridge-operator: quay-bridge-operator: tls certificate verification unconditionally disabled for quay api client carrying superuser token</title>
+      <link>https://vulnogram.org/CVE-2026-85465</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-85465</guid>
+      <description>A flaw was found in quay-bridge-operator. The operator unconditionally disables Transport Layer Security (TLS) certificate verification for its Quay API client, even when configured to enforce secure connections. This vulnerability allows a remote at…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Mon, 21 Dec 2026 14:20:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-2353 · 7.2 HIGH — Rhoai: rhoai operators: information disclosure and privilege escalation via overly permissive rbac permissions</title>
+      <link>https://vulnogram.org/CVE-2026-2353</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-2353</guid>
+      <description>A flaw was found in the Red Hat Openshift AI (RHOAI). Operators are deployed with overly permissive cluster-wide Role-Based Access Control (RBAC) permissions. A local user with an edit role in the redhat-ods-applications namespace can exploit this to…</description>
+      <category>High</category>
+      <pubDate>Mon, 21 Dec 2026 13:58:05 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-156592 — Amq-streams/console-rhel9-operator: console: potential privilege escalation due to olmv0 rbac role aggregation</title>
+      <link>https://vulnogram.org/CVE-2026-156592</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-156592</guid>
+      <description>Source review identified potential privilege escalation in StreamsHub Console Operator. A tenant-created Console can cause ServiceAccounts in its namespace to receive cluster-scoped permissions, including resource reads and Kafka changes. Optional or…</description>
+      <pubDate>Mon, 21 Dec 2026 13:58:01 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-156000 — Rhtas/policy-controller-rhel9-operator: policy-controller-operator: potential privilege escalation due to olmv0 rbac role aggregation</title>
       <link>https://vulnogram.org/CVE-2026-156000</link>
@@ -367,54 +416,6 @@
       <description>A flaw was found in QEMU&apos;s virtio-gpu device emulation. A VirtIO-GPU control request containing fewer than the 24 bytes required for a virtio_gpu_ctrl_hdr can leave command data partially initialized. If the guest sets VIRTIO_GPU_FLAG_FENCE in the su…</description>
       <category>Low</category>
       <pubDate>Thu, 17 Dec 2026 11:39:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-18204 · 3.8 LOW — Qemu-kvm: usb-ccid bulkin ring-slot reuse leaks host heap into guest via oob read</title>
-      <link>https://vulnogram.org/CVE-2026-18204</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-18204</guid>
-      <description>A flaw was found in QEMU&apos;s usb-ccid (CCID smart card reader) device emulation. The ccid_reserve_recv_buf() function hands out a slot from the bulk_in_pending ring and overwrites the slot&apos;s len but never resets the slot&apos;s pos cursor. A guest can arran…</description>
-      <category>Low</category>
-      <pubDate>Thu, 17 Dec 2026 11:39:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-132127 · 3.8 LOW — Qemu-kvm: spapr_vscsi guest-controlled cdb_offset out-of-bounds read</title>
-      <link>https://vulnogram.org/CVE-2026-132127</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-132127</guid>
-      <description>A guest-controlled cdb_offset value in the SRP information unit is not bounds-checked before being used in vscsi_fetch_desc(). A malicious guest can set a large cdb_offset to make the PAPR virtual SCSI adapter read past the end of its fixed-size IU b…</description>
-      <category>Low</category>
-      <pubDate>Thu, 17 Dec 2026 11:39:25 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-63318 · 3.2 LOW — Qemu-kvm: 9pfs: readonly o_trunc/o_append bypass via 9p2000.u flag mismatch</title>
-      <link>https://vulnogram.org/CVE-2026-63318</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-63318</guid>
-      <description>A flaw was found in QEMU&apos;s 9pfs filesystem passthrough. The readonly check tests the raw 9P open mode byte against Linux O_TRUNC/O_APPEND constants, but 9P2000.u uses different flag values. The bitwise check always passes, allowing a guest to truncat…</description>
-      <category>Low</category>
-      <pubDate>Thu, 17 Dec 2026 11:39:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-63109 · 3.2 LOW — Qemu-kvm: virtio-gpu: blob scanout heap oob read via unchecked stride</title>
-      <link>https://vulnogram.org/CVE-2026-63109</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-63109</guid>
-      <description>A flaw was found in QEMU&apos;s virtio-gpu device. The blob scanout path validates that offset + stride * height is within blob_size but does not verify that stride is at least width * bytes_per_pixel. A guest can set a very small stride with a large widt…</description>
-      <category>Low</category>
-      <pubDate>Thu, 17 Dec 2026 11:39:14 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-66899 · 5.6 MEDIUM — Qemu-kvm: virtio-balloon free-page-hint bh use-after-free during pcie hot-unplug</title>
-      <link>https://vulnogram.org/CVE-2026-66899</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-66899</guid>
-      <description>A flaw was found in QEMU&apos;s virtio-balloon device. When a guest triggers PCIe hot-unplug while the free-page-hint bottom half is running on an IOThread, the BH deletion is asynchronous and does not wait for an already-running callback to finish. The s…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 17 Dec 2026 11:37:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-66022 · 5.6 MEDIUM — Qemu-kvm: virtio-net dma reentrancy guard uses wrong devicestate, bypassing mmio reentrancy protection</title>
-      <link>https://vulnogram.org/CVE-2026-66022</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-66022</guid>
-      <description>A flaw was found in QEMU&apos;s virtio-net device. The TX bottom half uses qemu_bh_new_guarded() with the virtio-net device guard instead of the virtio-pci transport guard, allowing a guest to bypass the DMA reentrancy protection introduced by the CVE-202…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 17 Dec 2026 11:37:28 GMT</pubDate>
     </item>
   </channel>
 </rss>
