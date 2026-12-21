@@ -11,117 +11,139 @@
       <title>Gitea Limited — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 16:46:44 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:43:52 GMT</lastBuildDate>
     <item>
-      <title>CVE-2026-78035 — Gitea Terraform state disclosure through owner visibility</title>
+      <title>CVE-2026-78035 · 7.5 HIGH 🌩️ — Gitea Terraform state disclosure through owner visibility</title>
       <link>https://vulnogram.org/CVE-2026-78035</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-78035</guid>
       <description>The Gitea Terraform state registry granted read access to a state to anyone who could see the state&apos;s owner. For public users and organizations, which is the default for new organizations, anonymous visitors could download the current and earlier Ter…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
       <pubDate>Fri, 18 Dec 2026 22:13:57 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-72504 — Gitea command execution through push mirror LFS sync</title>
+      <title>CVE-2026-72504 · 6.3 MEDIUM — Gitea command execution through push mirror LFS sync</title>
       <link>https://vulnogram.org/CVE-2026-72504</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-72504</guid>
       <description>Gitea accepted a push mirror address with an `http:` scheme and no host name as a remote URL, but the LFS step of the mirror sync treated that address as a local filesystem path. On instances with the LFS server and push mirrors enabled, a registered…</description>
+      <category>Medium</category>
       <pubDate>Fri, 18 Dec 2026 22:13:43 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-155485 — Gitea package API private package existence disclosure</title>
+      <title>CVE-2026-155485 · 5.3 MEDIUM 🌩️ — Gitea package API private package existence disclosure</title>
       <link>https://vulnogram.org/CVE-2026-155485</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-155485</guid>
       <description>The package API under `/api/v1/packages/{owner}/{type}/{name}` looked up the requested package or version before checking whether the caller may access the owner&apos;s packages, and answered 403 when it existed and 404 when it did not. A signed-in user w…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
       <pubDate>Fri, 18 Dec 2026 22:13:08 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-155477 — Gitea TOTP passcode replay with added whitespace</title>
+      <title>CVE-2026-155477 · 8.1 HIGH — Gitea TOTP passcode replay with added whitespace</title>
       <link>https://vulnogram.org/CVE-2026-155477</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-155477</guid>
       <description>The TOTP single-use check compared the passcode as submitted, while passcode validation ignored surrounding whitespace, so an already used passcode was accepted again when whitespace was added around it. An attacker who knows a user&apos;s password and ha…</description>
+      <category>High</category>
       <pubDate>Fri, 18 Dec 2026 22:13:07 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-154986 — Gitea LFS endpoint file existence oracle in migrations and mirrors</title>
+      <title>CVE-2026-154986 · 3.3 LOW — Gitea LFS endpoint file existence oracle in migrations and mirrors</title>
       <link>https://vulnogram.org/CVE-2026-154986</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-154986</guid>
       <description>When a migration or pull mirror was given an LFS endpoint that is a local path, Gitea checked whether the path exists on the server before checking whether the user may import local paths, and reported a missing path differently from an existing one.…</description>
+      <category>Low</category>
       <pubDate>Fri, 18 Dec 2026 22:13:00 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-154985 — Gitea blocked user keeps repository collaborator access</title>
+      <title>CVE-2026-154985 · 8.8 HIGH — Gitea blocked user keeps repository collaborator access</title>
       <link>https://vulnogram.org/CVE-2026-154985</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-154985</guid>
       <description>When a Gitea user or organization blocked a user, the blocked user&apos;s collaborations on the blocker&apos;s repositories were removed in pages of 25, but every other page was skipped. A blocked user who had been a collaborator on more than 25 repositories o…</description>
+      <category>High</category>
       <pubDate>Fri, 18 Dec 2026 22:12:59 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-154332 — Gitea SSH-signed commits shown as trusted for non-collaborators</title>
+      <title>CVE-2026-154332 · 6.5 MEDIUM — Gitea SSH-signed commits shown as trusted for non-collaborators</title>
       <link>https://vulnogram.org/CVE-2026-154332</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-154332</guid>
       <description>Under the Collaborator and Collaborator+Committer trust models, the collaborator check was only applied to GPG signatures, so valid SSH signatures by a registered user who is not a collaborator of the repository were shown as trusted. A commit signed…</description>
+      <category>Medium</category>
       <pubDate>Fri, 18 Dec 2026 22:12:57 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-154316 — Gitea Actions token publishes undeletable packages under system user</title>
+      <title>CVE-2026-154316 · 6.5 MEDIUM — Gitea Actions token publishes undeletable packages under system user</title>
       <link>https://vulnogram.org/CVE-2026-154316</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-154316</guid>
       <description>The package registry treated the token of a running Gitea Actions job as the owner of the package namespace of the built-in `gitea-actions` system user, without checking the job&apos;s token permissions. A user who can get one workflow job running, which…</description>
+      <category>Medium</category>
       <pubDate>Fri, 18 Dec 2026 22:12:55 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-154311 — Gitea Actions run list CPU exhaustion through repeated run IDs</title>
+      <title>CVE-2026-154311 · 9.4 CRITICAL 🌩️ — Gitea Actions run list CPU exhaustion through repeated run IDs</title>
       <link>https://vulnogram.org/CVE-2026-154311</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-154311</guid>
       <description>The partial refresh of the Gitea Actions run list accepted any number of run IDs from the client, repeats included, and re-validated and rendered the jobs of a run once per entry. Against a public repository with a pending workflow run that has many…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
       <pubDate>Fri, 18 Dec 2026 22:12:54 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-154305 — Gitea stale approval bypass through reverting pull request push</title>
+      <title>CVE-2026-154305 · 7.5 HIGH 🌩️ — Gitea stale approval bypass through reverting pull request push</title>
       <link>https://vulnogram.org/CVE-2026-154305</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-154305</guid>
       <description>To decide whether a push changed a pull request, Gitea used a combined diff of the new head, the old head and the merge base, which does not notice a file set back to the old head&apos;s or the merge base&apos;s version, and it treated a push whose merge base…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
       <pubDate>Fri, 18 Dec 2026 22:12:52 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-154288 — Gitea npm package publish CPU exhaustion through unlimited dist-tags</title>
+      <title>CVE-2026-154288 · 4.3 MEDIUM — Gitea npm package publish CPU exhaustion through unlimited dist-tags</title>
       <link>https://vulnogram.org/CVE-2026-154288</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-154288</guid>
       <description>The npm package registry stored every key of a published package&apos;s dist-tags object without a limit, and storing each tag cost more the more tags had already been stored. Any user who can publish npm packages to a namespace, such as their own, could…</description>
+      <category>Medium</category>
       <pubDate>Fri, 18 Dec 2026 22:12:51 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-154282 — Gitea package registry access by disabled site admins</title>
+      <title>CVE-2026-154282 · 8.8 HIGH — Gitea package registry access by disabled site admins</title>
       <link>https://vulnogram.org/CVE-2026-154282</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-154282</guid>
       <description>The package registry (/api/packages and /v2) did not check whether an authenticated account was deactivated or prohibited from signing in, and its site admin override skipped the access check that would otherwise refuse such accounts. A site admin ac…</description>
+      <category>High</category>
       <pubDate>Fri, 18 Dec 2026 22:12:49 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-154261 — Gitea user settings API ignores disabled full name changes</title>
+      <title>CVE-2026-154261 · 6.5 MEDIUM — Gitea user settings API ignores disabled full name changes</title>
       <link>https://vulnogram.org/CVE-2026-154261</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-154261</guid>
       <description>When an administrator disables the change_full_name feature through [admin] USER_DISABLED_FEATURES or EXTERNAL_USER_DISABLE_FEATURES, the profile form refuses a new full name, but the user settings API (PATCH /api/v1/user/settings) did not check this…</description>
+      <category>Medium</category>
       <pubDate>Fri, 18 Dec 2026 22:12:45 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-154208 — Gitea repository page resource exhaustion through long commit messages</title>
+      <title>CVE-2026-154208 · 7.5 HIGH 🌩️ — Gitea repository page resource exhaustion through long commit messages</title>
       <link>https://vulnogram.org/CVE-2026-154208</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-154208</guid>
       <description>The repository file list rendered the full first line of the latest commit message for every file row, and the commit body was also rendered in full, without a length limit. A user who can push to a public repository, including one they create, could…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
       <pubDate>Fri, 18 Dec 2026 22:12:43 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-152618 — Gitea Actions job log memory exhaustion through repeated log cursors</title>
+      <title>CVE-2026-152618 · 6.5 MEDIUM — Gitea Actions job log memory exhaustion through repeated log cursors</title>
       <link>https://vulnogram.org/CVE-2026-152618</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152618</guid>
       <description>The Gitea Actions job view read a step&apos;s log once for every entry in a client-supplied list of log cursors, without limiting the list or skipping repeated steps, and kept every copy in memory until the response was written. Anyone who can read a repo…</description>
+      <category>Medium</category>
       <pubDate>Fri, 18 Dec 2026 22:12:42 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-152179 — Gitea Debian package upload memory exhaustion</title>
+      <title>CVE-2026-152179 · 9.1 CRITICAL 🌩️ — Gitea Debian package upload memory exhaustion</title>
       <link>https://vulnogram.org/CVE-2026-152179</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-152179</guid>
       <description>The Debian package parser read every control.tar member of an uploaded package, gave each one its own decompression limit, and kept every decompressor allocated until parsing finished. A user who can upload Debian packages, which by default includes…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
       <pubDate>Fri, 18 Dec 2026 22:12:40 GMT</pubDate>
     </item>
     <item>
@@ -139,31 +161,37 @@
       <pubDate>Fri, 18 Dec 2026 22:12:36 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-149192 — Gitea memory exhaustion through the file render endpoint</title>
+      <title>CVE-2026-149192 · 4.3 MEDIUM — Gitea memory exhaustion through the file render endpoint</title>
       <link>https://vulnogram.org/CVE-2026-149192</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-149192</guid>
       <description>The file render endpoint (/{owner}/{repo}/render/{branch|tag|commit}/{path}) passed repository files of any size to markup renderers such as the built-in Jupyter notebook renderer, without applying the [ui] MAX_DISPLAY_FILE_SIZE limit that the file v…</description>
+      <category>Medium</category>
       <pubDate>Fri, 18 Dec 2026 22:12:35 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-142019 — Gitea memory exhaustion through unbounded Markdown code previews</title>
+      <title>CVE-2026-142019 · 8.2 HIGH 🌩️ — Gitea memory exhaustion through unbounded Markdown code previews</title>
       <link>https://vulnogram.org/CVE-2026-142019</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142019</guid>
       <description>Markdown rendering expanded every permalink to a file in a repository into a highlighted code preview, without limiting the number of previews per document or the number of bytes in each excerpt. On an instance with a public repository, an unauthenti…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
       <pubDate>Fri, 18 Dec 2026 22:12:33 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-120728 — Gitea Markdown footnote parser quadratic CPU consumption</title>
+      <title>CVE-2026-120728 · 7.5 HIGH 🌩️ — Gitea Markdown footnote parser quadratic CPU consumption</title>
       <link>https://vulnogram.org/CVE-2026-120728</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120728</guid>
       <description>Gitea&apos;s Markdown footnote parser accepted an opener that was not followed by a bracket and then scanned the rest of the line for a closing bracket, so rendering some crafted lines took time quadratic in their length. A user who can post Markdown that…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
       <pubDate>Fri, 18 Dec 2026 22:12:11 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-21390 — Gitea local path access through host-less mirror and migration URLs</title>
+      <title>CVE-2026-21390 · 7.1 HIGH — Gitea local path access through host-less mirror and migration URLs</title>
       <link>https://vulnogram.org/CVE-2026-21390</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-21390</guid>
       <description>Gitea accepted mirror and migration addresses that have a scheme but no host name, such as `http:/path`, as remote URLs, while later steps used them as local filesystem paths, although importing local paths is refused to regular users by default. On…</description>
+      <category>High</category>
       <pubDate>Fri, 18 Dec 2026 22:10:20 GMT</pubDate>
     </item>
     <item>

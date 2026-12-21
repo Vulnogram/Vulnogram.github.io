@@ -11,7 +11,143 @@
       <title>Zephyr Project — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 16:46:44 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:43:51 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-118032 · 5.3 MEDIUM — Bluetooth GATT: unsynchronized pending notification batch leads to NULL dereference and buffer reuse in the host</title>
+      <link>https://vulnogram.org/CVE-2026-118032</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-118032</guid>
+      <description>The GATT multiple-notification batching path in subsys/bluetooth/host/gatt.c keeps one pending ATT PDU per connection in the file-scope array nfy_mult[]. That array was appended to and flushed by the notifying application thread (gatt_notify_mult(),…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 21 Dec 2026 21:56:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-115862 · 3.1 LOW — Bluetooth ATT request queue can be permanently stalled by a request no bearer can carry</title>
+      <link>https://vulnogram.org/CVE-2026-115862</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115862</guid>
+      <description>When CONFIG_BT_EATT is enabled, the Bluetooth host picks the queued ATT request a bearer should carry in get_first_req_matching_chan() in subsys/bluetooth/host/att.c. Before this fix the selection considered only the request&apos;s chan_opt bearer restric…</description>
+      <category>Low</category>
+      <pubDate>Mon, 21 Dec 2026 21:56:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-115861 · 3.8 LOW — Kernel stack information disclosure in the net_addr_ntop() syscall verifier</title>
+      <link>https://vulnogram.org/CVE-2026-115861</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115861</guid>
+      <description>The CONFIG_USERSPACE verifier for the net_addr_ntop() syscall, z_vrfy_net_addr_ntop() in subsys/net/ip/utils.c, formatted the textual address into an uninitialized 46-byte stack buffer (char str[NET_INET6_ADDRSTRLEN]) and then copied MIN(size, sizeof…</description>
+      <category>Low</category>
+      <pubDate>Mon, 21 Dec 2026 21:56:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-115860 · 4.3 MEDIUM — Out-of-bounds read in the Bluetooth LE Controller extended advertising PDU parsers</title>
+      <link>https://vulnogram.org/CVE-2026-115860</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115860</guid>
+      <description>The extended advertising receive path of the Zephyr software Link Layer walked the fields announced by an extended header&apos;s flags byte before confirming that the header fitted the received PDU and was long enough to hold those fields. lll_scan_aux_se…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 21 Dec 2026 21:56:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-115859 · 5.3 MEDIUM — Double free of a GATT notification batch buffer when the ATT bearer is gone in the Bluetooth host</title>
+      <link>https://vulnogram.org/CVE-2026-115859</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115859</guid>
+      <description>gatt_notify_mult_send() in subsys/bluetooth/host/gatt.c released the batched notification buffer itself when bt_att_send() returned an error. bt_att_send() consumes the buffer on every path: its only error return, -ENOTCONN, is produced after it has…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 21 Dec 2026 21:56:42 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-115858 · 6.8 MEDIUM — Out-of-bounds write in the Bluetooth GATT host when batching notifications with bt_gatt_notify_multiple()</title>
+      <link>https://vulnogram.org/CVE-2026-115858</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115858</guid>
+      <description>bt_gatt_notify_multiple() in subsys/bluetooth/host/gatt.c miscounts the size of the ATT_MULTIPLE_HANDLE_VALUE_NTF PDU it is about to build. gatt_notify_multiple_verify_params() summed only the value lengths and then compared the ATT MTU against sizeo…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 21 Dec 2026 21:56:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-115856 · 2.4 LOW — Out-of-bounds read in I2C target register-set library discloses adjacent RAM to the bus controller</title>
+      <link>https://vulnogram.org/CVE-2026-115856</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115856</guid>
+      <description>The I2C target register-set library reports the wrong number of readable bytes when a transfer is served in buffer mode. regset_target_lib_buf_read_requested() in drivers/i2c/target/regset_target_lib.c returns &amp;cfg-&gt;buffer[data-&gt;buffer_idx] as the da…</description>
+      <category>Low</category>
+      <pubDate>Mon, 21 Dec 2026 21:56:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-115853 · 7.6 HIGH — Use-after-free and double free of a network packet in the TX timestamp hand-off, triggerable by an unauthenticated gPTP/PTP frame</title>
+      <link>https://vulnogram.org/CVE-2026-115853</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115853</guid>
+      <description>net_if_add_tx_timestamp() in subsys/net/ip/net_if.c published the packet on tx_ts_queue before taking the reference that the TX timestamp thread later drops. net_tx_ts_thread() runs at K_PRIO_COOP(1), which is a higher priority than the networking RX…</description>
+      <category>High</category>
+      <pubDate>Mon, 21 Dec 2026 21:56:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-115855 · 5.3 MEDIUM — Bluetooth controller: race on the shared nRF ECB peripheral on EasyVDMA SoCs can start AES with a NULL DMA pointer or a spliced key</title>
+      <link>https://vulnogram.org/CVE-2026-115855</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115855</guid>
+      <description>The Nordic Bluetooth LE controller serialises use of the single NRF_ECB AES peripheral in do_ecb() (subsys/bluetooth/controller/ll_sw/nordic/hal/nrf5/ecb.c) with an implicit protocol: a nested call zeroes ECBDATAPTR on return, and the preempted call…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 21 Dec 2026 21:56:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-115854 · 6.5 MEDIUM — Bluetooth L2CAP: remote peer can stall the host transmit path by withholding channel credits</title>
+      <link>https://vulnogram.org/CVE-2026-115854</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115854</guid>
+      <description>The Bluetooth host drives all outbound ACL traffic from a single TX processor (bt_conn_tx_processor() in subsys/bluetooth/host/conn.c) that services one buffer per run and relies on the upper-layer pull to re-arm it whenever the pull yields nothing.…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 21 Dec 2026 21:56:33 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-115852 · 6.4 MEDIUM — Use-after-free in the MAX32 USB device controller driver when a transfer fails to start</title>
+      <link>https://vulnogram.org/CVE-2026-115852</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115852</guid>
+      <description>The MAX32 USB device controller driver (drivers/usb/udc/udc_max32.c) obtains the next transfer buffer with udc_buf_peek(), which leaves the net_buf linked in the endpoint FIFO. When the vendor HAL refuses to arm the endpoint, udc_event_xfer_in() and…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 21 Dec 2026 21:56:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-105419 · 4.8 MEDIUM — DNS resolver accepts mismatched RR types for A/AAAA queries, yielding oversized ai_addrlen and out-of-bounds copies</title>
+      <link>https://vulnogram.org/CVE-2026-105419</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-105419</guid>
+      <description>The Zephyr DNS resolver checked that an answer&apos;s RR type matched the outstanding query type only when the answer was itself classified as an address record (DNS_RESPONSE_IP) in dns_validate_msg() (subsys/net/lib/dns/resolve.c). A PTR answer to an A o…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 21 Dec 2026 21:56:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-114593 · 7.1 HIGH — Out-of-bounds write in ISO-TP consecutive frame reception via short CAN frames</title>
+      <link>https://vulnogram.org/CVE-2026-114593</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-114593</guid>
+      <description>The ISO-TP receive path in subsys/canbus/isotp/isotp.c does not check that a Consecutive Frame (CF) actually contains its address-extension and PCI bytes. In process_cf(), a CF with a DLC of 0 (or 1 with extended addressing) makes can_dl - index nega…</description>
+      <category>High</category>
+      <pubDate>Mon, 21 Dec 2026 21:56:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-114592 · 8.1 HIGH — Out-of-bounds write in ISO-TP consecutive frame reassembly via unchecked next-fragment tailroom</title>
+      <link>https://vulnogram.org/CVE-2026-114592</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-114592</guid>
+      <description>The ISO-TP receive path in subsys/canbus/isotp/isotp.c reassembles consecutive frames (CF) into a chain of fixed-size net_buf fragments from isotp_rx_pool. When CF data does not fit in the active fragment, receive_add_mem() writes the remainder into…</description>
+      <category>High</category>
+      <pubDate>Mon, 21 Dec 2026 21:56:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-114591 · 7.8 HIGH — Kernel out-of-bounds write in k_stack_push() system call when CHECKIF runtime checks are disabled</title>
+      <link>https://vulnogram.org/CVE-2026-114591</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-114591</guid>
+      <description>The full-stack check in z_impl_k_stack_push() (kernel/stack.c) was written with the CHECKIF() macro. When CONFIG_NO_RUNTIME_CHECKS is selected, CHECKIF() expands to if (0) and the check is removed at compile time. When CONFIG_ASSERT_ON_ERRORS is sele…</description>
+      <category>High</category>
+      <pubDate>Mon, 21 Dec 2026 21:56:25 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-114590 · 5.3 MEDIUM — Ethernet bridge leaks forwarded RX packets when no other port is up, allowing remote RX pool exhaustion</title>
+      <link>https://vulnogram.org/CVE-2026-114590</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-114590</guid>
+      <description>The Ethernet bridge transmit handler bridge_iface_send_process() in subsys/net/l2/ethernet/bridge/bridge.c (named bridge_iface_process() in v4.3.x) counts the bridge ports it can forward a frame to. It frees the original packet only when it has sent…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 21 Dec 2026 21:56:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-114589 · 7.3 HIGH — Kernel out-of-bounds write via undersized ADC sequence buffer in NXP ADC12 driver</title>
+      <link>https://vulnogram.org/CVE-2026-114589</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-114589</guid>
+      <description>The NXP ADC12 driver (drivers/adc/adc_mcux_adc12.c) did not check that the caller-supplied struct adc_sequence buffer was large enough for the requested conversion. mcux_adc12_start_read() accepted any buffer_size, and the conversion-complete ISR mcu…</description>
+      <category>High</category>
+      <pubDate>Mon, 21 Dec 2026 21:56:22 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-114484 · 6.4 MEDIUM — Out-of-bounds write in ext2 directory entry removal from crafted filesystem image</title>
       <link>https://vulnogram.org/CVE-2026-114484</link>
@@ -276,142 +412,6 @@
       <description>The BBRAM system call verifiers z_vrfy_bbram_read() and z_vrfy_bbram_write() in drivers/bbram/bbram_handlers.c validated the device object and the user buffer but never validated the caller-supplied offset and size. Range checking was left to the ind…</description>
       <category>High</category>
       <pubDate>Sun, 06 Dec 2026 15:16:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-107468 · 4.8 MEDIUM — Predictable TCP initial sequence numbers in Zephyr TCP stack due to undersized RFC 6528 hash buffer</title>
-      <link>https://vulnogram.org/CVE-2026-107468</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-107468</guid>
-      <description>The RFC 6528 initial sequence number (ISN) generator in the Zephyr TCP stack (subsys/net/ip/tcp.c, tcpv4_init_isn() / tcpv6_init_isn()) asked psa_hash_compute() for a SHA-256 digest into a 16-byte buffer and ignored the return status. SHA-256 needs 3…</description>
-      <category>Medium</category>
-      <pubDate>Sun, 06 Dec 2026 15:16:27 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-107467 · 6.3 MEDIUM — Out-of-bounds read in Bluetooth Mesh Firmware Distribution Server Receivers Get handler</title>
-      <link>https://vulnogram.org/CVE-2026-107467</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-107467</guid>
-      <description>The Bluetooth Mesh Firmware Distribution Server handles Receivers Get in handle_receivers_get() (subsys/bluetooth/mesh/dfd_srv.c). This handler limits the number of returned entries with MIN(cnt, srv-&gt;target_cnt - first), where first is the First Ind…</description>
-      <category>Medium</category>
-      <pubDate>Sun, 06 Dec 2026 15:16:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-86092 · 7 HIGH — Use-after-free in the I2S configure system call when a dynamically allocated memory slab is retained by the driver</title>
-      <link>https://vulnogram.org/CVE-2026-86092</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-86092</guid>
-      <description>The user-mode verifier for the I2S configure system call, z_vrfy_i2s_configure() in drivers/i2s/i2s_handlers.c, validated the caller-supplied struct k_mem_slab * with K_SYSCALL_OBJ(). That is a point-in-time check: it confirms the object type, that t…</description>
-      <category>High</category>
-      <pubDate>Thu, 03 Dec 2026 19:39:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-105418 · 5.5 MEDIUM — NULL pointer dereference in SocketCAN getsockopt/setsockopt on an unbound socket</title>
-      <link>https://vulnogram.org/CVE-2026-105418</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-105418</guid>
-      <description>The SocketCAN socket layer in subsys/net/lib/sockets/sockets_can.c dereferences a NULL device pointer when a NET_SOL_CAN_RAW socket option is read or written on a CAN socket that has not yet been bound. A freshly created CAN socket has interface inde…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 02 Dec 2026 05:20:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-105417 · 4.4 MEDIUM — Memory domain partition removal does not revoke user-thread access on ARMv8-R AArch64 MPU</title>
-      <link>https://vulnogram.org/CVE-2026-105417</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-105417</guid>
-      <description>On ARMv8-R AArch64 (Cortex-R) targets using the MPU, arch_mem_domain_partition_remove() in arch/arm64/core/cortex_r/arm_mpu.c ignored its partition_id argument and rebuilt every member thread&apos;s MPU context by rescanning the whole domain. The generic…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 01 Dec 2026 14:23:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-86086 · 6.1 MEDIUM — Unvalidated userspace pointer dereference in zsock_getsockopt syscall verifier allows limited kernel memory disclosure and system halt</title>
-      <link>https://vulnogram.org/CVE-2026-86086</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-86086</guid>
-      <description>The CONFIG_USERSPACE syscall verifier for getsockopt() in subsys/net/lib/sockets/sockets.c dereferenced the caller-supplied optlen pointer without validating it. z_vrfy_zsock_getsockopt() began with net_socklen_t kernel_optlen = (net_socklen_t )optle…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 01 Dec 2026 14:23:15 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-105416 · 4.2 MEDIUM — UART RX interrupt storm denial of service in ESP32 serial driver async API</title>
-      <link>https://vulnogram.org/CVE-2026-105416</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-105416</guid>
-      <description>The ESP32 UART driver (drivers/serial/uart_esp32.c) arms the UART_INTR_RXFIFO_FULL and UART_INTR_RXFIFO_TOUT interrupts with a FIFO threshold of one byte when asynchronous reception is started via uart_rx_enable(). Neither asynchronous stop point mas…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 01 Dec 2026 14:23:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-104931 · 4.6 MEDIUM — NULL pointer dereference in USB device_next class handlers on zero-length control OUT requests</title>
-      <link>https://vulnogram.org/CVE-2026-104931</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-104931</guid>
-      <description>Since the control-transfer rework in the device_next USB device stack, usbd_handle_ctrl_xfer() in subsys/usb/device_next/usbd_ch9.c calls a class&apos;s control_to_dev handler with a NULL buffer when a host-to-device request has no data stage (wLength ==…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 30 Nov 2026 23:33:15 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-105415 · 7 HIGH — Out-of-bounds write via unchecked channel index in ESP32 MCPWM PWM driver set_cycles syscall</title>
-      <link>https://vulnogram.org/CVE-2026-105415</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-105415</guid>
-      <description>The Espressif MCPWM PWM driver (drivers/pwm/pwm_mc_esp32.c) indexed its per-channel configuration array config-&gt;channel_config[] with the caller-supplied channel_idx in mcpwm_esp32_set_cycles() without any bounds check; the existing if (!channel) tes…</description>
-      <category>High</category>
-      <pubDate>Sun, 29 Nov 2026 20:56:53 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-102961 · 5.9 MEDIUM — Race between IP fragment reassembly and its timeout handler causes use-after-free in the Zephyr IPv6, IPv4 and 6LoWPAN stacks</title>
-      <link>https://vulnogram.org/CVE-2026-102961</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-102961</guid>
-      <description>Zephyr&apos;s IPv6, IPv4 and IEEE 802.15.4 (6LoWPAN) fragment reassembly implementations each keep a global reassembly cache that two threads modify with no synchronization. In the IPv6 code in subsys/net/ip/ipv6_fragment.c, the receive path runs net_ipv6…</description>
-      <category>Medium</category>
-      <pubDate>Sun, 29 Nov 2026 20:56:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-104930 · 5.9 MEDIUM — STM32 Ethernet driver (HAL API v2) RX path stalls permanently after a dropped frame</title>
-      <link>https://vulnogram.org/CVE-2026-104930</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-104930</guid>
-      <description>The STM32 Ethernet driver built with CONFIG_ETH_STM32_HAL_API_V2 can stop receiving permanently after it drops one frame. eth_stm32_rx() in drivers/ethernet/eth_stm32_hal_v2.c drops a received frame when net_pkt_rx_alloc_with_buffer() or net_pkt_writ…</description>
-      <category>Medium</category>
-      <pubDate>Sun, 29 Nov 2026 20:56:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-104379 · 5.9 MEDIUM — Use-after-free of transmitted IPv6 packet in Zephyr net_if_try_send_data</title>
-      <link>https://vulnogram.org/CVE-2026-104379</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-104379</guid>
-      <description>net_if_try_send_data() in subsys/net/ip/net_if.c reads net_pkt_family(pkt) a second time after calling net_ipv6_prepare_for_send(). When that function returns NET_CONTINUE it has already handed the packet off: IPv6 fragmentation (CONFIG_NET_IPV6_FRAG…</description>
-      <category>Medium</category>
-      <pubDate>Sun, 29 Nov 2026 20:56:47 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-104929 · 6.5 MEDIUM — Remote Bluetooth RX livelock in STM32WBA HCI driver when receive errors are reported as busy</title>
-      <link>https://vulnogram.org/CVE-2026-104929</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-104929</guid>
-      <description>The STM32WBA HCI driver (drivers/bluetooth/hci/hci_stm32wba.c) receives every HCI event and ACL/ISO packet from the ST link-layer library through BLECB_Indication(). Returning 1 from this callback, together with setting ll_state_busy, tells the contr…</description>
-      <category>Medium</category>
-      <pubDate>Sun, 29 Nov 2026 20:56:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-104378 · 8.8 HIGH — Out-of-bounds write in DesignWare I3C driver direct CCC handling via unbounded target count</title>
-      <link>https://vulnogram.org/CVE-2026-104378</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-104378</guid>
-      <description>The Synopsys DesignWare I3C controller driver (drivers/i3c/i3c_dw.c) builds one command descriptor per target when issuing a direct CCC in dw_i3c_do_ccc(). It stored payload-&gt;targets.num_targets in xfer-&gt;ncmds and filled xfer-&gt;cmds[i] for every targe…</description>
-      <category>High</category>
-      <pubDate>Sun, 29 Nov 2026 20:56:44 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-104377 · 3.7 LOW — Out-of-bounds read via unterminated TFTP ERROR message in Zephyr TFTP client</title>
-      <link>https://vulnogram.org/CVE-2026-104377</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-104377</guid>
-      <description>The Zephyr TFTP client library (subsys/net/lib/tftp/tftp_client.c) reports server ERROR packets to the application through a TFTP_EVT_ERROR event whose evt.param.error.msg field is a bare char * pointing at client-&gt;tftp_buf + TFTP_HEADER_SIZE, with n…</description>
-      <category>Low</category>
-      <pubDate>Sun, 29 Nov 2026 20:56:42 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-95821 · 6.5 MEDIUM — Dangling stack pointer left installed as TCP receive callback after a failed SOCKS5 handshake</title>
-      <link>https://vulnogram.org/CVE-2026-95821</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-95821</guid>
-      <description>The SOCKS5 client in subsys/net/lib/socks/socks.c passes the addresses of two of socks5_tcp_connect()&apos;s own stack variables, method_rsp and cmd_rsp, to net_context_recv() as the user data for the negotiation and CONNECT response callbacks. For a TCP…</description>
-      <category>Medium</category>
-      <pubDate>Sun, 29 Nov 2026 20:56:41 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-104376 · 7.7 HIGH — Use-after-free write through dangling object-core list node in Zephyr kernel obj_core</title>
-      <link>https://vulnogram.org/CVE-2026-104376</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-104376</guid>
-      <description>The kernel object core framework (kernel/obj_core.c) linked every participating kernel object (semaphores, mutexes, message queues, stacks, pipes, events, and so on) into a per-type singly linked list through a sys_snode_t embedded in the object itse…</description>
-      <category>High</category>
-      <pubDate>Sun, 29 Nov 2026 20:56:39 GMT</pubDate>
     </item>
   </channel>
 </rss>
