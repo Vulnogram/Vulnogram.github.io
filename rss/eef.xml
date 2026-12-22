@@ -11,7 +11,42 @@
       <title>Erlang Ecosystem Foundation — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Tue, 22 Dec 2026 04:44:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:27:11 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-155471 · 2 LOW — Uploaded files can be read by every local user (Plug.Upload temporary directory)</title>
+      <link>https://vulnogram.org/CVE-2026-155471</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-155471</guid>
+      <description>Creation of Temporary File in Directory with Insecure Permissions vulnerability in Plug.Upload in elixir-plug plug allows a local user to read files that visitors upload to the application. Plug.Upload.random_file/1 creates the upload directory below…</description>
+      <category>Low</category>
+      <pubDate>Tue, 22 Dec 2026 10:48:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147783 · 8.2 HIGH 🌩️ — WebSocket message size limit bypass via empty fragments in hackney</title>
+      <link>https://vulnogram.org/CVE-2026-147783</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147783</guid>
+      <description>Improperly Controlled Sequential Memory Allocation vulnerability in hackney_ws in benoitc hackney allows a WebSocket server to exhaust the memory of the client node via empty non-final fragments. hackney_ws:parse_payload/9 and hackney_ws:parse_active…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 22 Dec 2026 07:31:04 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-141131 · 8.2 HIGH 🌩️ — Memory exhaustion via repeated Alt-Svc fields in HTTP/2 response in hackney</title>
+      <link>https://vulnogram.org/CVE-2026-141131</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141131</guid>
+      <description>Allocation of Resources Without Limits or Throttling vulnerability in hackney_conn and hackney_altsvc in benoitc hackney allows an HTTP/2 server to exhaust the memory of the client node via a response with repeated Alt-Svc header fields. hackney star…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 22 Dec 2026 07:30:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-150083 · 8.2 HIGH 🌩️ — Quadratic CPU cost in Alt-Svc header parser in hackney</title>
+      <link>https://vulnogram.org/CVE-2026-150083</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-150083</guid>
+      <description>Inefficient Algorithmic Complexity vulnerability in hackney_altsvc in benoitc hackney allows an HTTP server to consume the CPU of the client node via an Alt-Svc response header of malformed entries. hackney_altsvc:parse_entries/2 checks that the pars…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 22 Dec 2026 07:30:34 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-49758 · 2.3 LOW — Missing client ownership check in Boruta OAuth token revocation</title>
       <link>https://vulnogram.org/CVE-2026-49758</link>
@@ -402,41 +437,6 @@
       <description>Missing Authorization vulnerability in ash-project ash allows an actor to update or destroy, and with return_records?: true to read, records that the policies of a resource do not allow them to. When Ash.bulk_update/4 or Ash.bulk_destroy/4 is given a…</description>
       <category>High</category>
       <pubDate>Tue, 15 Dec 2026 03:17:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-141257 · 7.4 HIGH — An `authorize?` option of `nil` turns authorization off in Ash, running actions without the policies of the resource</title>
-      <link>https://vulnogram.org/CVE-2026-141257</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141257</guid>
-      <description>Missing Authorization vulnerability in ash-project ash allows an actor to read, create, update and destroy records that the policies of a resource do not allow them to. Ash.Actions.Helpers.set_opts/3 (lib/ash/actions/helpers.ex) takes the default of…</description>
-      <category>High</category>
-      <pubDate>Tue, 15 Dec 2026 03:15:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-143856 · 6.3 MEDIUM 🌩️ — HTTP/2 PING acknowledgements block the client indefinitely when the server stops reading</title>
-      <link>https://vulnogram.org/CVE-2026-143856</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-143856</guid>
-      <description>Missing timeout vulnerability in elixir-mint mint allows a malicious HTTP/2 server to block the calling process indefinitely, including past the timeout given to Mint.HTTP.recv/3. Mint.HTTP2 acknowledges every PING frame with a blocking send from ins…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Sat, 12 Dec 2026 17:58:53 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-144982 · 9.1 CRITICAL 🌩️ — Default partial_chain handler skips the hostname check when the trust store holds an end-entity certificate</title>
-      <link>https://vulnogram.org/CVE-2026-144982</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144982</guid>
-      <description>Improper certificate validation vulnerability in elixir-mint mint allows a network attacker to impersonate any host to a client whose trust store contains an end-entity certificate, and read and modify its traffic. Mint installs a default partial_cha…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Sat, 12 Dec 2026 17:58:50 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-142018 · 6.3 MEDIUM 🌩️ — Large HTTP/2 content-length values cost quadratic CPU when the body length doesn&apos;t match</title>
-      <link>https://vulnogram.org/CVE-2026-142018</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142018</guid>
-      <description>Inefficient algorithmic complexity vulnerability in elixir-mint mint allows a malicious HTTP/2 server to consume CPU on the client host and cause a denial of service. Mint.HTTP2 accepts a content-length header with as many digits as fit in the header…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Sat, 12 Dec 2026 17:58:45 GMT</pubDate>
     </item>
   </channel>
 </rss>
