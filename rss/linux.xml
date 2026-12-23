@@ -11,7 +11,28 @@
       <title>kernel.org — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 00:25:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:54:48 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-157696 — mm/mremap: use pudp_huge_get_and_clear() when moving huge PUDs</title>
+      <link>https://vulnogram.org/CVE-2026-157696</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-157696</guid>
+      <description>In the Linux kernel, the following vulnerability has been resolved: mm/mremap: use pudp_huge_get_and_clear() when moving huge PUDs move_huge_pud() reads the old PUD and clears it in separate operations. Hardware accessed or dirty updates between thos…</description>
+      <pubDate>Wed, 23 Dec 2026 05:53:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-157695 — mm/mremap: fix moving PUD leaves</title>
+      <link>https://vulnogram.org/CVE-2026-157695</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-157695</guid>
+      <description>In the Linux kernel, the following vulnerability has been resolved: mm/mremap: fix moving PUD leaves pud_none_or_clear_bad() only really works on page tables. PUD leaves confuse the check and make us clear the page table entry and print a warning. Si…</description>
+      <pubDate>Wed, 23 Dec 2026 05:53:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-157694 — mm/mremap: recheck PUDs under the page table lock</title>
+      <link>https://vulnogram.org/CVE-2026-157694</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-157694</guid>
+      <description>In the Linux kernel, the following vulnerability has been resolved: mm/mremap: recheck PUDs under the page table lock Once get_old_pud() is fixed to accept PUD leaves, unmap_mapping_range() can clear a leaf between the lookup and the move. Holding mm…</description>
+      <pubDate>Wed, 23 Dec 2026 05:53:52 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-157693 — io_uring/sqpoll: report an RCU Tasks quiescent state from the SQPOLL loop</title>
       <link>https://vulnogram.org/CVE-2026-157693</link>
@@ -340,27 +361,6 @@
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-157647</guid>
       <description>In the Linux kernel, the following vulnerability has been resolved: s390/sclp_tty: Bail out on invalid GDS entry Replace manual and error-prone iteration over entries of a GDS {sub}vector with sclp_gds_for_each() which deals with erroneous entries in…</description>
       <pubDate>Tue, 22 Dec 2026 13:49:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-157646 — drm/verisilicon: fix DC8200 primary plane disable clearing FB_EN</title>
-      <link>https://vulnogram.org/CVE-2026-157646</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-157646</guid>
-      <description>In the Linux kernel, the following vulnerability has been resolved: drm/verisilicon: fix DC8200 primary plane disable clearing FB_EN vs_primary_plane_atomic_disable() calls regmap_set_bits() on VSDC_FB_CONFIG_EX_FB_EN instead of regmap_clear_bits(),…</description>
-      <pubDate>Tue, 22 Dec 2026 13:49:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-157645 — drm/verisilicon: check old state CRTC in plane atomic_disable</title>
-      <link>https://vulnogram.org/CVE-2026-157645</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-157645</guid>
-      <description>In the Linux kernel, the following vulnerability has been resolved: drm/verisilicon: check old state CRTC in plane atomic_disable As atomic_update hooks of both planes would utilize atomic_disable functions to disable the plane when it&apos;s set to invis…</description>
-      <pubDate>Tue, 22 Dec 2026 13:49:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-157644 — drm/meson: constrain the DW-HDMI regmap range</title>
-      <link>https://vulnogram.org/CVE-2026-157644</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-157644</guid>
-      <description>In the Linux kernel, the following vulnerability has been resolved: drm/meson: constrain the DW-HDMI regmap range The DesignWare HDMI regmap declares 0x10000 as its inclusive maximum register. A regmap traversal can consequently read one byte past th…</description>
-      <pubDate>Tue, 22 Dec 2026 13:49:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
