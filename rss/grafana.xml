@@ -11,7 +11,71 @@
       <title>Grafana Labs — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Tue, 22 Dec 2026 20:01:28 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:25:30 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-142621 · 9.2 CRITICAL — RCE in SQL Expressions via Memory Corruption</title>
+      <link>https://vulnogram.org/CVE-2026-142621</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-142621</guid>
+      <description>A race condition in Grafana&apos;s SQL expressions feature could corrupt memory in the Grafana server. A user with the Viewer role, or an anonymous visitor where anonymous access with the Viewer role is enabled, could submit a crafted SQL expression using…</description>
+      <category>Critical</category>
+      <pubDate>Tue, 22 Dec 2026 20:33:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-130404 · 5.4 MEDIUM — Editor-triggered fixFolderMetadata job resets folder permissions and exposes an Admin-only dashboard</title>
+      <link>https://vulnogram.org/CVE-2026-130404</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-130404</guid>
+      <description>An Editor can start a Git Sync fixFolderMetadata job without permission on the repository&apos;s folders. The job gives those folders new UIDs, and the next sync recreates them with default permissions, exposing dashboards in restricted folders (incorrect…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 22 Dec 2026 20:32:51 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-130389 · 7.6 HIGH — Grafana Explore URL triggers Node Graph icon XSS</title>
+      <link>https://vulnogram.org/CVE-2026-130389</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-130389</guid>
+      <description>An attacker without a Grafana account can craft an Explore link that runs JavaScript in the browser session of any signed-in user with Explore access who opens it, by placing markup in a Node Graph node icon (cross-site scripting).</description>
+      <category>High</category>
+      <pubDate>Tue, 22 Dec 2026 20:32:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-130388 · 7.1 HIGH — Editor privilege escalation to dashboard Admin (dashboard move inheritance)</title>
+      <link>https://vulnogram.org/CVE-2026-130388</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-130388</guid>
+      <description>A user with the Editor role who can edit a dashboard can move it into a folder they administer, gain Admin on it and grant themselves lasting permission to manage it, even after moving it back (improper privilege management).</description>
+      <category>High</category>
+      <pubDate>Tue, 22 Dec 2026 20:32:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-111023 · 5.4 MEDIUM — Grafana Provisioning: permitted_provisioning_paths bypass via prefix-only check (sibling dir escape)</title>
+      <link>https://vulnogram.org/CVE-2026-111023</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-111023</guid>
+      <description>In Grafana&apos;s file provisioning feature, a user with the Organization Admin role could create a local repository on a directory outside the configured permitted_provisioning_paths, provided the directory name begins with a permitted path (for example…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 22 Dec 2026 20:32:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-111019 · 5 MEDIUM — Incomplete fix for CVE-2026-42129: Loki datasource suggestions endpoint bypasses prefix check</title>
+      <link>https://vulnogram.org/CVE-2026-111019</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-111019</guid>
+      <description>A user with Viewer permissions can make the Loki data source send requests, carrying the data source&apos;s credentials, to paths outside the Loki API on the configured backend host through the label suggestions resource, because the fix for CVE-2026-4212…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 22 Dec 2026 20:32:10 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-119063 · 4.3 MEDIUM — Git Sync local repository: file move reads paths outside the repository root (host directory existence oracle)</title>
+      <link>https://vulnogram.org/CVE-2026-119063</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-119063</guid>
+      <description>In Grafana&apos;s Git Sync provisioning feature, any signed-in user, including a Viewer, could learn whether paths exist on the Grafana host through the file move endpoint of a local repository created by an Org Admin, because the source path of the move…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 22 Dec 2026 20:31:59 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-110329 · 4.6 MEDIUM — Grafana Plugin Frontend Sandbox Escape</title>
+      <link>https://vulnogram.org/CVE-2026-110329</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-110329</guid>
+      <description>The Grafana Plugin Frontend Sandbox could be escaped by a sandboxed plugin. The sandbox&apos;s interception of the DOM insertion methods append(), prepend(), before() and after() filtered only &lt;iframe&gt; elements and did not route &lt;script&gt; elements through…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 22 Dec 2026 20:29:01 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-132090 · 4.3 MEDIUM — Label-based access control bypass on several read endpoints in Grafana Enterprise Logs</title>
       <link>https://vulnogram.org/CVE-2026-132090</link>
@@ -347,70 +411,6 @@
       <description>An authenticated user in Grafana can read SSO client secrets and modify instance-wide SSO settings without the required permissions (missing authorization). This affects Grafana OSS and Enterprise 13.2 installations with the experimental kubernetesSs…</description>
       <category>High</category>
       <pubDate>Wed, 28 Oct 2026 16:50:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-88858 · 6.5 MEDIUM — Server-side expression parser denial of service</title>
-      <link>https://vulnogram.org/CVE-2026-88858</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-88858</guid>
-      <description>A user with the Viewer role in Grafana can crash the server by submitting a crafted server-side math expression (uncontrolled recursion). A user with permission to provision alert rules can make the outage persist across restarts.</description>
-      <category>Medium</category>
-      <pubDate>Wed, 28 Oct 2026 16:50:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-88967 · 7.7 HIGH — Azure Monitor access token disclosure via SSRF</title>
-      <link>https://vulnogram.org/CVE-2026-88967</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-88967</guid>
-      <description>A user with query access to an Azure Monitor data source in Grafana can cause server-side requests to an attacker-controlled endpoint that disclose the data source&apos;s Azure access token (server-side request forgery).</description>
-      <category>High</category>
-      <pubDate>Wed, 28 Oct 2026 16:49:57 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-100105 · 7.7 HIGH — Alerting contact point authorization bypass via schema downgrade</title>
-      <link>https://vulnogram.org/CVE-2026-100105</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-100105</guid>
-      <description>A user with permission to edit contact points but not their protected fields can change protected settings, such as a contact point&apos;s destination URL, by switching an integration to a legacy schema version, which can expose stored credentials and red…</description>
-      <category>High</category>
-      <pubDate>Wed, 28 Oct 2026 16:48:58 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-16491 · 6.5 MEDIUM — CVE-2026-16491 CVE Record</title>
-      <link>https://vulnogram.org/CVE-2026-16491</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-16491</guid>
-      <description>Grafana’s RBAC service ignored the requested folder when checking whether a user was a folder administrator for deleted dashboard listings. A user with dashboard permission-management rights on any folder could therefore be treated as an administrato…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 27 Oct 2026 17:21:38 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-92539 · 6.7 MEDIUM — Cross-organization user modification and deletion via the SCIM API in Grafana Enterprise</title>
-      <link>https://vulnogram.org/CVE-2026-92539</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-92539</guid>
-      <description>A service account with user-management permissions in one organization can read, modify, disable or delete users belonging to other organizations on the same Grafana instance through the SCIM API (insecure direct object reference). Only Grafana Enter…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 20 Oct 2026 16:55:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-9703 · 7.1 HIGH — Viewer role can create, modify and delete Loki alerting rules</title>
-      <link>https://vulnogram.org/CVE-2026-9703</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-9703</guid>
-      <description>Grafana&apos;s data source proxy did not apply role-based access control to write requests forwarded to Loki data sources. A user holding only the Viewer role on an affected Grafana instance could send POST, PUT and DELETE requests through the proxy to th…</description>
-      <category>High</category>
-      <pubDate>Thu, 15 Oct 2026 14:02:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-33374 · 6.5 MEDIUM — Unbounded memory allocation in the Prometheus rule conversion API</title>
-      <link>https://vulnogram.org/CVE-2026-33374</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-33374</guid>
-      <description>The Prometheus rule conversion API endpoints in Grafana do not limit request body size, allowing authenticated users to trigger unbounded memory allocations that can crash the server through out-of-memory conditions.</description>
-      <category>Medium</category>
-      <pubDate>Tue, 13 Oct 2026 17:05:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-15577 · 6.5 MEDIUM — Git Sync connection configuration can be modified with read-only access</title>
-      <link>https://vulnogram.org/CVE-2026-15577</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-15577</guid>
-      <description>A user or service account with read-only access to Git Sync (provisioning) connections can modify a connection&apos;s configuration through its status subresource (incorrect authorization). On Grafana 12.4 the affected API is only available when the exper…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 13 Oct 2026 17:05:49 GMT</pubDate>
     </item>
   </channel>
 </rss>
