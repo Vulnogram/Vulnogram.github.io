@@ -11,7 +11,79 @@
       <title>Computer Incident Response Center Luxembourg (CIRCL) — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Thu, 24 Dec 2026 07:13:12 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:00:57 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-159327 · 7.8 HIGH 🌩️ — Pandora TAR extractor records unsanitized file paths enabling path traversal</title>
+      <link>https://vulnogram.org/CVE-2026-159327</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159327</guid>
+      <description>The pandora malware analysis framework&apos;s TAR extraction worker in pandora/workers/extractor.py records extracted file paths using the raw tarinfo.name from archive entries rather than the sanitized path produced by Python&apos;s tarfile data filter. Altho…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 24 Dec 2026 09:32:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159278 · 9.2 CRITICAL 🌩️ — Lookyloo PlaywrightCapture Local File Access Bypass via Popup Window Route Scope</title>
+      <link>https://vulnogram.org/CVE-2026-159278</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159278</guid>
+      <description>PlaywrightCapture, a browser-based capture library used by Lookyloo, contains an improper access control vulnerability in its route interception logic. The library uses Playwright route handlers to block access to local files (file:// URLs) and local…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 24 Dec 2026 08:17:52 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159276 · 6.9 MEDIUM 🌩️ — Lookyloo pull allow-list bypass enabling unauthenticated SSRF to internal hosts</title>
+      <link>https://vulnogram.org/CVE-2026-159276</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159276</guid>
+      <description>Lookyloo&apos;s anonymous &quot;pull from another instance&quot; feature (website/web/__init__.py, __get_remote_capture) is intended to restrict outbound requests to a configured pull_allow_list of hostnames. The allow-list check can be bypassed in at least two way…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 24 Dec 2026 08:11:05 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159268 · 6.9 MEDIUM 🌩️ — Lookyloo Unauthenticated Denial of Service via Unbounded Index Scan and Synchronous Tree Rebuild in Investigator Endpoints</title>
+      <link>https://vulnogram.org/CVE-2026-159268</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159268</guid>
+      <description>Lookyloo is a web application for monitoring and analyzing web captures. In versions prior to 1.43.3, the investigator endpoints, including POST /tables/&lt;table_name&gt;/&lt;value&gt; (post_table), are accessible without authentication. When an unauthenticated…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 24 Dec 2026 08:03:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159263 · 9.2 CRITICAL 🌩️ — SSRF in LacusCore/Lacus via User-Provided Proxy Bypasses Private-IP Capture Restriction</title>
+      <link>https://vulnogram.org/CVE-2026-159263</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159263</guid>
+      <description>LacusCore, the capture engine used by Lacus and Lookyloo, includes an &apos;only_global_lookups&apos; setting (enabled by default) that is intended to prevent server-side captures of private or loopback IP addresses. In affected versions the guard that enforce…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 24 Dec 2026 07:47:59 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159262 · 8.7 HIGH 🌩️ — Lookyloo lookyloo-models ProxySettings bypass field enables Server-Side Request Forgery to internal services</title>
+      <link>https://vulnogram.org/CVE-2026-159262</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159262</guid>
+      <description>The ProxySettings Pydantic model in lookyloo-models accepted a user-supplied &apos;bypass&apos; field that was passed through to Playwright&apos;s browser context as a list of hosts to access without the configured proxy. Lookyloo&apos;s only_global_lookups setting (ena…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 24 Dec 2026 07:35:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159260 · 6.9 MEDIUM 🌩️ — Lookyloo CNAME chain resolution infinite loop leading to denial of service</title>
+      <link>https://vulnogram.org/CVE-2026-159260</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159260</guid>
+      <description>Lookyloo&apos;s CapturesIndex._build_cname_chain function in lookyloo/capturecache.py resolves CNAME chains by iterating over a dictionary of known CNAME mappings using an unbounded while True loop. The loop lacks both a visited-hostname set and a maximum…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 24 Dec 2026 07:26:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159259 · 5.3 MEDIUM 🌩️ — Reflected Cross-Site Scripting (XSS) via Unescaped Request Path in MISP Page Layouts</title>
+      <link>https://vulnogram.org/CVE-2026-159259</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159259</guid>
+      <description>MISP is vulnerable to a reflected cross-site scripting (XSS) attack through the request path in its page layout templates. The default and dashboard layout files (app/View/Layouts/default.ctp and app/View/Layouts/dashboard.ctp) construct a JavaScript…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 24 Dec 2026 07:16:39 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-157021 · 2.3 LOW — Vulnerability-Lookup renders JVNDB descriptions as unsanitized HTML, leading to stored cross-site scripting</title>
       <link>https://vulnogram.org/CVE-2026-157021</link>
@@ -358,72 +430,6 @@
       <description>MISP&apos;s processing of module results data failed to validate that object identifiers supplied by the client or an enrichment module referred to an undeleted object belonging to the target event. An authenticated user with permission to submit module r…</description>
       <category>Medium</category>
       <pubDate>Tue, 08 Dec 2026 09:40:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-147003 · 5.3 MEDIUM — MISP Sharing Group Authorization Bypass via Fractional ID and Unchecked Module Results</title>
-      <link>https://vulnogram.org/CVE-2026-147003</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147003</guid>
-      <description>MISP contains an authorization vulnerability in its sharing group access control. When a sharing group identifier is supplied as a fractional (floating-point) value in request data, the authorization cache is consulted using the truncated integer por…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 08 Dec 2026 09:40:25 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-147001 · 5.3 MEDIUM — MISP Sharing Group Authorization Bypass via Event Import</title>
-      <link>https://vulnogram.org/CVE-2026-147001</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147001</guid>
-      <description>MISP contains an authorization weakness in the check applied when an existing sharing group is updated. The check verified only that the acting user belonged to the organization that owns the sharing group, without requiring the dedicated sharing-gro…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 08 Dec 2026 09:40:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-147000 · 5.3 MEDIUM — MISP Read-Only API Key Can Modify Account Recovery Fields</title>
-      <link>https://vulnogram.org/CVE-2026-147000</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147000</guid>
-      <description>MISP is an open-source threat intelligence platform. A vulnerability exists where a read-only API key is not restricted from modifying account recovery fields, specifically the email address, GPG public key, and S/MIME certificate. These fields contr…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 08 Dec 2026 09:40:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-146999 · 5.3 MEDIUM — MISP Tag Restriction Bypass Allows Attaching Organization-Restricted Tags via Direct ID Submission</title>
-      <link>https://vulnogram.org/CVE-2026-146999</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146999</guid>
-      <description>MISP contained an authorization bypass in its tag attachment mechanism for attributes. When tags were attached to attributes by numeric ID (through tag_ids, an AttributeTag list, or a Tag.id field in request data), the organization-level tag restrict…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 08 Dec 2026 09:39:48 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-146998 · 10 CRITICAL 🌩️ — MISP Unauthenticated Memory Corruption via simdjson_plus JSON Encoder Buffer Overflow</title>
-      <link>https://vulnogram.org/CVE-2026-146998</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146998</guid>
-      <description>MISP delegates JSON encoding to the simdjson_plus PHP extension (version 1.0.0) when it is installed. That extension&apos;s encoder contains a buffer overflow: it writes past its allocated buffer when encoding certain double-precision floating-point value…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 08 Dec 2026 09:39:33 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-146997 · 5.1 MEDIUM — MISP Server-Side Request Forgery via Sync Server and Webhook URLs</title>
-      <link>https://vulnogram.org/CVE-2026-146997</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146997</guid>
-      <description>MISP contains a server-side request forgery weakness in how it handles administrator-supplied outbound request destinations for server synchronization and workflow webhooks. Outbound requests are built from these destinations without sufficiently con…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 08 Dec 2026 09:39:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-146996 · 9.4 CRITICAL — MISP SQL Injection via JSON-decoded objects interpreted as raw SQL fragments in bulk edit and tag endpoints</title>
-      <link>https://vulnogram.org/CVE-2026-146996</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146996</guid>
-      <description>MISP contains a SQL injection vulnerability affecting several endpoints that accept JSON-encoded lists of identifiers. When JSON input is decoded without the associative flag, it produces PHP objects rather than arrays. If an attacker supplies a JSON…</description>
-      <category>Critical</category>
-      <pubDate>Tue, 08 Dec 2026 09:38:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-146939 · 6.9 MEDIUM 🌩️ — MISP objectTemplates/update and taxonomies/update perform state-changing library updates over GET, enabling CSRF</title>
-      <link>https://vulnogram.org/CVE-2026-146939</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146939</guid>
-      <description>The MISP web application exposes controller endpoints that perform state-changing library update operations. Before this patch, the objectTemplates/update and taxonomies/update endpoints executed their update logic in response to HTTP GET requests. P…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 08 Dec 2026 08:48:23 GMT</pubDate>
     </item>
   </channel>
 </rss>
