@@ -11,7 +11,79 @@
       <title>The HDF Group — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 20:40:12 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:24:04 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-159087 · 6.8 MEDIUM — Heap over-read in HDF5 reference decoding</title>
+      <link>https://vulnogram.org/CVE-2026-159087</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159087</guid>
+      <description>The reference decoders in the HDF5 library through 2.3.0 copy file-supplied lengths without checking them against the bytes remaining in the buffer: * H5R__decode_obj_token copies a token whose size is taken from the file. * H5R__decode_string copies…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 23 Dec 2026 21:17:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159045 · 6.8 MEDIUM — Buffer over-read and uninitialized lengths in HDF5 object header message and selection decoding</title>
+      <link>https://vulnogram.org/CVE-2026-159045</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159045</guid>
+      <description>The HDF5 library through 2.3.0 mishandles several object header messages and the selection data inside them: * H5O__pline_decode is given the full image length after its read pointer has already advanced, so it reads filter parameters past the end of…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 23 Dec 2026 21:14:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159044 · 6.8 MEDIUM — Out-of-bounds access in metadata-cache deserializers</title>
+      <link>https://vulnogram.org/CVE-2026-159044</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159044</guid>
+      <description>The HDF5 library through 2.3.0 has several metadata-cache deserialization callbacks that decode file-supplied counts, sizes and geometry without bounding them by the length of the buffer being decoded. Entries loaded from a metadata cache image are a…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 23 Dec 2026 21:08:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159043 · 6.7 MEDIUM — Infinite loop in HDF5 global heap collection parsing</title>
+      <link>https://vulnogram.org/CVE-2026-159043</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159043</guid>
+      <description>H5HG__cache_heap_deserialize (src/H5HGcache.c) in the HDF5 library through 2.3.0 has a loop whose exit condition can be made unreachable. If an object in a global heap collection has a size of zero (including the free-space object at index 0), or a s…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 23 Dec 2026 21:01:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159042 · 8.5 HIGH — Heap buffer overflow from an unchecked HDF5 v2 B-tree total record count</title>
+      <link>https://vulnogram.org/CVE-2026-159042</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159042</guid>
+      <description>A heap buffer overflow in H5G__dense_build_table() in src/H5Gdense.c and H5A__dense_build_table() in src/H5Aint.c in HDF5 through 2.3.0 allows attackers to cause a denial of service, and possibly to execute arbitrary code, via a crafted HDF5 file who…</description>
+      <category>High</category>
+      <pubDate>Wed, 23 Dec 2026 20:48:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159041 · 8.5 HIGH — Out-of-bounds read and write from unchecked HDF5 v2 B-tree node record counts</title>
+      <link>https://vulnogram.org/CVE-2026-159041</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159041</guid>
+      <description>An out-of-bounds read and write in the version 2 B-tree node cache callbacks H5B2__cache_leaf_verify_chksum(), H5B2__cache_int_verify_chksum(), H5B2__cache_leaf_deserialize() and H5B2__cache_int_deserialize() in src/H5B2cache.c in HDF5 through 2.3.0…</description>
+      <category>High</category>
+      <pubDate>Wed, 23 Dec 2026 20:46:05 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159040 · 6.8 MEDIUM</title>
+      <link>https://vulnogram.org/CVE-2026-159040</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159040</guid>
+      <description>A divide-by-zero and integer underflow in the H5B2__hdr_init() function in src/H5B2hdr.c in HDF5 through 2.3.0 allows attackers to cause a denial of service (process crash or hang) via a crafted HDF5 file whose version 2 B-tree header contains a reco…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 23 Dec 2026 20:41:44 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159030 · 6.9 MEDIUM — Integer overflow in HDF5 dataset creation property list decoding</title>
+      <link>https://vulnogram.org/CVE-2026-159030</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159030</guid>
+      <description>An integer overflow in H5P__dcrt_layout_dec() in src/H5Pdcpl.c in HDF5 1.10.0 through 2.3.0 lets an attacker cause a heap buffer overflow via a crafted encoded dataset creation property list passed to H5Pdecode(). When decoding a virtual dataset layo…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 23 Dec 2026 20:25:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-120760 · 8.5 HIGH — Integer overflow in HDF5 virtual dataset layout decoding</title>
+      <link>https://vulnogram.org/CVE-2026-120760</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120760</guid>
+      <description>An integer overflow in the virtual dataset (VDS) layout decoder of HDF5 1.10.0 through 2.3.0 lets an attacker cause a heap buffer overflow, and possibly execute arbitrary code, via a crafted HDF5 file. The affected function is H5D__virtual_load_layou…</description>
+      <category>High</category>
+      <pubDate>Wed, 23 Dec 2026 20:13:15 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-120759 · 6.8 MEDIUM</title>
       <link>https://vulnogram.org/CVE-2026-120759</link>

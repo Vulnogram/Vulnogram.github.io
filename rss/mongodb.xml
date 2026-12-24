@@ -11,7 +11,57 @@
       <title>MongoDB, Inc. — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 20:40:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:24:03 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-159124 · 5.3 MEDIUM — Cross-tenant API-key enrolment via missing org-ownership check in project assign endpoint</title>
+      <link>https://vulnogram.org/CVE-2026-159124</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159124</guid>
+      <description>A missing authorization check in the Ops Manager project API-key assignment feature lets an authenticated user with project user-administration rights in one organization attach an API key that belongs to a different organization to their own project…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 23 Dec 2026 21:45:26 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159122 · 3.1 LOW — Cross-project monitoring ping disclosure via IDOR in loadHistoricalPing</title>
+      <link>https://vulnogram.org/CVE-2026-159122</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159122</guid>
+      <description>A missing authorization check in the monitoring interface of Ops Manager lets an authenticated user with any role in one project, including read-only, read stored monitoring data that belongs to a different project on the same installation. The user…</description>
+      <category>Low</category>
+      <pubDate>Wed, 23 Dec 2026 21:41:59 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159121 · 8.6 HIGH — Privilege escalation via plaintext password-reset token in global audit feed</title>
+      <link>https://vulnogram.org/CVE-2026-159121</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159121</guid>
+      <description>An exposure of sensitive information in the audit log of MongoDB Ops Manager allows a user who holds a global read-only or other limited global role to obtain password reset credentials for other local accounts, including global owners. This can resu…</description>
+      <category>High</category>
+      <pubDate>Wed, 23 Dec 2026 21:34:42 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159120 · 9.4 CRITICAL 🌩️ — Account takeover via reset-token leak in empty-password login error response</title>
+      <link>https://vulnogram.org/CVE-2026-159120</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159120</guid>
+      <description>A flaw in password reset handling in the Ops Manager login service can expose a valid password reset credential to an unauthenticated party. This affects user accounts that have no local password stored, which can happen after an instance moves from…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
+      <pubDate>Wed, 23 Dec 2026 21:31:23 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159088 · 7.1 HIGH — Persistent monitoring-ingestion DoS via stored catastrophic-backtracking preferred-hostname regex</title>
+      <link>https://vulnogram.org/CVE-2026-159088</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159088</guid>
+      <description>An inefficient regular expression complexity issue in the monitoring data ingestion component of Ops Manager allows an authenticated user with monitoring administration rights on a project, including a project they create for themselves, to store a p…</description>
+      <category>High</category>
+      <pubDate>Wed, 23 Dec 2026 21:23:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159031 · 8.7 HIGH 🌩️ — Memory exhaustion via unbounded Prometheus label from Digest auth header</title>
+      <link>https://vulnogram.org/CVE-2026-159031</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159031</guid>
+      <description>Ops Manager&apos;s HTTP Digest authentication code records a client-supplied value in an in-memory metric before checking credentials, with no limit on how many distinct values it keeps (uncontrolled resource consumption). An unauthenticated party with ne…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Wed, 23 Dec 2026 21:17:12 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-159017 · 7.1 HIGH — Missing authorization check in MongoDB MCP Server HTTP transport allows users to read other users&apos; exported data</title>
       <link>https://vulnogram.org/CVE-2026-159017</link>
@@ -38,10 +88,11 @@
       <pubDate>Tue, 22 Dec 2026 17:50:29 GMT</pubDate>
     </item>
     <item>
-      <title>CVE-2026-155099 🌩️ — Potential Memory-Safety Issue in Bundled Third-Party Java Runtime Base64 Decoding Affects MongoDB Ops Manager</title>
+      <title>CVE-2026-155099 · 9.5 CRITICAL 🌩️ — Potential Memory-Safety Issue in Bundled Third-Party Java Runtime Base64 Decoding Affects MongoDB Ops Manager</title>
       <link>https://vulnogram.org/CVE-2026-155099</link>
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-155099</guid>
       <description>A memory-safety weakness in a third-party Java runtime bundled with Ops Manager may be reachable through Base64 decoding of input supplied by an unauthenticated party over the network, on certain CPU hardware. No effect on the confidentiality, integr…</description>
+      <category>Critical</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 22 Dec 2026 17:48:26 GMT</pubDate>
     </item>
@@ -370,55 +421,6 @@
       <description>MongoDB Server contains a type confusion weakness in its embedded JavaScript engine&apos;s handling of method receiver validation. An authenticated user with read access can exercise this weakness through server-side JavaScript evaluation to cause a denia…</description>
       <category>High</category>
       <pubDate>Tue, 08 Dec 2026 20:32:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-141606 · 2.7 LOW — Customer query constants visible via skipped literal redaction in minMaxScaler query-stats shapes</title>
-      <link>https://vulnogram.org/CVE-2026-141606</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141606</guid>
-      <description>A flaw in MongoDB&apos;s $minMaxScaler window function serialization allows user-supplied numeric constants to bypass the literal redaction mechanism used by the query stats subsystem. When query stats collection is active, the ExpressionMinMaxScaler seri…</description>
-      <category>Low</category>
-      <pubDate>Tue, 08 Dec 2026 20:32:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-141605 · 6.5 MEDIUM — Unauthorized data read via reordered hybrid search pipelines bypassing view filters</title>
-      <link>https://vulnogram.org/CVE-2026-141605</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141605</guid>
-      <description>A flaw in MongoDB Server&apos;s aggregation framework allows an authenticated user to bypass view definition filters when using $rankFusion or $scoreFusion pipeline stages. Due to an ordering inconsistency between how sub-pipelines are classified during v…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 08 Dec 2026 20:32:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-141604 · 7.1 HIGH — MongoDB $indexOfArray Constant Array Optimization Causes Unbounded Memory Growth and mongod OOM</title>
-      <link>https://vulnogram.org/CVE-2026-141604</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141604</guid>
-      <description>A flaw in MongoDB&apos;s aggregation framework allows an authenticated user to cause unbounded server-side memory growth by sending a crafted aggregation pipeline. Specifically, certain array-processing expressions eagerly build in-memory lookup structure…</description>
-      <category>High</category>
-      <pubDate>Tue, 08 Dec 2026 20:31:59 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-141347 · 7.1 HIGH — Remote code execution via unvalidated discriminator-driven class loading in POJO decoding</title>
-      <link>https://vulnogram.org/CVE-2026-141347</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-141347</guid>
-      <description>A deserialization flaw in the BSON object-mapping component of the MongoDB Java Driver allows a type-name value carried inside a document to select which Java class the embedding application loads and builds. A party able to place a document into a c…</description>
-      <category>High</category>
-      <pubDate>Thu, 03 Dec 2026 21:26:35 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-144282 · 7.1 HIGH — Insufficiently Protected Credentials in MongoDB Spark Connector Catalog Metadata</title>
-      <link>https://vulnogram.org/CVE-2026-144282</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144282</guid>
-      <description>The MongoDB Spark Connector has an insufficiently protected credentials weakness in its catalog table metadata. When the connection string with embedded credentials is set on the catalog, a Spark SQL user with basic privileges can read table metadata…</description>
-      <category>High</category>
-      <pubDate>Thu, 03 Dec 2026 21:24:53 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-144227 · 5.3 MEDIUM 🌩️ — Prototype pollution via malicious connectionStatus response in privilege grouping</title>
-      <link>https://vulnogram.org/CVE-2026-144227</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-144227</guid>
-      <description>A prototype pollution weakness in MongoDB Compass&apos;s handling of user privilege information returned by a connected database server lets that server set properties on the shared object prototype in the Compass application process. Any party who contro…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 03 Dec 2026 15:45:20 GMT</pubDate>
     </item>
   </channel>
 </rss>

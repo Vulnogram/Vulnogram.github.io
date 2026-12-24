@@ -11,7 +11,133 @@
       <title>Apache Software Foundation — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 20:40:12 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:24:04 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-96397 — Apache Artemis, Apache ActiveMQ Artemis: MQTT client-ID injection deletes cross-user durable subscription state</title>
+      <link>https://vulnogram.org/CVE-2026-96397</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-96397</guid>
+      <description>Artemis embeds an unescaped, attacker-controlled MQTT client ID into an internal filter selector allowing a low-privilege, authenticated client to inject an &apos;OR&apos; clause via a crafted client ID to delete another client&apos;s durable subscription record fo…</description>
+      <pubDate>Wed, 23 Dec 2026 20:52:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-125305 — Apache Artemis, Apache ActiveMQ Artemis: Denial of service via forged MQTT user-property count</title>
+      <link>https://vulnogram.org/CVE-2026-125305</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-125305</guid>
+      <description>An authenticated client with permission to send a message via any supported protocol to an address consumed by an MQTT 5 subscriber can carry a forged internal mqtt.user.property.exists integer property, causing the broker to attempt an oversized arr…</description>
+      <pubDate>Wed, 23 Dec 2026 20:49:56 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-126038 — Apache Artemis, Apache ActiveMQ Artemis: Incomplete handshake-timeout coverage allows connection exhaustion</title>
+      <link>https://vulnogram.org/CVE-2026-126038</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-126038</guid>
+      <description>An unauthenticated client that sends only the beginning of an HTTP request can hold the connection open indefinitely, because no timeout governs the HTTP decoding and aggregation that follow. This issue affects Apache Artemis: from 2.50.0 through 2.5…</description>
+      <pubDate>Wed, 23 Dec 2026 20:49:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-120748 — Apache Artemis, Apache ActiveMQ Artemis: Unbounded allocation from attacker length/count fields across the wire &amp; property decoders</title>
+      <link>https://vulnogram.org/CVE-2026-120748</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120748</guid>
+      <description>The broker decodes TypedProperties and Core SessionContinuationMessage packet fields using attacker-controlled length and count values without checking them against the available buffer size, letting an authenticated client crash the broker with a sm…</description>
+      <pubDate>Wed, 23 Dec 2026 20:48:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-118033 — Apache Artemis, Apache ActiveMQ Artemis: Large MQTT packets can exhaust broker memory</title>
+      <link>https://vulnogram.org/CVE-2026-118033</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-118033</guid>
+      <description>An unauthenticated MQTT client can cause the broker to buffer up to 256 MB of heap per connection before authentication occurs. This issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 1.1.0 through 2.44.0. Users a…</description>
+      <pubDate>Wed, 23 Dec 2026 20:47:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-119698 — Apache Artemis, Apache ActiveMQ Artemis: Password field values not redacted when returning some management operation results</title>
+      <link>https://vulnogram.org/CVE-2026-119698</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-119698</guid>
+      <description>The broker does not redact password field values when returning the results of the following management operations: getAcceptors, getAcceptorsAsJSON, getConnectors, getConnectorsAsJSON. This would allow an authenticated management user to discover, f…</description>
+      <pubDate>Wed, 23 Dec 2026 20:47:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-111599 — Apache Artemis: Priviledge escalation via cluster channel</title>
+      <link>https://vulnogram.org/CVE-2026-111599</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-111599</guid>
+      <description>A low-privilege, authenticated client can escalate their privileges by using the Core protocol to capture cluster administrative credentials during the initial cluster connection handshake. This issue affects Apache Artemis: from 2.54.0 through 2.57.…</description>
+      <pubDate>Wed, 23 Dec 2026 20:46:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-110722 — Apache Artemis, Apache ActiveMQ Artemis: A refused MQTT CONNECT destroys the persistent subscription state of the named client ID</title>
+      <link>https://vulnogram.org/CVE-2026-110722</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-110722</guid>
+      <description>When an unauthenticated attacker sends an MQTT CONNECT packet with a known subscriber&apos;s client ID and fails authentication, the broker inadvertently removes the subscriber&apos;s persistent subscription state, forcing the subscriber to re-subscribe when i…</description>
+      <pubDate>Wed, 23 Dec 2026 20:45:59 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-107367 — Apache Artemis, Apache ActiveMQ Artemis: Authenticated OpenWire compressed-message broker denial of service</title>
+      <link>https://vulnogram.org/CVE-2026-107367</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-107367</guid>
+      <description>An authenticated attacker can cause excessive memory allocation via Openwire compressed message body encodings that when inflated cause excessive memory allocations. This issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artem…</description>
+      <pubDate>Wed, 23 Dec 2026 20:45:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-93392 — Apache Artemis, Apache ActiveMQ Artemis: Unauthenticated OpenWire DoS Using unchecked frame size allocation</title>
+      <link>https://vulnogram.org/CVE-2026-93392</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-93392</guid>
+      <description>An unauthenticated attacker can cause excessive memory allocation via excessive Openwire frame size encodings prior to the connection authentication stage. This issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 2…</description>
+      <pubDate>Wed, 23 Dec 2026 20:44:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-119815 — Apache Artemis, Apache ActiveMQ Artemis: Authenticated users can bypass Artemis RBAC for MBeanServer lifecycle operations via direct JMX</title>
+      <link>https://vulnogram.org/CVE-2026-119815</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-119815</guid>
+      <description>An authenticated user with no management permissions can create and invoke a javax.management.loading.MLet MBean via a direct JMX connection (not enabled by default) to load attacker-controlled classes into the broker JVM, bypassing management RBAC.…</description>
+      <pubDate>Wed, 23 Dec 2026 20:41:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-97684 — Apache ActiveMQ, Apache ActiveMQ Artemis: Creating a &quot;shared&quot; queue skips the createAddress permission check</title>
+      <link>https://vulnogram.org/CVE-2026-97684</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-97684</guid>
+      <description>When a broker has automatic address creation enabled (the default) it is supposed to require the createAddress permission any time a client action would cause a new address to be created, or an existing address to be updated to support an additional…</description>
+      <pubDate>Wed, 23 Dec 2026 20:41:04 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-97153 — Apache Artemis, Apache ActiveMQ Artemis: STOMP decoder denial-of-service</title>
+      <link>https://vulnogram.org/CVE-2026-97153</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-97153</guid>
+      <description>The STOMP frame decoder is subject to denial-of-service attacks from an unauthenticated remote attacker. Attacks can take several forms after opening a TCP connection to the broker: - Send a single STOMP or CONNECT frame that never terminates. When d…</description>
+      <pubDate>Wed, 23 Dec 2026 20:40:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-96811 — Apache Artemis, Apache ActiveMQ Artemis: Unauthorized MQTT subscription attempt deletes another user&apos;s subscription queue</title>
+      <link>https://vulnogram.org/CVE-2026-96811</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-96811</guid>
+      <description>An authenticated MQTT client lacking CONSUME permission can delete another client&apos;s existing subscription queue, and all of its messages, simply by attempting to subscribe to it (including by resuming that client&apos;s session, subscribing to a shared su…</description>
+      <pubDate>Wed, 23 Dec 2026 20:39:42 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-120750 — Apache Artemis, Apache ActiveMQ Artemis: ReDoS in address/security-settings wildcard matching</title>
+      <link>https://vulnogram.org/CVE-2026-120750</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120750</guid>
+      <description>An authenticated client with no permissions on a target address can cause catastrophic backtracking in the address/security-settings wildcard matcher by supplying a crafted address name, resulting in a denial of service. This issue affects Apache Art…</description>
+      <pubDate>Wed, 23 Dec 2026 20:38:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-115500 — Apache Artemis, Apache ActiveMQ Artemis: XPATH selector XXE allows SSRF and local file disclosure</title>
+      <link>https://vulnogram.org/CVE-2026-115500</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-115500</guid>
+      <description>Improper restriction of XML external entity reference in XPATH selectors allows SSRF and local file disclosure. This issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 2.28.0 through 2.44.0. Users are recommended…</description>
+      <pubDate>Wed, 23 Dec 2026 20:37:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-120751 — Apache Artemis, Apache ActiveMQ Artemis: Authorization cache race allows revoked permission reuse</title>
+      <link>https://vulnogram.org/CVE-2026-120751</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120751</guid>
+      <description>A race between an authorization check and a concurrent security-settings change can leave a revoked permission cached as granted until the cache entry expires. This issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: fr…</description>
+      <pubDate>Wed, 23 Dec 2026 20:36:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-146782 — Apache Beam ElasticsearchIO: Java SDK ElasticsearchIO bulk request injection</title>
+      <link>https://vulnogram.org/CVE-2026-146782</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146782</guid>
+      <description>Improper neutralization of CRLF sequences (&apos;CRLF injection&apos;) vulnerability in Apache Beam Java SDK ElasticsearchIO (org.apache.beam:beam-sdks-java-io-elasticsearch). This issue affects Apache Beam Java SDK ElasticsearchIO: from 0.5.0 before 2.79.0. I…</description>
+      <pubDate>Wed, 23 Dec 2026 20:34:59 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-156463 · 8.5 HIGH — Apache APISIX Ingress Controller: Secret disclosure via Ingress and Gateway API resources</title>
       <link>https://vulnogram.org/CVE-2026-156463</link>
@@ -282,162 +408,6 @@
       <description>Incorrect Authorization vulnerability in Apache Roller 5.1.2 through 6.1.7. Saving the Create weblog form did not check the site setting that controls whether users may create weblogs, so a registered user could create a weblog on a site that had tur…</description>
       <category>Medium</category>
       <pubDate>Mon, 21 Dec 2026 14:53:14 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134743 · 7.5 HIGH 🌩️ — Apache Roller: Denial of service through HTML formatting of long comments</title>
-      <link>https://vulnogram.org/CVE-2026-134743</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134743</guid>
-      <description>Inefficient Regular Expression Complexity vulnerability in Apache Roller 6.1.6 through 6.1.7. When HTML comments were enabled, formatting a comment&apos;s HTML took time that grew quadratically with the length of the text, so an unauthenticated attacker c…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 21 Dec 2026 14:52:37 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134742 · 5.4 MEDIUM — Apache Roller: Stored cross-site scripting in the rich-text editor through entry content and media file names</title>
-      <link>https://vulnogram.org/CVE-2026-134742</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134742</guid>
-      <description>Improper Neutralization of Input During Web Page Generation (&apos;Cross-site Scripting&apos;) vulnerability in Apache Roller 5.1.2 through 6.1.7. When a weblog used the rich-text editor, HTML saved in an entry and the names of media files inserted into an ent…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 21 Dec 2026 14:52:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134741 · 5.3 MEDIUM 🌩️ — Apache Roller: OAuth request-token endpoint returns stored token credentials without a signature check</title>
-      <link>https://vulnogram.org/CVE-2026-134741</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134741</guid>
-      <description>Missing Authentication for Critical Function vulnerability in Apache Roller 5.1.2 through 6.1.7. The OAuth 1.0a request-token endpoint returned the token and token secret of an existing authorization record without checking the request&apos;s signature, s…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 21 Dec 2026 14:51:53 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134626 · 7.5 HIGH 🌩️ — Apache Roller: Remote code execution through a ping server&apos;s error reply in Ping Now</title>
-      <link>https://vulnogram.org/CVE-2026-134626</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134626</guid>
-      <description>Improper Neutralization of Special Elements used in an Expression Language Statement (&apos;Expression Language Injection&apos;) vulnerability in Apache Roller 5.1.2 through 6.1.7. When a weblog administrator used Ping Now and the ping server answered with an…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 21 Dec 2026 14:51:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134190 · 4.3 MEDIUM — Apache Roller: Limited weblog members can publish entries through AtomPub</title>
-      <link>https://vulnogram.org/CVE-2026-134190</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134190</guid>
-      <description>Missing Authorization vulnerability in Apache Roller 5.1.2 through 6.1.7. When AtomPub is enabled, a weblog member with the Limited role, who may only save drafts, could publish entries through AtomPub. Users are recommended to upgrade to Apache Roll…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 21 Dec 2026 14:50:52 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134189 · 4.3 MEDIUM 🌩️ — Apache Roller: Host header used for absolute URLs in cached feeds and emails</title>
-      <link>https://vulnogram.org/CVE-2026-134189</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134189</guid>
-      <description>Improper Input Validation vulnerability in Apache Roller 5.1.2 through 6.1.7. When the site&apos;s absolute URL was not set, Roller built absolute links from the Host header of incoming requests, so an unauthenticated attacker could place links to a host…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 21 Dec 2026 14:50:37 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134188 · 4.8 MEDIUM 🌩️ — Apache Roller: Other sessions not ended when a user changes their own password</title>
-      <link>https://vulnogram.org/CVE-2026-134188</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134188</guid>
-      <description>Insufficient Session Expiration vulnerability in Apache Roller 6.1.5 through 6.1.7. The fix for CVE-2025-24859 ended a user&apos;s other sessions when an administrator changed the user&apos;s password, but not when users changed their own password, so a sessio…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 21 Dec 2026 14:50:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134187 · 7.4 HIGH 🌩️ — Apache Roller: External-login placeholder accepted as a password</title>
-      <link>https://vulnogram.org/CVE-2026-134187</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134187</guid>
-      <description>Improper Authentication vulnerability in Apache Roller 5.1.2 through 6.1.7. For users who log in through LDAP, Roller stores a placeholder value in place of a password, and its password checks accepted that placeholder as a password. When XML-RPC or…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 21 Dec 2026 14:50:21 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134186 · 7.5 HIGH 🌩️ — Apache Roller: Denial of service through banned-word checks on long comments</title>
-      <link>https://vulnogram.org/CVE-2026-134186</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134186</guid>
-      <description>Inefficient Regular Expression Complexity vulnerability in Apache Roller 5.1.2 through 6.1.7. Comments were checked against the banned-words list before their length was limited, and some bundled rules took time that grew quadratically with the lengt…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 21 Dec 2026 14:50:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134185 · 6.1 MEDIUM 🌩️ — Apache Roller: Reflected cross-site scripting through UI message arguments and the registration page</title>
-      <link>https://vulnogram.org/CVE-2026-134185</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134185</guid>
-      <description>Improper Neutralization of Input During Web Page Generation (&apos;Cross-site Scripting&apos;) vulnerability in Apache Roller 5.1.2 through 6.1.7. Several pages of the authoring interface and the registration page included request values in messages and form f…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 21 Dec 2026 14:49:56 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134184 · 7.5 HIGH 🌩️ — Apache Roller: XML external entity processing in OpenID discovery</title>
-      <link>https://vulnogram.org/CVE-2026-134184</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134184</guid>
-      <description>Improper Restriction of XML External Entity Reference vulnerability in Apache Roller 5.1.2 through 6.1.7. The OpenID login handler was active even when OpenID login was not enabled, and the OpenID library it used parsed discovery documents with exter…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 21 Dec 2026 14:49:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134183 · 4.8 MEDIUM 🌩️ — Apache Roller: Old password still accepted briefly after a password reset or account disable</title>
-      <link>https://vulnogram.org/CVE-2026-134183</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134183</guid>
-      <description>Insufficient Session Expiration vulnerability in Apache Roller 5.1.2 through 6.1.7. After an administrator reset a user&apos;s password, the user changed it, or the account was disabled, a server thread that had handled an earlier login for that user coul…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 21 Dec 2026 14:49:37 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-134176 · 9.8 CRITICAL 🌩️ — Apache Roller: Unauthenticated remote code execution through the installer page title</title>
-      <link>https://vulnogram.org/CVE-2026-134176</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-134176</guid>
-      <description>Improper Neutralization of Special Elements used in an Expression Language Statement (&apos;Expression Language Injection&apos;) vulnerability in Apache Roller 6.1.6 through 6.1.7. The installer took its page title from the request and looked it up as a messag…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 21 Dec 2026 14:49:22 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129489 · 4.1 MEDIUM — Apache Roller: HTML attribute injection through the entry search description</title>
-      <link>https://vulnogram.org/CVE-2026-129489</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129489</guid>
-      <description>Improper Neutralization of Input During Web Page Generation vulnerability in Apache Roller 5.1.0 through 6.1.7. The weblog page template printed an entry&apos;s search description inside the description meta tag without encoding it for an attribute, so a…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 21 Dec 2026 14:49:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129488 · 4.4 MEDIUM — Apache Roller: Stored cross-site scripting through entry titles in the pager and calendar</title>
-      <link>https://vulnogram.org/CVE-2026-129488</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129488</guid>
-      <description>Improper Neutralization of Input During Web Page Generation (&apos;Cross-site Scripting&apos;) vulnerability in Apache Roller 5.0.1 through 6.1.7. Entry titles submitted through AtomPub or XML-RPC were printed without encoding in the next/previous entry links…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 21 Dec 2026 14:48:54 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129487 · 6.1 MEDIUM 🌩️ — Apache Roller: Cross-site scripting through the tags parameter of weblog pages</title>
-      <link>https://vulnogram.org/CVE-2026-129487</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129487</guid>
-      <description>Improper Neutralization of Input During Web Page Generation (&apos;Cross-site Scripting&apos;) vulnerability in Apache Roller 4.0.0 through 6.1.7. Tag names given to a weblog page in its request were not always checked against the weblog&apos;s tags and were includ…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 21 Dec 2026 14:48:25 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129486 · 5.4 MEDIUM — Apache Roller: Weblog administrators can edit templates while custom themes are disabled</title>
-      <link>https://vulnogram.org/CVE-2026-129486</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129486</guid>
-      <description>Incorrect Authorization vulnerability in Apache Roller 5.0.1 through 6.1.7. When a site does not allow custom themes, the theme, stylesheet and template pages and the XML-RPC blogger.setTemplate method still let a weblog administrator change the webl…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 21 Dec 2026 14:47:56 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-149407 · 7.2 HIGH — Apache Syncope: Improper isolation in ConnId CMD bundle enables Remote Code Execution</title>
-      <link>https://vulnogram.org/CVE-2026-149407</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-149407</guid>
-      <description>Improper isolation or compartmentalization vulnerability in Apache Syncope. Apache Syncope includes the ConnId CMD connector bundle by default. This bundle executes operating-system commands taken from the connector configuration. An administrator wi…</description>
-      <category>High</category>
-      <pubDate>Mon, 21 Dec 2026 12:08:12 GMT</pubDate>
     </item>
   </channel>
 </rss>
