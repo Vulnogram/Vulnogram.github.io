@@ -11,7 +11,71 @@
       <title>PostgreSQL — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Thu, 24 Dec 2026 15:00:56 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:46:36 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-159039 · 8.1 HIGH — Out-of-bounds access, use after free and double free in keyset and scrollable cursors</title>
+      <link>https://vulnogram.org/CVE-2026-159039</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159039</guid>
+      <description>The driver keeps the rows and the keys of a scrollable or updatable cursor in caches of its own. In the cases below it read or wrote outside those caches, freed one of them twice, or used one after it was freed. The application can crash, its memory…</description>
+      <category>High</category>
+      <pubDate>Thu, 24 Dec 2026 14:32:52 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159038 · 7.5 HIGH — Memory corruption and lost writes when threads share a connection</title>
+      <link>https://vulnogram.org/CVE-2026-159038</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159038</guid>
+      <description>An application may use one connection from several threads, each with its own statement handle. In the cases below the driver did not lock the data that the threads share. Two threads could free the same memory, or one could read memory that the othe…</description>
+      <category>High</category>
+      <pubDate>Thu, 24 Dec 2026 14:32:51 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159037 · 7.5 HIGH — Buffer overflows with SQL_C_DEFAULT bindings (incomplete fix for CVE-2026-136512)</title>
+      <link>https://vulnogram.org/CVE-2026-159037</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159037</guid>
+      <description>An application that binds a result column as SQL_C_DEFAULT sizes its buffer from the type the driver described for the column. In the cases below the driver wrote a wider type into that buffer, or read a wider type from it. The bytes written past the…</description>
+      <category>High</category>
+      <pubDate>Thu, 24 Dec 2026 14:32:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159036 · 7 HIGH — MSDTC transactions resolved wrongly, and Windows log files other users can read</title>
+      <link>https://vulnogram.org/CVE-2026-159036</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159036</guid>
+      <description>These cases affect Windows. The first group concerns two things: connections enlisted in an MSDTC distributed transaction, and the XA library pgxalib that MSDTC loads. The second concerns the driver&apos;s log files. Work committed after the distributed t…</description>
+      <category>High</category>
+      <pubDate>Thu, 24 Dec 2026 14:32:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159035 · 6.4 MEDIUM — Crashes, hangs and buffer overflows with very large or unexpected input</title>
+      <link>https://vulnogram.org/CVE-2026-159035</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159035</guid>
+      <description>In the cases below a very long or an unexpected input crashed the application, made it hang, filled the disk that holds the debug log, or made the driver read or write outside a buffer. Several cases need a value of 1 GiB or more, or a hostile server…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 24 Dec 2026 14:32:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159034 · 6.8 MEDIUM — Applications read or write a large object other than the one intended</title>
+      <link>https://vulnogram.org/CVE-2026-159034</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159034</guid>
+      <description>In the cases below a row referred to a large object other than the one the application sent, or a large object was read in place of a column&apos;s value, while every call reported success. In an application that serves several users, one user&apos;s document…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 24 Dec 2026 14:32:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159033 · 6.8 MEDIUM — Connections without TLS or to another host, and passwords in the debug log</title>
+      <link>https://vulnogram.org/CVE-2026-159033</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159033</guid>
+      <description>In the cases below the driver dropped or cut a connection setting without an error, or wrote a secret into its debug log. A connection that was meant to verify the server could be made without TLS, so that someone on the network who poses as the serv…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 24 Dec 2026 14:32:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159032 · 4.8 MEDIUM — SQLSetPos updates or deletes the wrong row</title>
+      <link>https://vulnogram.org/CVE-2026-159032</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159032</guid>
+      <description>SQLSetPos and SQLBulkOperations update or delete the row that the application shows at a given position in its rowset. In the cases below they changed or deleted another row and returned success, or kept a change that the call had reported as failed.…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 24 Dec 2026 14:32:47 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-145687 · 5.9 MEDIUM — PgBouncer use-after-free when logging too-long user name</title>
       <link>https://vulnogram.org/CVE-2026-145687</link>
@@ -349,70 +413,6 @@
       <description>A parameter-array execution that fails part-way leaves the rows it has already queued on the statement handle, and the next execution on that handle sends them. After a data-at-execution batch is abandoned, by SQLCancel or a rejected SQLPutData, the…</description>
       <category>Medium</category>
       <pubDate>Wed, 25 Nov 2026 22:25:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136509 · 7.5 HIGH — Driver does not check that server replies match the queries it sent</title>
-      <link>https://vulnogram.org/CVE-2026-136509</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136509</guid>
-      <description>psqlODBC did not check that a server reply matches the query it sent: that a FETCH returns no more rows than it asked for, that each row has the described number of columns, that one query produces one result, and that a COPY, a transaction or the co…</description>
-      <category>High</category>
-      <pubDate>Wed, 25 Nov 2026 22:25:50 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136508 · 6.8 MEDIUM — MSDTC connections drop the connection&apos;s TLS and channel binding settings</title>
-      <link>https://vulnogram.org/CVE-2026-136508</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136508</guid>
-      <description>On Windows, when a connection takes part in a distributed transaction, psqlODBC and its XA library open further connections of their own to finish the transaction. These connections did not keep the security settings of the application&apos;s connection:…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 22:25:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136507 · 8.1 HIGH — Connection string injection in SQLDriverConnect and the MSDTC XA open string</title>
-      <link>https://vulnogram.org/CVE-2026-136507</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136507</guid>
-      <description>psqlODBC parsed and built connection strings in ways that let a value end early: - In a braced value, such as PWD={…}, a trailing byte 0x7d of a GBK, Big5 or SJIS character was taken for the closing brace. - A braced value that ended right after an e…</description>
-      <category>High</category>
-      <pubDate>Wed, 25 Nov 2026 22:25:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136506 · 7.5 HIGH — SQL injection through names the driver puts into its own queries</title>
-      <link>https://vulnogram.org/CVE-2026-136506</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136506</guid>
-      <description>psqlODBC builds queries of its own from names, and put these names into them without escaping or qualification: - the database name in SQLForeignKeys(); - the current schema name in catalog functions; - the table name in the currtid2() call that re-r…</description>
-      <category>High</category>
-      <pubDate>Wed, 25 Nov 2026 22:25:48 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136505 · 7.5 HIGH — Unchecked sizes and counters overflow driver buffers</title>
-      <link>https://vulnogram.org/CVE-2026-136505</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136505</guid>
-      <description>psqlODBC uses sizes and counts without checking their range, or keeps them in types too small for them: - A row array size of 0, set with SQLSetStmtAttr() or on the ARD, makes SQLSetPos() with SQL_REFRESH write past the bound arrays. - SQL_DESC_COUNT…</description>
-      <category>High</category>
-      <pubDate>Wed, 25 Nov 2026 22:25:47 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136504 · 5 MEDIUM — Debug log records the database password in clear text</title>
-      <link>https://vulnogram.org/CVE-2026-136504</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136504</guid>
-      <description>With the driver&apos;s debug log (MyLog) turned on, two paths write the database password to the log in clear text, both beside a line where the driver&apos;s own redaction masks it as PWD=xxxxx: - Pressing &quot;Test&quot; in the Windows data source setup dialog (psqls…</description>
-      <category>Medium</category>
-      <pubDate>Wed, 25 Nov 2026 22:25:47 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136503 · 7.5 HIGH — Use after free, double free and out-of-bounds writes in result and transaction clean-up</title>
-      <link>https://vulnogram.org/CVE-2026-136503</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136503</guid>
-      <description>psqlODBC frees memory that is still in use, frees it twice, or writes outside an application buffer in these cases: - The clean-up the driver runs at commit and rollback sends queries of its own, and the reply to one of them can start the clean-up ag…</description>
-      <category>High</category>
-      <pubDate>Wed, 25 Nov 2026 22:25:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-136502 · 8.1 HIGH — SQL injection and redirected writes because the driver reads SQL text differently from the server</title>
-      <link>https://vulnogram.org/CVE-2026-136502</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136502</guid>
-      <description>psqlODBC scans statement text itself to substitute parameters, translate ODBC escapes, join batched statements and rewrite queries for updatable cursors. Where it read the text differently from the server, text the driver took for data ran as SQL, or…</description>
-      <category>High</category>
-      <pubDate>Wed, 25 Nov 2026 22:25:46 GMT</pubDate>
     </item>
   </channel>
 </rss>

@@ -11,7 +11,83 @@
       <title>Red Hat, Inc. — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Thu, 24 Dec 2026 15:00:56 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:46:36 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-124757 · 7.8 HIGH — Needrestart: needrestart: local privilege escalation</title>
+      <link>https://vulnogram.org/CVE-2026-124757</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-124757</guid>
+      <description>A flaw was found in needrestart. An unprivileged local attacker can exploit this vulnerability to achieve privilege escalation and execute arbitrary commands with root privileges. The issue stems from unanchored control group (cgroup) path matching,…</description>
+      <category>High</category>
+      <pubDate>Thu, 24 Dec 2026 19:44:34 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159595 · 5.8 MEDIUM — Bluez: bluez: sdp_gen_record_pdu()` two-pass sdp record serializer heap-based buffer overflow</title>
+      <link>https://vulnogram.org/CVE-2026-159595</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159595</guid>
+      <description>A flaw was found in BlueZ&apos;s Service Discovery Protocol (SDP) record serializer (sdp_gen_record_pdu()). The two-pass serializer underallocates the destination heap buffer for SDP records whose first attribute is a scalar or string. The initial sizing…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 24 Dec 2026 19:29:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159594 · 7.4 HIGH — Bluez: bluez: heap buffer overflow in `encode_pdu()` via integer overflow</title>
+      <link>https://vulnogram.org/CVE-2026-159594</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159594</guid>
+      <description>A flaw was found in bluez. An integer overflow exists in encode_pdu() within src/shared/att.c when calculating the outgoing Attribute Protocol (ATT) PDU size for signed writes. When processing a large payload length, the uint16_t accumulator wraps, c…</description>
+      <category>High</category>
+      <pubDate>Thu, 24 Dec 2026 19:14:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-159548 · 8.8 HIGH — Ptp-operator: ptp-operator: potential privilege escalation due to olmv0 rbac role aggregation</title>
+      <link>https://vulnogram.org/CVE-2026-159548</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-159548</guid>
+      <description>A flaw was found in the OpenShift PTP Operator. When OLMv0 role aggregation is enabled, a user with namespace edit or admin can create or update PTP custom resources that the operator reconciles with elevated privileges. On affected OpenShift 4.12 th…</description>
+      <category>High</category>
+      <pubDate>Thu, 24 Dec 2026 17:54:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-158907 · 5.9 MEDIUM 🌩️ — Rsyslog: use-after-free in rainerscript `call` statement handling via config-load statement removal</title>
+      <link>https://vulnogram.org/CVE-2026-158907</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-158907</guid>
+      <description>A use-after-free flaw was discovered in the RainerScript code of rsyslog package. When rsyslog is loading its configuration it removes statements that have no effects, but if such statement was the first one on a given rule set a received message tha…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 24 Dec 2026 16:54:22 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-158906 · 5.3 MEDIUM 🌩️ — Rsyslog: imptcp ignores $allowedsender tcp directive, allowing unauthorized log injection</title>
+      <link>https://vulnogram.org/CVE-2026-158906</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-158906</guid>
+      <description>A flaw was found in the imptcp module from the rsyslog package. The imptcp ignores the legacy `$AllowedSender` directive allowing peers that were unauthorized to send messages to the rsyslog server to connect to it and get its messages processed and…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 24 Dec 2026 16:39:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-158905 · 4.8 MEDIUM 🌩️ — Rsyslog: overlong fractional seconds in a timestamp injects a raw character into log output and can stop rsyslog with ommongodb</title>
+      <link>https://vulnogram.org/CVE-2026-158905</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-158905</guid>
+      <description>A vulnerability was found in rsyslog package. When handling a received timestamp rsyslog doesn&apos;t limit the fractional seconds of the given timestamp, allowing a malicious actor to send a crafted log message with a overly long timestamp, leading an in…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 24 Dec 2026 16:15:15 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-158904 · 5.9 MEDIUM 🌩️ — Rsyslog: unauthenticated remote dos in tcp input modules via malformed octet-counted frames</title>
+      <link>https://vulnogram.org/CVE-2026-158904</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-158904</guid>
+      <description>A flaw was found on rsyslog&apos;s TCP input modules. A malformed frames may lead to one or two error messages being generated while the session stays open. An remote unauthenticated attacker may leverage that by sending repeatedly crafted frames to keep…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Thu, 24 Dec 2026 16:10:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-157950 · 8.8 HIGH — Quarkus-mcp-server-http: quarkus-mcp-server-http: predictable ids allow transient connection hijacking</title>
+      <link>https://vulnogram.org/CVE-2026-157950</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-157950</guid>
+      <description>A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension. The issue occurs because transient notification connections use predictable sequential identifiers and lack proper ownership validation. An a…</description>
+      <category>High</category>
+      <pubDate>Thu, 24 Dec 2026 15:05:14 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-155129 · 5.3 MEDIUM 🌩️ — Cockpit: cockpit-ws: unauthenticated remote crash via remote login to an attacker-controlled host</title>
       <link>https://vulnogram.org/CVE-2026-155129</link>
@@ -349,79 +425,6 @@
       <description>A flaw was found in ai-gateway-payload-processing. The default deployment configuration assigns excessive cluster-wide permissions to the service account, granting broad read access to secrets across all namespaces. An attacker who compromises the ed…</description>
       <category>Medium</category>
       <pubDate>Tue, 22 Dec 2026 11:00:25 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-155128 · 8.5 HIGH — Oadp-non-admin: velero: velero-plugin-for-aws: oadp-non-admin: tenant-controlled aws shared-config allows command execution in velero</title>
-      <link>https://vulnogram.org/CVE-2026-155128</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-155128</guid>
-      <description>A flaw was found in OADP self-service. When non-admin backups are enabled, a namespace tenant can supply an AWS credential Secret containing a crafted credential_process. The controller copies that Secret into openshift-adp, and Velero loads it as AW…</description>
-      <category>High</category>
-      <pubDate>Tue, 22 Dec 2026 10:25:41 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-137688 · 8.2 HIGH — Qemu-kvm: vhost-net: use-after-free via re-arming a vring on a freed bounce buffer</title>
-      <link>https://vulnogram.org/CVE-2026-137688</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-137688</guid>
-      <description>A flaw was found in QEMU&apos;s vhost-net implementation. A guest with a virtio-net device on the vhost-net data path can re-arm a virtqueue whose rings QEMU has already freed, causing the host kernel&apos;s vhost worker to write used-ring entries into freed Q…</description>
-      <category>High</category>
-      <pubDate>Tue, 22 Dec 2026 09:29:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-85041 · 7.8 HIGH — Insights-core: insights-core: local privilege escalation due to insufficient validation of executable paths derived from running processes</title>
-      <link>https://vulnogram.org/CVE-2026-85041</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-85041</guid>
-      <description>A flaw was found in insights-core. Insufficient validation of executable paths derived from running process information allows a local attacker to execute arbitrary code with root privileges during data collection by insights-client. This vulnerabili…</description>
-      <category>High</category>
-      <pubDate>Tue, 22 Dec 2026 09:21:42 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135115 · 8.8 HIGH — Samba: local privilege escalation via ncalrpc_as_system</title>
-      <link>https://vulnogram.org/CVE-2026-135115</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135115</guid>
-      <description>An **authentication bypass** issue has been found in the gensec_ncalrpc_update_internal function in auth/gensec/ncalrpc.c of the local RPC authentication in the **Samba** package. Samba grants NT AUTHORITY\SYSTEM when the caller’s Unix socket path is…</description>
-      <category>High</category>
-      <pubDate>Tue, 22 Dec 2026 06:41:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-156494 · 8.1 HIGH — Bluez: bluez: heap-based out-of-bounds write in avrcp browsing response generation</title>
-      <link>https://vulnogram.org/CVE-2026-156494</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-156494</guid>
-      <description>A flaw was found in bluez. An attacker within Bluetooth range can trigger a heap-based buffer overflow during Audio/Video Remote Control Profile (AVRCP) browsing response processing due to missing buffer size validation. Successful exploitation can c…</description>
-      <category>High</category>
-      <pubDate>Tue, 22 Dec 2026 06:22:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-156656 · 3.5 LOW — Libcomps: libcomps: crash via use-after-free in radix-tree key deletion</title>
-      <link>https://vulnogram.org/CVE-2026-156656</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-156656</guid>
-      <description>A flaw was found in libcomps. A local attacker can trigger this vulnerability by deleting specific dictionary keys that share prefixes with sibling entries, resulting in improper memory cleanup. This flaw leads to a heap use-after-free condition and…</description>
-      <category>Low</category>
-      <pubDate>Mon, 21 Dec 2026 18:31:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-156493 · 4.4 MEDIUM — Modemmanager: modemmanager: at command injection in the mbm plugin</title>
-      <link>https://vulnogram.org/CVE-2026-156493</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-156493</guid>
-      <description>A flaw was found in ModemManager. Authentication credentials supplied as bearer connection properties through the ModemManager D-Bus interface are not properly escaped before being included in AT commands sent to supported MBM (Ericsson) mobile broad…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 21 Dec 2026 18:31:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-156659 · 4.8 MEDIUM 🌩️ — Nbdkit: ip: insecure ipv4 loopback rule matching</title>
-      <link>https://vulnogram.org/CVE-2026-156659</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-156659</guid>
-      <description>A flaw was found in nbdkit&apos;s ip filter. The is_loopbackv4() function compared the peer IPv4 address returned by getpeername(2) in network byte order directly against the host-byte-order INADDR_LOOPBACK constant. On little-endian hosts this makes rule…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 21 Dec 2026 18:28:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-156644 · 7.7 HIGH — Datagrid/datagrid-8-rhel9-operator: infinispan-operator: potential privilege escalation due to olmv0 rbac role aggregation</title>
-      <link>https://vulnogram.org/CVE-2026-156644</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-156644</guid>
-      <description>A flaw was found in Infinispan Operator. An authenticated user with namespace edit privileges can supply custom hostname values within custom resource configuration fields. Because the operator reconciles these parameters using elevated cluster capab…</description>
-      <category>High</category>
-      <pubDate>Mon, 21 Dec 2026 17:52:38 GMT</pubDate>
     </item>
   </channel>
 </rss>
