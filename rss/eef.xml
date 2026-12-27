@@ -11,7 +11,63 @@
       <title>Erlang Ecosystem Foundation — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Sat, 26 Dec 2026 22:53:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 02:27:28 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-154051 · 6 MEDIUM — AshJsonApi related and relationship routes apply client filters as trusted input, disclosing private and policy-hidden data</title>
+      <link>https://vulnogram.org/CVE-2026-154051</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-154051</guid>
+      <description>Incorrect Authorization vulnerability in ash-project ash_json_api lets an API client filter the records of related and relationship routes on data hidden from them, and learn its value from which records come back. AshJsonApi.Controllers.Helpers.fetc…</description>
+      <category>Medium</category>
+      <pubDate>Sat, 26 Dec 2026 22:31:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-133554 · 7.4 HIGH — ash: nil actor short-circuit in Ash.Policy.FilterCheck allows anonymous access that forbid_if and authorize_unless policies forbid</title>
+      <link>https://vulnogram.org/CVE-2026-133554</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133554</guid>
+      <description>Incorrect Authorization vulnerability in Ash.Policy.FilterCheck in ash-project ash allows an attacker who reaches an action without an actor to read, update and destroy records that a forbid_if or authorize_unless policy forbids. Ash.Policy.FilterChe…</description>
+      <category>High</category>
+      <pubDate>Sat, 26 Dec 2026 22:31:20 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147603 · 5.9 MEDIUM — ash: keyset cursors built before field policies in Ash.Actions.Read allow disclosure of protected field values</title>
+      <link>https://vulnogram.org/CVE-2026-147603</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147603</guid>
+      <description>Improper Removal of Sensitive Information Before Storage or Transfer vulnerability in Ash.Actions.Read in ash-project ash allows an actor who may read records, but not a field that a field policy protects, to read the values of that field via keyset…</description>
+      <category>Medium</category>
+      <pubDate>Sat, 26 Dec 2026 22:30:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147785 · 5.9 MEDIUM — ash: unchecked at_path in Ash.Filter input parsing allows disclosure of private embedded attributes</title>
+      <link>https://vulnogram.org/CVE-2026-147785</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147785</guid>
+      <description>Incorrect Authorization vulnerability in Ash.Filter in ash-project ash allows an attacker who can pass a filter to Ash.Query.filter_input/2 to read attributes declared with public?: false inside an embedded resource via the at_path option of a filter…</description>
+      <category>Medium</category>
+      <pubDate>Sat, 26 Dec 2026 22:30:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-155842 · 5.9 MEDIUM — ash: missing load of records returned by atomic Ash.update_many allows disclosure of fields hidden by field policies</title>
+      <link>https://vulnogram.org/CVE-2026-155842</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-155842</guid>
+      <description>Incorrect Authorization vulnerability in Ash.Actions.Update.UpdateMany in ash-project ash allows an actor who may update records to read fields of those records that field policies hide from them. The atomic strategies of Ash.update_many/4 and Ash.up…</description>
+      <category>Medium</category>
+      <pubDate>Sat, 26 Dec 2026 22:29:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-140865 · 5.9 MEDIUM — ash: incomplete field-policy check of records returned by bulk actions allows disclosure of private attributes not selected by default</title>
+      <link>https://vulnogram.org/CVE-2026-140865</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140865</guid>
+      <description>Incorrect Authorization vulnerability in the bulk create, update and destroy actions in ash-project ash allows an actor who receives the records a bulk action wrote to read public?: false attributes that field policies hide from them. After a bulk wr…</description>
+      <category>Medium</category>
+      <pubDate>Sat, 26 Dec 2026 22:29:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-154312 · 2.1 LOW — ash: public-only field selection in Ash.Type.Struct allows disclosure of private fields hidden by field policies</title>
+      <link>https://vulnogram.org/CVE-2026-154312</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-154312</guid>
+      <description>Incorrect Authorization vulnerability in Ash.Type.Struct in ash-project ash allows an actor who runs a generic action, calculation or load that returns resource records to read private fields of those records that field policies hide from them. When…</description>
+      <category>Low</category>
+      <pubDate>Sat, 26 Dec 2026 22:29:04 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-115623 · 6.3 MEDIUM 🌩️ — Non-atomic failure counter in ejabberd mod_fail2ban lets concurrent failed logins evade the brute-force ban</title>
       <link>https://vulnogram.org/CVE-2026-115623</link>
@@ -383,63 +439,6 @@
       <description>Authorization Bypass Through User-Controlled Key vulnerability in ash-project ash_admin allows an AshAdmin user to read, update and delete rows of database tables that no resource exposes. For resources stored in several tables, AshAdmin takes the se…</description>
       <category>High</category>
       <pubDate>Tue, 15 Dec 2026 05:23:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135702 · 9.1 CRITICAL 🌩️ — ueberauth_apple: unsigned user parameter email in Ueberauth.Strategy.Apple allows identity spoofing</title>
-      <link>https://vulnogram.org/CVE-2026-135702</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135702</guid>
-      <description>Use of Less Trusted Source vulnerability in Ueberauth.Strategy.Apple in ueberauth ueberauth_apple allows an attacker with any Apple account to sign in under another user&apos;s email address via a forged user callback parameter. handle_callback!/1 in lib/…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 15 Dec 2026 05:19:31 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-137156 · 5.9 MEDIUM — `Ash.update_many/4` ignores the authorization default of the domain on its atomic path, updating records the update policies forbid</title>
-      <link>https://vulnogram.org/CVE-2026-137156</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-137156</guid>
-      <description>Missing Authorization vulnerability in ash-project ash allows an actor to update records that the update policies of a resource forbid them to update. Ash.update_many/4 did not take the authorize? option from the domain as the other actions do. Ash.A…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 15 Dec 2026 04:41:31 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-146411 · 5.9 MEDIUM — Runtime filter checks in Ash are decided without the tenant and `as_of` of the action, returning records that only another tenant&apos;s rows or a later version allow</title>
-      <link>https://vulnogram.org/CVE-2026-146411</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146411</guid>
-      <description>Incorrect Authorization vulnerability in ash-project ash allows an actor to read records that the read policies hide from them in their tenant, or hid at the point in time they read. When a policy with access_type :runtime has filter checks that the…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 15 Dec 2026 04:39:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-146747 · 5.9 MEDIUM — A runtime policy check in Ash receives `nil` for attributes with `select_by_default? false` on update and destroy, allowing actions the check should forbid</title>
-      <link>https://vulnogram.org/CVE-2026-146747</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146747</guid>
-      <description>Incorrect Authorization vulnerability in ash-project ash allows an actor to update or destroy records that a runtime policy check should forbid. To authorize an update or destroy, Ash.Can (lib/ash/can.ex) reads the record again and runs each policy c…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 15 Dec 2026 04:37:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-146940 · 2.1 LOW — Read actions in Ash run their `around_transaction` hooks before authorization, executing hook code for actors the policies deny</title>
-      <link>https://vulnogram.org/CVE-2026-146940</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-146940</guid>
-      <description>Incorrect Authorization vulnerability in ash-project ash allows an actor to run the around_transaction hooks of a read action that the policies forbid them to run. Ash.Actions.Read.run/3 (lib/ash/actions/read/read.ex) wraps the whole read in the arou…</description>
-      <category>Low</category>
-      <pubDate>Tue, 15 Dec 2026 04:35:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-140442 · 5.9 MEDIUM — `Ash.update_many/4` does not apply the read policies to a target given by its primary key on its atomic path, updating and returning records the actor cannot read</title>
-      <link>https://vulnogram.org/CVE-2026-140442</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-140442</guid>
-      <description>Incorrect Authorization vulnerability in ash-project ash allows an actor to update, and with return_records?: true to read, records that the read policies hide from them. A target of Ash.update_many/4 can be given as a record or by its primary key. A…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 15 Dec 2026 04:33:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-137158 · 7.4 HIGH — Read policies that need a runtime check in Ash are skipped by an atomic bulk destroy and by lateral-join loads</title>
-      <link>https://vulnogram.org/CVE-2026-137158</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-137158</guid>
-      <description>Incorrect Authorization vulnerability in ash-project ash allows an actor to destroy records that their read policy hides, and to load related records through join records that their read policy hides. A read policy that can only be decided against th…</description>
-      <category>High</category>
-      <pubDate>Tue, 15 Dec 2026 04:25:36 GMT</pubDate>
     </item>
   </channel>
 </rss>
