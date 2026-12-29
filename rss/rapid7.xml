@@ -11,7 +11,39 @@
       <title>Rapid7, Inc. — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Mon, 28 Dec 2026 19:49:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:54:26 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-147839 · 8.8 HIGH — Certs authenticator takes the username from any certificate in the client chain, not the certificate the client provided</title>
+      <link>https://vulnogram.org/CVE-2026-147839</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-147839</guid>
+      <description>The GUI TLS listener requires a client certificate. It trusts Client.CaCertificate and also every CA in Client.Crypto.RootCerts. Go&apos;s TLS stack only checks proof of key possession and the chain for the leaf, PeerCertificates[0]. Any further certifica…</description>
+      <category>High</category>
+      <pubDate>Mon, 28 Dec 2026 23:52:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-148113 · 6.5 MEDIUM — Any reader can crash the whole server process through SearchFile</title>
+      <link>https://vulnogram.org/CVE-2026-148113</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-148113</guid>
+      <description>SearchFile converts the caller’s uint64 offset to int64, so a value of 2^63 or more, such as 18446744073709551615, becomes negative. For a backwards search (forward:false) the code then calls make([]byte, offset) with that negative length and Go pani…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 28 Dec 2026 23:43:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-155411 · 4.3 MEDIUM — trace() exposes all orgs&apos; recent queries and server logs without permission</title>
+      <link>https://vulnogram.org/CVE-2026-155411</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-155411</guid>
+      <description>The trace() VQL function builds a zip with the server&apos;s goroutine and allocation profiles, the in-memory logs of every component, and the text of the last ~100 VQL queries run on the server, then uploads it into the caller&apos;s notebook. It performs no…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 28 Dec 2026 23:39:25 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-155410 · 4.3 MEDIUM — starl() lets users without NETWORK make server-side HTTP requests (SSRF)</title>
+      <link>https://vulnogram.org/CVE-2026-155410</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-155410</guid>
+      <description>The starl() VQL function compiles and runs user-supplied Starlark code with the qri-io/starlib module loader, which includes the http.star module, and it performs no permission check. Any principal that can run VQL on the server (for example the buil…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 28 Dec 2026 23:32:54 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-113805 · 9.3 CRITICAL 🌩️ — Nextworld ScanWorkX Unauthenticated Remote Code Execution via BinaryFormatter Deserialization in LabelArchive Handler</title>
       <link>https://vulnogram.org/CVE-2026-113805</link>
@@ -394,39 +426,6 @@
       <category>High</category>
       <category>Network Exploitable</category>
       <pubDate>Wed, 25 Nov 2026 04:26:22 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-135908 · 5.3 MEDIUM 🌩️ — Rapid7 Metasploit Framework Pre-authentication CPU exhaustion vulnerability</title>
-      <link>https://vulnogram.org/CVE-2026-135908</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-135908</guid>
-      <description>Rapid7 Metasploit Framework versions prior to 6.5.10 are vulnerable to an uncontrolled resource consumption issue in Rex::Proto::Http::Request#normalize!. A remote, unauthenticated attacker can send an HTTP request with a deeply nested path that trig…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 24 Nov 2026 14:54:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-132038 · 7.8 HIGH — Rapid7 Metasploit Framework Local Privilege Escalation via Insecure msfdb PostgreSQL Configuration</title>
-      <link>https://vulnogram.org/CVE-2026-132038</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-132038</guid>
-      <description>Rapid7 Metasploit Framework versions prior to 6.5.10 suffer from an Improper Access Control issue in the msfdb database initialisation component whereby a PostgreSQL cluster initialised via msfdb init is configured with trust authentication and a wor…</description>
-      <category>High</category>
-      <pubDate>Wed, 18 Nov 2026 15:08:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-113631 · 6.5 MEDIUM — ONLYOFFICE Docs View-Only Users Can Export Non-Rendered Document Data via sendForm Callback URL Replacement</title>
-      <link>https://vulnogram.org/CVE-2026-113631</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-113631</guid>
-      <description>Incorrect authorization in the sendForm RPC handler and Session JWT reconnect handling in ONLYOFFICE Docs (Document Server) 9.4.0-129 on the official onlyoffice/documentserver container allows an authenticated view-only user to export a reconstructed…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 16 Nov 2026 16:35:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-113630 · 7.8 HIGH — ONLYOFFICE Docs Local Privilege Escalation to Root via Sed Command Injection in documentserver-flush-cache.sh</title>
-      <link>https://vulnogram.org/CVE-2026-113630</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-113630</guid>
-      <description>Command injection in the documentserver-flush-cache.sh maintenance helper in ONLYOFFICE Docs (Document Server) 9.4.0-129 on the official onlyoffice/documentserver container allows a local attacker with command execution as the ds user to execute arbi…</description>
-      <category>High</category>
-      <pubDate>Mon, 16 Nov 2026 16:31:01 GMT</pubDate>
     </item>
   </channel>
 </rss>

@@ -11,7 +11,103 @@
       <title>Zephyr Project — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Mon, 28 Dec 2026 19:49:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:54:26 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-120031 · 4.8 MEDIUM — Use-after-free of queued net_buf in NXP MCUX UDC endpoint enqueue</title>
+      <link>https://vulnogram.org/CVE-2026-120031</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120031</guid>
+      <description>The NXP MCUX USB device controller drivers (drivers/usb/udc/udc_mcux_ehci.c and drivers/usb/udc/udc_mcux_ip3511.c) link a transfer buffer into the endpoint queue in udc_mcux_ep_enqueue() with udc_buf_put(), then return the result of udc_mcux_ep_try_f…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 28 Dec 2026 19:46:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-120030 · 7.8 HIGH — arm64 MMU memory-domain partitions and user stacks mapped to the wrong physical frames, exposing reused memory to user mode</title>
+      <link>https://vulnogram.org/CVE-2026-120030</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120030</guid>
+      <description>On arm64, private_map() in arch/arm64/core/mmu.c builds a memory domain&apos;s private mapping for a memory partition (arch_mem_domain_partition_add()) or a user thread stack (map_thread_stack()). It creates a fresh valid, access-flagged, EL0-accessible d…</description>
+      <category>High</category>
+      <pubDate>Mon, 28 Dec 2026 19:46:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-120029 · 8.8 HIGH — Kernel out-of-bounds read/write via oversized buffer_size in k_pipe_init syscall</title>
+      <link>https://vulnogram.org/CVE-2026-120029</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120029</guid>
+      <description>The k_pipe_init() system call verifier z_vrfy_k_pipe_init() in kernel/pipe.c checks only that the calling thread can write the supplied buffer. It does not limit buffer_size to RING_BUFFER_MAX_SIZE. The value goes to ring_buf_init(), whose only size…</description>
+      <category>High</category>
+      <pubDate>Mon, 28 Dec 2026 19:46:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-120028 · 7 HIGH — eSPI syscall verifiers validate the live user packet instead of the kernel copy, allowing user-mode kernel memory writes</title>
+      <link>https://vulnogram.org/CVE-2026-120028</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120028</guid>
+      <description>The eSPI syscall verification handlers in drivers/espi/espi_handlers.c copied the caller&apos;s packet structure into a kernel-side snapshot but range-checked the buf/data and len fields by re-reading them from the live user-space structure. In addition,…</description>
+      <category>High</category>
+      <pubDate>Mon, 28 Dec 2026 19:46:44 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-120027 · 4.8 MEDIUM — Out-of-bounds write in Bluetooth H:4 UART HCI driver deferred RX buffer allocation</title>
+      <link>https://vulnogram.org/CVE-2026-120027</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120027</guid>
+      <description>The H:4 UART HCI transport driver (drivers/bluetooth/hci/h4.c) writes past the end of a receive buffer when an incoming HCI packet is handled through the deferred allocation path. If the UART ISR cannot allocate an RX buffer, rx_thread() allocates on…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 28 Dec 2026 19:46:42 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-120026 · 5 MEDIUM — DHCPv4 client applies gateway, DNS and lease options from replies its state machine rejects</title>
+      <link>https://vulnogram.org/CVE-2026-120026</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120026</guid>
+      <description>The Zephyr DHCPv4 client applies the options in a received reply before checking whether the client&apos;s current state accepts that reply. In subsys/net/lib/dhcpv4/dhcpv4.c, net_dhcpv4_input() checked only op, xid, chaddr and hlen, then called dhcpv4_pa…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 28 Dec 2026 19:46:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-120025 · 5.3 MEDIUM — Bluetooth Classic L2CAP Echo Request timer left armed across disconnect corrupts kernel timeout queue</title>
+      <link>https://vulnogram.org/CVE-2026-120025</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120025</guid>
+      <description>In the Bluetooth Classic L2CAP signaling code (subsys/bluetooth/host/classic/l2cap_br.c), bt_l2cap_br_echo_req() used the signaling channel&apos;s rtx_work as the Echo Request RTX timer (30 seconds). l2cap_br_disconnected() cancelled that work only when a…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 28 Dec 2026 19:46:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-120024 · 3.7 LOW — Out-of-bounds read in IPv4 header checksum calculation in Zephyr networking stack</title>
+      <link>https://vulnogram.org/CVE-2026-120024</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120024</guid>
+      <description>net_calc_chksum_ipv4() in subsys/net/ip/utils.c computed the IPv4 header checksum with a flat calc_chksum() over pkt-&gt;buffer-&gt;data for net_pkt_ip_hdr_len() + net_pkt_ipv4_opts_len() bytes (up to 60, from the header&apos;s IHL field). It never checked that…</description>
+      <category>Low</category>
+      <pubDate>Mon, 28 Dec 2026 19:46:37 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-120023 · 5.3 MEDIUM — Race between rx_thread and UART ISR in Bluetooth H:4 HCI driver leaks RX buffers, causing persistent denial of service</title>
+      <link>https://vulnogram.org/CVE-2026-120023</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120023</guid>
+      <description>The Bluetooth H:4 UART HCI transport (drivers/bluetooth/hci/h4.c) did not keep rx_thread() and the UART interrupt handler from allocating the receive buffer for the same packet. rx_thread() would allocate when h4-&gt;rx.have_hdr &amp;&amp; !h4-&gt;rx.buf with no e…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 28 Dec 2026 19:46:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-120022 · 3.6 LOW — Xtensa lazy HiFi sharing leaks coprocessor registers across threads on interrupt-driven context switch</title>
+      <link>https://vulnogram.org/CVE-2026-120022</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120022</guid>
+      <description>With CONFIG_XTENSA_LAZY_HIFI_SHARING enabled, the Xtensa architecture port relies on clearing the HiFi (AudioEngineLX) bit in CPENABLE on every context switch, so that the next thread to use HiFi instructions traps and the kernel saves the current ow…</description>
+      <category>Low</category>
+      <pubDate>Mon, 28 Dec 2026 19:46:34 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-120021 · 2.5 LOW — Shell obscured input mode reveals masked input (passwords) in cleartext on line redraw and history recall</title>
+      <link>https://vulnogram.org/CVE-2026-120021</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120021</guid>
+      <description>The Zephyr shell provides an obscured input mode (shell_obscure_set(), CONFIG_SHELL_START_OBSCURED) intended for login and password prompts: typed characters are echoed as *. The mask was only applied to per-character echo (char_replace(), reprint_fr…</description>
+      <category>Low</category>
+      <pubDate>Mon, 28 Dec 2026 19:46:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-120020 · 5.9 MEDIUM — Unbounded spin and network RX deadlock in TCP socket recv() with MSG_WAITALL on non-blocking sockets</title>
+      <link>https://vulnogram.org/CVE-2026-120020</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120020</guid>
+      <description>zsock_recv_stream_timed() in subsys/net/lib/sockets/sockets_inet.c mishandles a stream recv()/recvmsg() that uses MSG_WAITALL with no wait time left. This happens when the call is non-blocking (MSG_DONTWAIT or O_NONBLOCK), or when an SO_RCVTIMEO dead…</description>
+      <category>Medium</category>
+      <pubDate>Mon, 28 Dec 2026 19:46:31 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-118032 · 5.3 MEDIUM — Bluetooth GATT: unsynchronized pending notification batch leads to NULL dereference and buffer reuse in the host</title>
       <link>https://vulnogram.org/CVE-2026-118032</link>
@@ -316,102 +412,6 @@
       <description>The system-call verifiers z_vrfy_i2c_target_driver_register() and z_vrfy_i2c_target_driver_unregister() in drivers/i2c/i2c_handlers.c validated the device argument as K_OBJ_DRIVER_I2C, which is the kernel-object type of I2C controller devices. The im…</description>
       <category>Medium</category>
       <pubDate>Sun, 13 Dec 2026 04:59:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-108512 · 4.8 MEDIUM — Out-of-bounds write in Quectel BG9x modem driver ICCID response handling</title>
-      <link>https://vulnogram.org/CVE-2026-108512</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-108512</guid>
-      <description>The Quectel BG9x offloaded modem driver strips the +QCCID: prefix from the modem&apos;s ICCID response in on_cmd_atcmdinfo_iccid() (drivers/modem/vendor_standalone/quectel/bg9x/quectel-bg9x.c) using memmove(). The length passed to memmove() was the length…</description>
-      <category>Medium</category>
-      <pubDate>Sun, 13 Dec 2026 04:59:21 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-102958 · 5.5 MEDIUM — NULL pointer dereference in I3C CCC handling reachable from user mode via the i3c_do_ccc() syscall</title>
-      <link>https://vulnogram.org/CVE-2026-102958</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-102958</guid>
-      <description>i3c_do_ccc() is a system call. Its verification handler, z_vrfy_i3c_do_ccc() in drivers/i3c/i3c_handlers.c, range-checks the Common Command Code data buffer payload-&gt;ccc.data and the target array payload-&gt;targets.payloads only when they are non-NULL,…</description>
-      <category>Medium</category>
-      <pubDate>Sun, 13 Dec 2026 04:59:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-110175 · 5.3 MEDIUM — Bluetooth host TX processor self-deadlock and assert when an HCI send fails</title>
-      <link>https://vulnogram.org/CVE-2026-110175</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-110175</guid>
-      <description>When send_buf() fails in the Bluetooth host&apos;s bt_conn_tx_processor() (subsys/bluetooth/host/conn.c), the TX processor calls bt_conn_disconnect() inline. For a connected link this calls bt_hci_cmd_send_sync() for HCI Disconnect, which queues the comma…</description>
-      <category>Medium</category>
-      <pubDate>Fri, 11 Dec 2026 14:11:54 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-110174 · 3.3 LOW — Uninitialized kernel stack disclosure in hwinfo reset-cause syscalls</title>
-      <link>https://vulnogram.org/CVE-2026-110174</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-110174</guid>
-      <description>The syscall verification handlers z_vrfy_hwinfo_get_reset_cause() and z_vrfy_hwinfo_get_supported_reset_cause() in drivers/hwinfo/hwinfo_handlers.c declare an uninitialized local uint32_t on the kernel stack, pass its address to the driver implementa…</description>
-      <category>Low</category>
-      <pubDate>Wed, 09 Dec 2026 15:57:41 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-110173 · 5.2 MEDIUM — EC host command request length truncation allows out-of-bounds read via USB backend</title>
-      <link>https://vulnogram.org/CVE-2026-110173</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-110173</guid>
-      <description>The EC host command framework&apos;s verify_rx() in subsys/mgmt/ec_host_cmd/ec_host_cmd_handler.c computed the expected request size rx_header-&gt;data_len + RX_HEADER_SIZE into a uint16_t. A host-supplied data_len of 0xFFF8-0xFFFF makes the size wrap to 0-7…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 08 Dec 2026 17:49:42 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-107926 · 5.3 MEDIUM — Single malformed or foreign-version packet resets the PTP port in Zephyr IEEE 1588 stack</title>
-      <link>https://vulnogram.org/CVE-2026-107926</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-107926</guid>
-      <description>In the Zephyr IEEE 1588 (PTP) stack, ptp_port_event_gen() in subsys/net/lib/ptp/port.c treated every message rejected by ptp_msg_post_recv() as a port fault and returned PTP_EVT_FAULT_DETECTED. It did the same for a zero-length datagram. ptp_msg_post…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 07 Dec 2026 17:35:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-107925 · 5.3 MEDIUM — Race in IPv6 next-hop neighbor lookup leads to NULL interface dereference in net_ipv6_prepare_for_send</title>
-      <link>https://vulnogram.org/CVE-2026-107925</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-107925</guid>
-      <description>net_ipv6_prepare_for_send() in subsys/net/ip/ipv6_nbr.c resolves the outgoing interface for a next hop that is not on-link by prefix. This covers a link-local destination, and also the default router&apos;s link-local address for any routed packet. It doe…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 07 Dec 2026 17:35:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-107924 · 5.9 MEDIUM — Zephyr CoAP client cancels all requests on a single malformed datagram</title>
-      <link>https://vulnogram.org/CVE-2026-107924</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-107924</guid>
-      <description>The CoAP client library (subsys/net/lib/coap/coap_client.c) treated any CoAP parse failure in recv_response() as a socket error. When coap_packet_parse() rejected a received datagram (for example one shorter than the 4-byte CoAP header, or one with a…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 07 Dec 2026 17:35:47 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-107923 · 3.9 LOW — Race in EC host command STM32 SPI backend lets the SPI host overwrite a request after validation</title>
-      <link>https://vulnogram.org/CVE-2026-107923</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-107923</guid>
-      <description>The STM32 SPI backend for the EC host command subsystem (subsys/mgmt/ec_host_cmd/backends/ec_host_cmd_backend_spi_stm32.c) could re-arm RX DMA into the shared request buffer while the handler thread was still processing a request it had already valid…</description>
-      <category>Low</category>
-      <pubDate>Mon, 07 Dec 2026 17:35:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-107470 · 6.5 MEDIUM — Out-of-bounds write in WINC1500 Wi-Fi offload driver via firmware-reported socket IDs on accept</title>
-      <link>https://vulnogram.org/CVE-2026-107470</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-107470</guid>
-      <description>The WINC1500 Wi-Fi offload driver (drivers/wifi/winc1500/wifi_winc1500.c) keeps per-socket state in w1500_data.socket_data[], sized by CONFIG_WIFI_WINC1500_OFFLOAD_MAX_SOCKETS (default 2). The socket event callback winc1500_socket_cb() and the accept…</description>
-      <category>Medium</category>
-      <pubDate>Sun, 06 Dec 2026 15:16:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-107469 · 7.2 HIGH — LwM2M client write handlers skip access checks for payload-supplied paths, allowing servers to write the Security object</title>
-      <link>https://vulnogram.org/CVE-2026-107469</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-107469</guid>
-      <description>The LwM2M client in subsys/net/lib/lwm2m enforces authorization in handle_request() only against the path in the CoAP request URI: the per-server access control list (CONFIG_LWM2M_ACCESS_CONTROL_ENABLE) and the LwM2M rule that a non-bootstrap server…</description>
-      <category>High</category>
-      <pubDate>Sun, 06 Dec 2026 15:16:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-93466 · 7.8 HIGH — Integer wraparound in bbram_read and bbram_write syscalls allows user threads to read and overwrite kernel memory below the BBRAM region</title>
-      <link>https://vulnogram.org/CVE-2026-93466</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-93466</guid>
-      <description>The BBRAM system call verifiers z_vrfy_bbram_read() and z_vrfy_bbram_write() in drivers/bbram/bbram_handlers.c validated the device object and the user buffer but never validated the caller-supplied offset and size. Range checking was left to the ind…</description>
-      <category>High</category>
-      <pubDate>Sun, 06 Dec 2026 15:16:29 GMT</pubDate>
     </item>
   </channel>
 </rss>
