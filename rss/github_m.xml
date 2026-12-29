@@ -11,7 +11,131 @@
       <title>GitHub, Inc. — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Tue, 29 Dec 2026 10:33:48 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:47:14 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-162095 · 2 LOW — node-tar does not consume GNU oldgnu sparse (typeflag &apos;S&apos;) continuation blocks, causing an entry-framing differential</title>
+      <link>https://vulnogram.org/CVE-2026-162095</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162095</guid>
+      <description>node-tar is a tar archive manipulation library for Node.js. Prior to 8.1.1, the parser in src/parser.ts ignores the isextended marker and continuation blocks of an old-GNU sparse entry with typeflag S. It consequently begins reading stored data one o…</description>
+      <category>Low</category>
+      <pubDate>Tue, 29 Dec 2026 18:07:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-162094 · 2 LOW — node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential</title>
+      <link>https://vulnogram.org/CVE-2026-162094</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162094</guid>
+      <description>node-tar is a tar archive manipulation library for Node.js. Prior to 8.1.3, parseKVLine in src/pax.ts does not reject leading whitespace before a PAX record key, so a key such as space-path is ignored by node-tar while GNU tar applies it. In a pipeli…</description>
+      <category>Low</category>
+      <pubDate>Tue, 29 Dec 2026 18:06:05 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-162093 · 6.8 MEDIUM — node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes</title>
+      <link>https://vulnogram.org/CVE-2026-162093</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162093</guid>
+      <description>node-tar is a tar archive manipulation library for Node.js. From 7.0.0 until 8.1.4, Header.encode() calls splitPrefix() for attacker-controlled archive paths, and splitPrefix() repeatedly normalizes and measures a growing path while moving one compon…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 29 Dec 2026 18:04:25 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-162092 · 7.1 HIGH — node-tar: ReadEntry.arrayBuffer() returns the whole zlib output buffer or shared Buffer pool behind a small entry, disclosing other process memory</title>
+      <link>https://vulnogram.org/CVE-2026-162092</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162092</guid>
+      <description>node-tar is a tar archive manipulation library for Node.js. From 8.0.0 until 8.1.4, ReadEntry.arrayBuffer() and ReadEntry.bytes() in src/read-entry.ts can return the backing ArrayBuffer of a Buffer-backed input chunk instead of a copy of the entry bo…</description>
+      <category>High</category>
+      <pubDate>Tue, 29 Dec 2026 18:03:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-162048 · 7.5 HIGH 🌩️ — node-tar: extract() from a gzip stream that fails partway throws from codecStream&apos;s &apos;data&apos; handler and exits the process</title>
+      <link>https://vulnogram.org/CVE-2026-162048</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162048</guid>
+      <description>node-tar is a tar archive manipulation library for Node.js. From 8.0.0 until 8.1.5, codecStream in src/server/codecs.ts can receive a zlib data event in its &apos;data&apos; handler after an input error has closed the output controller and destroyed the zlib s…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 29 Dec 2026 18:01:10 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-162021 · 2 LOW — node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show</title>
+      <link>https://vulnogram.org/CVE-2026-162021</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162021</guid>
+      <description>node-tar is a tar archive manipulation library for Node.js. Prior to 8.1.6, decNumber in src/header.ts reads the eight-byte checksum field as twelve bytes, so eight octal digits with no terminator can consume a numeric type byte and fail validation.…</description>
+      <category>Low</category>
+      <pubDate>Tue, 29 Dec 2026 17:52:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-162009 · 5.7 MEDIUM — node-tar creates a symlink pointing outside the extraction directory on Linux and macOS</title>
+      <link>https://vulnogram.org/CVE-2026-162009</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162009</guid>
+      <description>node-tar is a tar archive manipulation library for Node.js. From 8.0.0 until 8.1.9, extract() and extractSync() in src/unpack.ts use #stripAbsolutePath to split symbolic-link targets on backslashes while the POSIX file system treats a segment such as…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 29 Dec 2026 17:44:56 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-161993 · 6.8 MEDIUM — node-tar: Archive paths of repeated `c:` roots cost quadratic CPU on extraction</title>
+      <link>https://vulnogram.org/CVE-2026-161993</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161993</guid>
+      <description>node-tar is a tar archive manipulation library for Node.js. From 4.4.18 until 5.0.0, from 5.0.10 until 6.0.0, and from 6.1.9 until 8.0.0, extraction with preservePaths unset of an archive entry whose path contains many repeated c: roots causes stripA…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 29 Dec 2026 17:32:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-161970 · 2.5 LOW — node-tar: Windows Drive Root Bypasses preservePaths False in PackBase.#finish() via Post-Strip winchars.decode()</title>
+      <link>https://vulnogram.org/CVE-2026-161970</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161970</guid>
+      <description>node-tar is a tar archive manipulation library for Node.js. Prior to 8.2.1, PackBase.#finish() in src/pack.ts decodes the private-use colon through winchars.decode() after stripAbsolutePath() validates a source path when configured with platform: &apos;wi…</description>
+      <category>Low</category>
+      <pubDate>Tue, 29 Dec 2026 16:48:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-161966 · 2.5 LOW — node-tar: On Windows, extract() writes a file through a symbolic link whose target does not exist</title>
+      <link>https://vulnogram.org/CVE-2026-161966</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161966</guid>
+      <description>node-tar is a tar archive manipulation library for Node.js. From 8.2.0 until 8.2.2, extract() and extractSync() on Windows can open a file entry through a symbolic link whose target does not yet exist because newFileFlags in src/write-flag.ts uses O_…</description>
+      <category>Low</category>
+      <pubDate>Tue, 29 Dec 2026 16:46:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-161965 · 8.6 HIGH 🌩️ — ReactNative Run: Untrusted npm lifecycle scripts executed server-side and service bound to all interfaces in reactnative-esm</title>
+      <link>https://vulnogram.org/CVE-2026-161965</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161965</guid>
+      <description>ReactNative Run serves React Native examples. Prior to 0.4.0, reactnative-esm ran `npm install` and `bun install` of user-requested packages without `--ignore-scripts`, so a malicious package&apos;s lifecycle scripts (preinstall/postinstall) executed on t…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 29 Dec 2026 16:15:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-161964 · 4.4 MEDIUM — LibreNMS: Stored XSS in device SLAs list view via IP SLA tag/owner</title>
+      <link>https://vulnogram.org/CVE-2026-161964</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161964</guid>
+      <description>LibreNMS is a network monitoring system. Prior to 26.11.0, includes/html/pages/device/slas.inc.php renders device-controlled SLA tag, owner, type, and related values without output encoding in the device SLAs list view. An attacker who controls these…</description>
+      <category>Medium</category>
+      <pubDate>Tue, 29 Dec 2026 16:03:05 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-161962 · 7.2 HIGH — eProsima Fast DDS: Buffer overflow via unchecked key_len in AESGCMGMAC CryptoToken deserialization</title>
+      <link>https://vulnogram.org/CVE-2026-161962</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161962</guid>
+      <description>eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, an authenticated DDS-Security participant can provide malformed CryptoToken key…</description>
+      <category>High</category>
+      <pubDate>Tue, 29 Dec 2026 16:00:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-161322 · 7.5 HIGH 🌩️ — eProsima Fast DDS: StatefulReader CPU exhaustion via crafted RTPS DATA and HEARTBEAT sequence numbers</title>
+      <link>https://vulnogram.org/CVE-2026-161322</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161322</guid>
+      <description>eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, a crafted RTPS DATA message followed by a HEARTBEAT can place a high sequence-n…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 29 Dec 2026 15:58:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-161321 · 9.2 CRITICAL 🌩️ — eProsima Fast DDS: assertion failure in `SequenceNumber_t::operator+` when processing HEARTBEAT with `lastSN.high = INT32_MAX` — all readers crash simultaneously</title>
+      <link>https://vulnogram.org/CVE-2026-161321</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161321</guid>
+      <description>eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, crafted RTPS sequence-number values can reach uncapped arithmetic in SequenceNu…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 29 Dec 2026 15:55:05 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-161320 · 7.4 HIGH 🌩️ — Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain()</title>
       <link>https://vulnogram.org/CVE-2026-161320</link>
@@ -315,128 +439,6 @@
       <category>High</category>
       <category>Network Exploitable</category>
       <pubDate>Mon, 28 Dec 2026 21:22:24 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-161264 · 6.5 MEDIUM — ArangoDB: Unclamped client-controlled topK/LIMIT in vector index search (APPROX_NEAR_*) allows unbounded memory allocation (CWE-789)</title>
-      <link>https://vulnogram.org/CVE-2026-161264</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161264</guid>
-      <description>ArangoDB is a native multi-model database for documents, graphs, and key-values. From 3.12.4 until 3.12.13, when the non-default vector index is enabled, the LIMIT and OFFSET of an AQL query using APPROX_NEAR_COSINE or APPROX_NEAR_L2 directly determi…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 28 Dec 2026 21:21:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-161262 · 9.9 CRITICAL — Cross-database authorization bypass via /_admin/aardvark grants superuser access to any authenticated user</title>
-      <link>https://vulnogram.org/CVE-2026-161262</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161262</guid>
-      <description>ArangoDB is a native multi-model database for documents, graphs, and key-values. From 3.12.0 until 3.12.10, requests under /_admin/aardvark/ receive an internal superuser context before authorization. An authenticated user can use AQL-capable routes…</description>
-      <category>Critical</category>
-      <pubDate>Mon, 28 Dec 2026 21:20:20 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-161259 · 6.5 MEDIUM — ArangoDB: LZ4 request-body decompression has no size limit, allowing authenticated server memory exhaustion (DoS)</title>
-      <link>https://vulnogram.org/CVE-2026-161259</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161259</guid>
-      <description>ArangoDB is a native multi-model database for documents, graphs, and key-values. From 3.12.0 until 3.12.14, x-arango-lz4 request-body decompression can exhaust server memory before request dispatch. Releases before 3.12.13 lack a per-request decompre…</description>
-      <category>Medium</category>
-      <pubDate>Mon, 28 Dec 2026 21:18:38 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-161254 · 7.1 HIGH — ArangoDB: Read-only users can cancel other users&apos; modification queries across databases</title>
-      <link>https://vulnogram.org/CVE-2026-161254</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161254</guid>
-      <description>ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, DELETE /_db/&lt;db&gt;/_api/transaction/write is reachable with read access to one database and, when query tracking is enabled as it is by default, aborts m…</description>
-      <category>High</category>
-      <pubDate>Mon, 28 Dec 2026 21:16:48 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-161185 · 7.7 HIGH — Nginx UI health-check test endpoint lacks secure-session and original-caller enforcement</title>
-      <link>https://vulnogram.org/CVE-2026-161185</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161185</guid>
-      <description>Nginx UI is a web user interface for the Nginx web server. Prior to 2.9.0, the TestHealthCheck endpoint at POST /api/site_navigation/test_health_check/:id does not enforce the secure-session check used by other privileged health-check routes. An auth…</description>
-      <category>High</category>
-      <pubDate>Mon, 28 Dec 2026 21:12:31 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-161211 · 9.8 CRITICAL 🌩️ — Nu Html Checker: Remote code execution in the checker service through request-supplied schemas</title>
-      <link>https://vulnogram.org/CVE-2026-161211</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161211</guid>
-      <description>The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 28 Dec 2026 21:11:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-161203 · 7.5 HIGH 🌩️ — ArangoDB: Unauthenticated HTTP/2 request-body buffering allows server memory exhaustion (DoS)</title>
-      <link>https://vulnogram.org/CVE-2026-161203</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161203</guid>
-      <description>ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, the HTTP/2 request path buffers DATA frames without enforcing the per-request body-size limit used by HTTP/1.1, and authentication is deferred until th…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Mon, 28 Dec 2026 20:56:55 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-161201 · 8.6 HIGH — SmallVec: Safe Cow::Owned conversion leaves SmallVec owning freed memory</title>
-      <link>https://vulnogram.org/CVE-2026-161201</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161201</guid>
-      <description>SmallVec is a Rust vector optimization that stores a small number of items inline. In version 2.0.0-beta.5, From&lt;Cow&lt;&apos;_, [Item]&gt;&gt; for SmallVec&lt;Item, INLINE, Global&gt; in src/conversions.rs handles Cow::Owned by adopting the source Vec allocation withou…</description>
-      <category>High</category>
-      <pubDate>Mon, 28 Dec 2026 18:49:22 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-161198 · 7.7 HIGH — Cube: SQL Injection in the Pinot, Dremio and JDBC drivers via a specially crafted request</title>
-      <link>https://vulnogram.org/CVE-2026-161198</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161198</guid>
-      <description>Cube is a semantic layer for building data applications. Prior to 1.4.4, 1.6.70, and 1.7.12 on their respective release lines, the Cube Pinot, Dremio, and JDBC driver packages use parameter escaping that does not match the target SQL dialects. An aut…</description>
-      <category>High</category>
-      <pubDate>Mon, 28 Dec 2026 18:32:58 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-161196 · 7.7 HIGH — Cube: SQL Injection in the Athena driver via a specially crafted request</title>
-      <link>https://vulnogram.org/CVE-2026-161196</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161196</guid>
-      <description>Cube is a semantic layer for building data applications. Prior to 1.4.4, 1.6.70, and 1.7.12 on their respective release lines, the Cube Athena driver package uses MySQL-oriented parameter escaping rather than Athena&apos;s standard-SQL rules. An authentic…</description>
-      <category>High</category>
-      <pubDate>Mon, 28 Dec 2026 18:25:14 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-161194 · 7.7 HIGH — Cube: SQL Injection in database drivers via a specially crafted request</title>
-      <link>https://vulnogram.org/CVE-2026-161194</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161194</guid>
-      <description>Cube is a semantic layer for building data applications. Prior to 1.4.4, 1.6.70, and 1.7.12 on their respective release lines, the Cube Presto and Trino driver packages use SQL parameter escaping that does not match the Presto and Trino dialects. An…</description>
-      <category>High</category>
-      <pubDate>Mon, 28 Dec 2026 18:20:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-161190 · 8.8 HIGH — python-arango: AQL Injection via Unsanitized Filter Field Names in `build_filter_conditions()`</title>
-      <link>https://vulnogram.org/CVE-2026-161190</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161190</guid>
-      <description>python-arango is the official Python driver for ArangoDB. From 7.6.1 until 8.3.4, build_filter_conditions() in arango/utils.py inserts caller-controlled filter field names into AQL query text rather than passing the names as bind parameters. Applicat…</description>
-      <category>High</category>
-      <pubDate>Mon, 28 Dec 2026 18:14:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-161188 · 7.5 HIGH — Nginx UI: Debug request-trace endpoints leak plaintext credentials to read-only (api:read) personal access tokens</title>
-      <link>https://vulnogram.org/CVE-2026-161188</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161188</guid>
-      <description>Nginx UI is a web user interface for the Nginx web server. From 2.5.3 until 3.0.0, the authenticated /api/debug router exposes an in-memory store of audited requests and responses to callers including read-only api:read service tokens, while the audi…</description>
-      <category>High</category>
-      <pubDate>Mon, 28 Dec 2026 18:08:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-161180 · 9.9 CRITICAL — Borg Backup Server: Authenticated Borg argument injection permits root command execution on backup agents</title>
-      <link>https://vulnogram.org/CVE-2026-161180</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161180</guid>
-      <description>Borg Backup Server is a GUI manager for multiple Borg endpoints. Prior to 2.94.1, an authenticated non-admin user with access to an agent and the agent-scoped manage_plans permission can execute operating-system commands on the associated client mach…</description>
-      <category>Critical</category>
-      <pubDate>Mon, 28 Dec 2026 18:03:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-161178 · 9.9 CRITICAL — Arkeep: Non-admin argument injection in backup `sources` permits OS command execution on the agent via restic --password-command</title>
-      <link>https://vulnogram.org/CVE-2026-161178</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-161178</guid>
-      <description>Arkeep is a self-hosted backup management tool for multiple servers built on Restic and Rclone. Prior to 0.6.0, an authenticated user with the non-admin user role can execute arbitrary shell commands on any agent host by placing a restic command-line…</description>
-      <category>Critical</category>
-      <pubDate>Mon, 28 Dec 2026 17:59:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
