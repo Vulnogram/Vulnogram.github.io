@@ -11,7 +11,41 @@
       <title>Red Hat, Inc. — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Wed, 30 Dec 2026 07:44:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:03:21 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-162399 · 9.8 CRITICAL 🌩️ — Resource-agents: resource-agents: redis agent runs commands as root from redis info output</title>
+      <link>https://vulnogram.org/CVE-2026-162399</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162399</guid>
+      <description>A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey servers in Pacemaker clusters. The agent processes the managed server&apos;s INFO response in an unsafe way, allowing a client of the managed server t…</description>
+      <category>Critical</category>
+      <category>Network Exploitable</category>
+      <pubDate>Wed, 30 Dec 2026 09:56:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-162394 · 8.2 HIGH 🌩️ — Keylime: keylime: registrar allows unauthenticated overwrite of agent contact data and tls certificate</title>
+      <link>https://vulnogram.org/CVE-2026-162394</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162394</guid>
+      <description>A flaw was found in the keylime registrar. A re-registration request for an existing agent that omits the TPM identity fields is accepted, allowing the stored contact address and TLS certificate of that agent to be replaced before the TPM-based chall…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Wed, 30 Dec 2026 08:51:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-162382 · 6.5 MEDIUM — Libqb: libqb: arbitrary file deletion through client-controlled ring buffer file paths</title>
+      <link>https://vulnogram.org/CVE-2026-162382</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162382</guid>
+      <description>A flaw was found in libqb&apos;s shared-memory interprocess communication (IPC) implementation. The file paths used for cleanup during connection teardown are stored in memory shared with the client. A local attacker permitted to connect to an affected se…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 30 Dec 2026 08:21:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-162381 · 8.4 HIGH — Libqb: libqb: file ownership takeover through the per-connection ipc directory in /dev/shm</title>
+      <link>https://vulnogram.org/CVE-2026-162381</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162381</guid>
+      <description>A flaw was found in libqb&apos;s interprocess communication (IPC) implementation. When a client connects, a per-connection directory is created in a world-readable temporary filesystem and its ownership is given to the client before the service creates it…</description>
+      <category>High</category>
+      <pubDate>Wed, 30 Dec 2026 08:16:27 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-162098 · 5.3 MEDIUM 🌩️ — Quay: quay: oauth redirect_uri path validation accepts sibling paths via prefix match</title>
       <link>https://vulnogram.org/CVE-2026-162098</link>
@@ -392,38 +426,6 @@
       <description>A flaw was found in kuadrant-operator. Improper role aggregation rules within the Operator Lifecycle Manager (OLM) grant namespace-scoped users unintended Role-Based Access Control (RBAC) privileges through custom resources. An authenticated user wit…</description>
       <category>High</category>
       <pubDate>Tue, 22 Dec 2026 17:43:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-156546 · 9.9 CRITICAL — Rhoso-operators/openstack-rhel9-operator: openstack-operator: potential privilege escalation due to olmv0 rbac role aggregation</title>
-      <link>https://vulnogram.org/CVE-2026-156546</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-156546</guid>
-      <description>A flaw was found in the OpenStack meta-operator. The operator reconciles its namespaced OpenStack custom resource from any namespace on the cluster and identifies the single authoritative instance by resource name alone, without considering the names…</description>
-      <category>Critical</category>
-      <pubDate>Tue, 22 Dec 2026 15:58:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-128868 · 7.8 HIGH — Qemu-kvm: rtl8139: use-after-free via loopback dma write into its own hot-unplug register</title>
-      <link>https://vulnogram.org/CVE-2026-128868</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-128868</guid>
-      <description>A flaw was found in QEMU&apos;s rtl8139 network device. In C+ mode with the loopback path enabled, a transmitted frame is written back to guest-chosen addresses during receive processing. A privileged guest can point the transmit descriptors at the PCIe r…</description>
-      <category>High</category>
-      <pubDate>Tue, 22 Dec 2026 13:56:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-157256 · 7.8 HIGH — Qemu-kvm: virtio-gpu: use-after-free and double free via guest-triggered reset during response writeback</title>
-      <link>https://vulnogram.org/CVE-2026-157256</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-157256</guid>
-      <description>A flaw was found in QEMU&apos;s virtio-gpu device. While the device processes a command, a privileged guest can point the command&apos;s device-writable response buffer at the ECAM address of the root port&apos;s Bridge Control register. On completion, the bounce-b…</description>
-      <category>High</category>
-      <pubDate>Tue, 22 Dec 2026 13:00:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-148665 · 7.8 HIGH — Qemu-kvm: virtio-pci: use-after-free via completion dma write to the parent root port slot control</title>
-      <link>https://vulnogram.org/CVE-2026-148665</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-148665</guid>
-      <description>A flaw was found in QEMU&apos;s virtio-pci implementation. Virtio writes guest-chosen data to guest-chosen addresses as part of normal completion: writable descriptors are written back and the used ring is updated. A privileged guest can point either at t…</description>
-      <category>High</category>
-      <pubDate>Tue, 22 Dec 2026 12:59:53 GMT</pubDate>
     </item>
   </channel>
 </rss>
