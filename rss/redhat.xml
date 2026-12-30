@@ -11,7 +11,67 @@
       <title>Red Hat, Inc. — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Wed, 30 Dec 2026 16:03:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:03:43 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-162737 · 6.5 MEDIUM — Cryostat: cryostat: stored credential disclosure via discovery plugin callback uri</title>
+      <link>https://vulnogram.org/CVE-2026-162737</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162737</guid>
+      <description>A flaw was found in Cryostat. An authenticated remote attacker with discovery plugin registration permissions can exploit an authorization check failure when registering a new plugin callback. By supplying a callback request referencing stored creden…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 30 Dec 2026 20:51:19 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-162738 · 5 MEDIUM — Quay: quay: ssrf via user-controlled robot federation oidc issuer discovery and jwks fetch</title>
+      <link>https://vulnogram.org/CVE-2026-162738</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162738</guid>
+      <description>A flaw was found in Quay. An authenticated user capable of managing robot identity federation bindings can supply a malicious OpenID Connect (OIDC) issuer URL. When validating a federated token, Quay fetches configuration data from the issuer without…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 30 Dec 2026 19:41:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-162113 · 5 MEDIUM — Quay: quay: ssrf via unvalidated foreign/nondistributable layer urls forwarded to clair</title>
+      <link>https://vulnogram.org/CVE-2026-162113</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162113</guid>
+      <description>A flaw was found in Red Hat Quay when image security scanning is enabled. An authenticated attacker with image push privileges can supply malicious remote layer references to trigger Server-Side Request Forgery (SSRF). This issue allows the backend s…</description>
+      <category>Medium</category>
+      <pubDate>Wed, 30 Dec 2026 19:21:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-162651 · 6.5 MEDIUM 🌩️ — Resteasy-core: resteasy: fail-open authorization bypass when securitycontext is null in rolebasedsecurityfilter</title>
+      <link>https://vulnogram.org/CVE-2026-162651</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162651</guid>
+      <description>A flaw was found in RESTEasy. When deployed in environments where user security context information is missing, the role-based security filter fails open rather than denying access. A remote, unauthenticated attacker can exploit this flaw to bypass a…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Wed, 30 Dec 2026 18:46:33 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-162345 · 5.9 MEDIUM 🌩️ — Rsyslog: rsyslog: race in omhttp/omelasticsearch rate limiter with repeatedmsgreduction</title>
+      <link>https://vulnogram.org/CVE-2026-162345</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162345</guid>
+      <description>A flaw was found in rsyslog modules that share a rate limiter across threads without adequate locking (imhttp input; omhttp and omelasticsearch outputs when failing messages into a retry ruleset). With RepeatedMsgReduction enabled, concurrent use can…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Wed, 30 Dec 2026 16:56:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-162346 · 7.5 HIGH 🌩️ — Rsyslog: rsyslog: rate limiter memory leak on unparsable messages</title>
+      <link>https://vulnogram.org/CVE-2026-162346</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162346</guid>
+      <description>A flaw was found in rsyslog’s rate-limiting path. If a message failed to parse before the rate-limit decision, rsyslog could drop the message without freeing its memory. Repeated unparsable input can grow rsyslogd memory until the process is killed o…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Wed, 30 Dec 2026 16:41:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-162344 · 4.8 MEDIUM 🌩️ — Rsyslog: rsyslog: gtls permitexpiredcerts accepts expired certs from unknown issuers</title>
+      <link>https://vulnogram.org/CVE-2026-162344</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162344</guid>
+      <description>A flaw was found in the rsyslog GnuTLS (gtls) netstream driver. When streamDriver.permitExpiredCerts is set to on or warn, validation stopped after detecting an expired certificate and skipped further checks, so expired certificates from unknown issu…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Wed, 30 Dec 2026 16:07:39 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-162399 · 9.8 CRITICAL 🌩️ — Resource-agents: resource-agents: redis agent runs commands as root from redis info output</title>
       <link>https://vulnogram.org/CVE-2026-162399</link>
@@ -369,63 +429,6 @@
       <category>High</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 22 Dec 2026 20:26:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-158192 · 9.9 CRITICAL — Agent-sandbox/agent-sandbox-rhel9-operator: kubernetes-sigs-agent-sandbox: potential privilege escalation due to olmv0 rbac role aggregation</title>
-      <link>https://vulnogram.org/CVE-2026-158192</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-158192</guid>
-      <description>The sandbox-router accepts requests from any namespace and proxies them to any sandbox without checking whether the caller is allowed to use that sandbox. This lets tenants access the HTTPS and GRPC services of another tenant sandbox. A default confi…</description>
-      <category>Critical</category>
-      <pubDate>Tue, 22 Dec 2026 20:24:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-158190 · 6.3 MEDIUM — Exploit-intelligence/exploit-intelligence-operator-controller-rhel9: exploit-iq-operator: potential privilege escalation due to olmv0 rbac role aggregation</title>
-      <link>https://vulnogram.org/CVE-2026-158190</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-158190</guid>
-      <description>When aggregation is enabled, a user with edit or admin in one project can create the cluster role. The operator then acts with its own privileges. A principal with namespace edit permissions can already run arbitrary images in their namespace via a s…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 22 Dec 2026 20:03:56 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-129257 · 6.2 MEDIUM — Dbus: file descriptor leak via scm_rights in dbus-daemon credential reading on have_cmsgcred builds allows local denial of service</title>
-      <link>https://vulnogram.org/CVE-2026-129257</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-129257</guid>
-      <description>A flaw was found in dbus. A local attacker can cause a denial of service (DoS) by repeatedly sending unexpected control messages containing file descriptors during the initial credential exchange over the local socket. Because the daemon fails to clo…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 22 Dec 2026 19:57:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-158189 · 9.9 CRITICAL — Multicluster-globalhub/multicluster-globalhub-rhel9-operator: multicluster-global-hub: potential privilege escalation due to olmv0 rbac role aggregation</title>
-      <link>https://vulnogram.org/CVE-2026-158189</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-158189</guid>
-      <description>This vulnerability has two main exploit paths. First, a user with namespace-scoped admin or edit privileges in a single project can create a ManagedClusterMigration CR in that namespace. This causes migration-ctrl to create ManagedServiceAccounts, Kl…</description>
-      <category>Critical</category>
-      <pubDate>Tue, 22 Dec 2026 19:47:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-158187 · 4.3 MEDIUM — Build-of-trustee/trustee-rhel9-operator: trustee-operator: potential privilege escalation due to olmv0 rbac role aggregation</title>
-      <link>https://vulnogram.org/CVE-2026-158187</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-158187</guid>
-      <description>A flaw was found in the Trustee Operator&apos;s KbsConfig reconciler. The controller watches KbsConfig resources cluster-wide but performs ConfigMap operations in the operator&apos;s namespace without validating the origin namespace of the triggering resource.…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 22 Dec 2026 19:26:33 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-157858 · 5.9 MEDIUM 🌩️ — Sssd: starttls referral rebind discloses ldap service bind credentials</title>
-      <link>https://vulnogram.org/CVE-2026-157858</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-157858</guid>
-      <description>A flaw was found in SSSD&apos;s LDAP provider. When StartTLS is used with a simple-bind service account and LDAP referral chasing is enabled, an active on-path attacker who can alter the StartTLS response can cause SSSD to follow a referral to an attacker…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 22 Dec 2026 17:50:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-155942 · 8.1 HIGH — Github.com/kuadrant/kuadrant-operator: kuadrant-operator: kuadrant-operator: potential privilege escalation due to olmv0 rbac role aggregation</title>
-      <link>https://vulnogram.org/CVE-2026-155942</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-155942</guid>
-      <description>A flaw was found in kuadrant-operator. Improper role aggregation rules within the Operator Lifecycle Manager (OLM) grant namespace-scoped users unintended Role-Based Access Control (RBAC) privileges through custom resources. An authenticated user wit…</description>
-      <category>High</category>
-      <pubDate>Tue, 22 Dec 2026 17:43:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
