@@ -11,7 +11,37 @@
       <title>OpenSSL Software Foundation — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Tue, 29 Dec 2026 18:47:13 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:19:23 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-72896 — Nonce Truncation in Provider CCM Ciphers After Post-Key Parameter Changes</title>
+      <link>https://vulnogram.org/CVE-2026-72896</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-72896</guid>
+      <description>Issue summary: An application that installs a CCM key before setting the IV length, tag length or L value may have its nonce silently truncated, so that distinct nonces produce identical ciphertext and tag. Impact summary: An attacker who observes th…</description>
+      <pubDate>Tue, 29 Dec 2026 19:11:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-136763 — Client Certificate Verification Bypass in TLS Renegotiation with GOST Key Exchange</title>
+      <link>https://vulnogram.org/CVE-2026-136763</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-136763</guid>
+      <description>Issue summary: A server that uses GOST key exchange cipher suites and requests a client certificate may complete a renegotiation without a CertificateVerify message, because a flag set during the GOST key exchange is not cleared for the next handshak…</description>
+      <pubDate>Tue, 29 Dec 2026 19:11:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-133887 · 5.9 MEDIUM 🌩️ — NULL Pointer Dereference in RSA X9.31 Signature Verification</title>
+      <link>https://vulnogram.org/CVE-2026-133887</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-133887</guid>
+      <description>Issue summary: Verifying an RSA signature with X9.31 padding may dereference a NULL pointer when the RSA operation produces a zero result. Impact summary: An attacker can crash an application that verifies RSA signatures with X9.31 padding, causing a…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Tue, 29 Dec 2026 19:11:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-107495 — CCM Authentication Bypass When AAD Is Split Across Update Calls</title>
+      <link>https://vulnogram.org/CVE-2026-107495</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-107495</guid>
+      <description>Issue summary: When associated data (AAD) for a CCM cipher is supplied in more than one EVP_EncryptUpdate() or EVP_DecryptUpdate() call, only the final chunk is authenticated, and the call still reports success. Impact summary: An attacker able to mo…</description>
+      <pubDate>Tue, 29 Dec 2026 19:11:27 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-120664 · 7.5 HIGH 🌩️ — Quadratic RFC 3779 Path Validation Cost on Non-Canonical IPAddrBlocks Extensions</title>
       <link>https://vulnogram.org/CVE-2026-120664</link>
@@ -420,40 +450,6 @@
       <category>Medium</category>
       <category>Network Exploitable</category>
       <pubDate>Tue, 09 Jun 2026 16:03:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-45445 · 7.5 HIGH 🌩️ — AES-OCB IV Ignored on EVP_Cipher() Path</title>
-      <link>https://vulnogram.org/CVE-2026-45445</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-45445</guid>
-      <description>Issue summary: When an application drives an AES-OCB context through the public EVP_Cipher() one-shot interface, the application-supplied initialisation vector (IV) is silently discarded. Impact summary: Every message encrypted under the same key use…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 09 Jun 2026 16:03:31 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-42771 · 6.2 MEDIUM — Possible Out of Bounds Read in X509_VERIFY_PARAM_set1_email()</title>
-      <link>https://vulnogram.org/CVE-2026-42771</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-42771</guid>
-      <description>Issue summary: When the X509_VERIFY_PARAM_set1_email is called by an application to validate a crafted e-mail address, such as during S/MIME message validation, an out of bounds read can happen. Impact summary: This out of bounds read will not direct…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 09 Jun 2026 16:03:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-42770 · 3.7 LOW 🌩️ — FFC-DH Peer Validation Uses Attacker-Supplied q</title>
-      <link>https://vulnogram.org/CVE-2026-42770</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-42770</guid>
-      <description>Issue summary: When EVP_PKEY_derive_set_peer() is called with a DHX (X9.42) peer key, the peer key is not properly checked for the subgroup membership. Impact summary: A malicious peer which presents an X9.42 key carrying the victim&apos;s p and g paramet…</description>
-      <category>Low</category>
-      <category>Network Exploitable</category>
-      <pubDate>Tue, 09 Jun 2026 16:03:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-42769 · 5.3 MEDIUM — Trust-Anchor Substitution via cert/issuer Typo in CMP rootCaKeyUpdate</title>
-      <link>https://vulnogram.org/CVE-2026-42769</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-42769</guid>
-      <description>Issue Summary: An error in the callback used to verify the certificate provided in a Root CA key update Certificate Management Protocol (CMP) message response rendered the certificate validation ineffectual, which could lead to escalation of credenti…</description>
-      <category>Medium</category>
-      <pubDate>Tue, 09 Jun 2026 16:03:28 GMT</pubDate>
     </item>
   </channel>
 </rss>
