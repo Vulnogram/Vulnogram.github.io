@@ -11,7 +11,15 @@
       <title>Zephyr Project — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Thu, 31 Dec 2026 10:10:45 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:01:26 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-120669 · 4.8 MEDIUM — Use-after-free of a QUIC stream while delivering STREAM frame data in the Zephyr QUIC stack</title>
+      <link>https://vulnogram.org/CVE-2026-120669</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-120669</guid>
+      <description>The QUIC STREAM frame handler handle_stream_frame() in subsys/net/lib/quic/quic_packet.c used the target struct quic_stream without holding a reference. For a stream opened by the peer, the only reference was handed to the accept queue (k_fifo_put(&amp;c…</description>
+      <category>Medium</category>
+      <pubDate>Thu, 31 Dec 2026 15:36:46 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-120031 · 4.8 MEDIUM — Use-after-free of queued net_buf in NXP MCUX UDC endpoint enqueue</title>
       <link>https://vulnogram.org/CVE-2026-120031</link>
@@ -404,14 +412,6 @@
       <description>The PTP stack&apos;s management TLV parser, tlv_mgmt_post_recv() in subsys/net/lib/ptp/tlv.c, finds the struct ptp_tlv_container for a received PTP_MGMT_CLOCK_DESCRIPTION TLV by applying CONTAINER_OF() to the TLV pointer itself. That pointer points into t…</description>
       <category>Low</category>
       <pubDate>Sun, 13 Dec 2026 04:59:24 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-110731 · 5.5 MEDIUM — Type confusion in I2C target register/unregister syscalls allows user-mode kernel crash</title>
-      <link>https://vulnogram.org/CVE-2026-110731</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-110731</guid>
-      <description>The system-call verifiers z_vrfy_i2c_target_driver_register() and z_vrfy_i2c_target_driver_unregister() in drivers/i2c/i2c_handlers.c validated the device argument as K_OBJ_DRIVER_I2C, which is the kernel-object type of I2C controller devices. The im…</description>
-      <category>Medium</category>
-      <pubDate>Sun, 13 Dec 2026 04:59:23 GMT</pubDate>
     </item>
   </channel>
 </rss>
