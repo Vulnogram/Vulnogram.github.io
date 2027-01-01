@@ -97,7 +97,7 @@
 
         <footer class="foot">
           <p><a href="https://vulnogram.org/rss/">All CVE feeds</a> · <a href="https://vulnogram.org/cve-index/">CVE Quality Index</a></p>
-          <p class="copy">© Chandan B.N, 2026 · <img class="copy-logo" src="https://vulnogram.org/css/logo.svg" alt=""/> Vulnogram Project · Important vulnerability info for humans</p>
+          <p class="copy">© Chandan B.N, 2027 · <img class="copy-logo" src="https://vulnogram.org/css/logo.svg" alt=""/> Vulnogram Project · Important vulnerability info for humans</p>
         </footer>
       </div>
       <script>(function(){var c=document.getElementById('theme-toggle');var s=localStorage.getItem('theme');var d=s?(s==='dark'):window.matchMedia('(prefers-color-scheme: dark)').matches;function a(x){document.body.setAttribute('data-theme',x?'dark':'light');c.checked=x;}a(d);c.onchange=function(){localStorage.setItem('theme',c.checked?'dark':'light');a(c.checked);};})();</script>
