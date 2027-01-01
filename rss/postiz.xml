@@ -11,7 +11,79 @@
       <title>Postiz — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Fri, 01 Jan 2027 03:37:36 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:21:53 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2027-1980 · 8.1 HIGH — Missing validation in multipart media uploads lets any signed-in user overwrite or delete stored media files</title>
+      <link>https://vulnogram.org/CVE-2027-1980</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2027-1980</guid>
+      <description>Postiz uploads large media files to Cloudflare R2 in parts. The browser asks the backend to start an upload, to sign each part and to complete or cancel the upload. The backend took the file name, the upload identifier and the part number of these re…</description>
+      <category>High</category>
+      <pubDate>Fri, 01 Jan 2027 10:02:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2027-1979 · 8.1 HIGH — Missing cross-site request protection lets another website act as a signed-in user</title>
+      <link>https://vulnogram.org/CVE-2027-1979</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2027-1979</guid>
+      <description>Postiz identifies a signed-in user by a session cookie. On installations served over HTTPS the cookie was marked to be sent on requests from any website, and the backend accepted form-encoded request bodies without checking where a request came from…</description>
+      <category>High</category>
+      <pubDate>Fri, 01 Jan 2027 09:57:34 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2027-1978 · 4.6 MEDIUM — Channel connection not bound to the starting browser lets an attacker attach a victim&apos;s social account</title>
+      <link>https://vulnogram.org/CVE-2027-1978</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2027-1978</guid>
+      <description>Postiz connects a social channel by sending the user to the platform to approve access and then completing the connection when the platform returns them to Postiz. The step that completed the connection took the organization from the value stored whe…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 01 Jan 2027 09:55:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2027-1977 · 6.8 MEDIUM — Main website origin trusted for credentialed requests lets script on that site act as a signed-in user</title>
+      <link>https://vulnogram.org/CVE-2027-1977</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2027-1977</guid>
+      <description>The Postiz backend lists the origins whose pages may call it with the user&apos;s session cookie and read the responses. Besides the frontend, the list included the address configured as the main website. This is an overly permissive cross-origin policy.…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 01 Jan 2027 09:52:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2027-1976 · 5.4 MEDIUM — Missing plan check on the AI chat endpoint lets organizations without an AI plan use the assistant</title>
+      <link>https://vulnogram.org/CVE-2027-1976</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2027-1976</guid>
+      <description>Postiz includes an AI assistant in the post editor and an AI agent, both offered on paid plans only. The backend checked the plan on the agent endpoint but not on the chat endpoint that serves the editor&apos;s assistant. A signed-in member of an organiza…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 01 Jan 2027 09:48:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2027-1975 · 5.4 MEDIUM — Unvalidated length in thread splitting lets any signed-in user run their own prompts on the language model</title>
+      <link>https://vulnogram.org/CVE-2027-1975</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2027-1975</guid>
+      <description>Postiz can split a long post into a thread with the help of a language model. The request carries the post and the maximum length of each part. The backend did not check that the length was a number and placed it in the instructions given to the mode…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 01 Jan 2027 09:45:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2027-1974 · 4.3 MEDIUM — Missing plan check on webhook updates lets members create webhooks beyond their plan&apos;s limit</title>
+      <link>https://vulnogram.org/CVE-2027-1974</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2027-1974</guid>
+      <description>Postiz limits the number of webhooks an organization can have by its subscription plan. The backend checked that limit when a webhook was created, but not when a webhook was updated, and the update stored a new webhook when the identifier it named ma…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 01 Jan 2027 09:43:15 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2027-1973 · 6.5 MEDIUM — Unlimited array items in AI chat requests let a signed-in user crash the backend</title>
+      <link>https://vulnogram.org/CVE-2027-1973</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2027-1973</guid>
+      <description>Postiz offers an AI chat assistant. The library behind it validates the request body with a schema and keeps an error for every invalid array item. Postiz limited the size of the request body to 50 MB, but not the number of array items in it. A signe…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 01 Jan 2027 09:37:57 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2027-1972 · 5.4 MEDIUM — Missing subscription check on the MCP endpoints lets organizations without a plan use the AI agent</title>
+      <link>https://vulnogram.org/CVE-2027-1972</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2027-1972</guid>
+      <description>Postiz offers an MCP server that accepts the same API key as the public API and exposes the Postiz tools and the AI agent to MCP clients. The public API refuses an organization without a subscription, and the web interface makes the AI agent availabl…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 01 Jan 2027 09:34:31 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-150732 · 6.8 MEDIUM — Forged refund review notice lets a customer get any charge refunded past the refund limits</title>
       <link>https://vulnogram.org/CVE-2026-150732</link>
