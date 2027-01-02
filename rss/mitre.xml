@@ -11,7 +11,95 @@
       <title>MITRE Corporation — recent CVEs</title>
       <link>https://vulnogram.org/</link>
     </image>
-    <lastBuildDate>Fri, 01 Jan 2027 19:33:21 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:25:03 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-52054 · 5.3 MEDIUM</title>
+      <link>https://vulnogram.org/CVE-2026-52054</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-52054</guid>
+      <description>Cesanta Mongoose before 7.22 has an infinite loop in find_opt() in the PPP implementation. The option parser does not reject options with a zero-length field, causing the parsing loop to never advance. A remote attacker can cause a permanent denial o…</description>
+      <category>Medium</category>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-52053 · 5.9 MEDIUM 🌩️</title>
+      <link>https://vulnogram.org/CVE-2026-52053</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-52053</guid>
+      <description>Cesanta Mongoose before 7.22 has an out-of-bounds read in rx_ip6() when parsing IPv6 extension headers. The parsing loop advances the header pointer without in-loop bounds checking, and the accumulated length counter is a uint16_t that wraps around w…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-52052 · 5.9 MEDIUM 🌩️</title>
+      <link>https://vulnogram.org/CVE-2026-52052</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-52052</guid>
+      <description>Cesanta Mongoose before 7.22 has an unsigned integer underflow in mg_tls_parse_cert_der() when processing certificate public keys. A zero-length BIT STRING in a certificate causes the length computation to wrap to SIZE_MAX, which is then used for poi…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-52051 · 5.3 MEDIUM 🌩️</title>
+      <link>https://vulnogram.org/CVE-2026-52051</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-52051</guid>
+      <description>Cesanta Mongoose before 7.22 reads cipher suite data at an attacker-controlled offset in mg_tls_server_recv_hello() before validating bounds. The session_id_len field from a ClientHello is used to compute a read offset without checking that it falls…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-52050 · 5.9 MEDIUM 🌩️</title>
+      <link>https://vulnogram.org/CVE-2026-52050</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-52050</guid>
+      <description>Cesanta Mongoose before 7.22 has a built-in TLS RSA bigint subsystem that sometimes omits a check for allocation failure. The bi_initialize(), alloc(), more_comps(), and precompute_slide_window() paths are affected. A remote TLS peer can trigger this…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-52049 · 5.9 MEDIUM 🌩️</title>
+      <link>https://vulnogram.org/CVE-2026-52049</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-52049</guid>
+      <description>Cesanta Mongoose before 7.22 uses unbounded alloca() in mg_iotest() for epoll/poll event buffers, sized proportionally to the number of active connections. A remote attacker can exhaust the stack by opening many concurrent TCP connections, crashing t…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-52048 · 4.8 MEDIUM 🌩️</title>
+      <link>https://vulnogram.org/CVE-2026-52048</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-52048</guid>
+      <description>Cesanta Mongoose before 7.22 allows an out-of-bounds read in mg_mqtt_next_prop() in src/mqtt.c when parsing MQTT v5 property fields. The bounds check compares a relative offset against an absolute position, effectively permitting iteration past the d…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-52047 · 4.8 MEDIUM 🌩️</title>
+      <link>https://vulnogram.org/CVE-2026-52047</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-52047</guid>
+      <description>A heap-based buffer overflow in Cesanta Mongoose before 7.22 occurs in w5100_rx() in src/drivers/w5100.c. When the W5100 RX ring buffer wraps, the second w5100_rn call copies n - remaining_len bytes instead of r - remaining_len bytes (where r = n - 2…</description>
+      <category>Medium</category>
+      <category>Network Exploitable</category>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-97727 · 8.6 HIGH 🌩️</title>
+      <link>https://vulnogram.org/CVE-2026-97727</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-97727</guid>
+      <description>ONLYOFFICE Document Server before 10.0.0 allows path traversal via insufficient validation of a user-controlled file path for the complete-save format path. An unauthenticated remote attacker may exploit this to write arbitrary content to filesystem…</description>
+      <category>High</category>
+      <category>Network Exploitable</category>
+      <pubDate>Fri, 01 Jan 2027 22:53:59 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-163990 · 7.7 HIGH</title>
+      <link>https://vulnogram.org/CVE-2026-163990</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-163990</guid>
+      <description>lscgid in LiteSpeed Web Server Enterprise before 6.3.7 and OpenLiteSpeed before 1.9.3 allows a user who can write .htaccess files and execute CGI scripts in a virtual host to write attacker-controlled data to root-owned files, leading to privilege es…</description>
+      <category>High</category>
+      <pubDate>Fri, 01 Jan 2027 19:59:24 GMT</pubDate>
+    </item>
     <item>
       <title>CVE-2026-158615 · 7.4 HIGH 🌩️</title>
       <link>https://vulnogram.org/CVE-2026-158615</link>
@@ -69,6 +157,30 @@
       <guid isPermaLink="true">https://vulnogram.org/CVE-2026-61914</guid>
       <description>An issue was discovered in Cyrus IMAP before 3.12.5. There is a CalendarEvent/set ACL bypass. An authenticated user with mayWriteOwn access on another user&apos;s calendar could patch owner-controlled fields (title, timing, location, etc.) on any event in…</description>
       <category>Low</category>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-43923 · 7 HIGH</title>
+      <link>https://vulnogram.org/CVE-2026-43923</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-43923</guid>
+      <description>The Hare standard library runtime before 0.26.0.1 on Linux does not ensure that file descriptors 0, 1, and 2 were open when starting a program in a privileged context (SUID, SGID, or AT_SECURE). A local attacker able to execute an affected SUID/SGID…</description>
+      <category>High</category>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2025-70292 · 6.3 MEDIUM</title>
+      <link>https://vulnogram.org/CVE-2025-70292</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2025-70292</guid>
+      <description>An issue was discovered in Denx U-Boot before 2026.04. An integer overflow in sqfs_get_tokens_length() allows an attacker-controlled token list to cause an under-allocation of heap memory. The subsequent use of strcpy() in sqfs_concat_tokens() result…</description>
+      <category>Medium</category>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CVE-2025-70291 · 7.5 HIGH</title>
+      <link>https://vulnogram.org/CVE-2025-70291</link>
+      <guid isPermaLink="true">https://vulnogram.org/CVE-2025-70291</guid>
+      <description>An issue was discovered in Denx U-Boot before 2026.04. An integer overflow and resultant heap-based buffer overflow vulnerability exists in the bootloader in the implementation of the mv command. The vulnerability is caused by missing length checks i…</description>
+      <category>High</category>
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -328,120 +440,6 @@
       <category>Low</category>
       <category>Network Exploitable</category>
       <pubDate>Thu, 31 Dec 2026 04:28:14 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-162918 · 9.2 CRITICAL 🌩️</title>
-      <link>https://vulnogram.org/CVE-2026-162918</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162918</guid>
-      <description>OpenSID before 2607.0.1 exposes the PlaywrightController test-support endpoints (/playwright/artisan, /playwright/query, /playwright/select and /playwright/user) without any authentication or authorization check. The controller only verifies that ENV…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 31 Dec 2026 04:14:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-162915 · 5.6 MEDIUM 🌩️</title>
-      <link>https://vulnogram.org/CVE-2026-162915</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162915</guid>
-      <description>The json gem before 2.19.7 for Ruby misses Ruby garbage collector write barriers when duplicating JSON::State objects. Duplicating a generator state that references Ruby string objects can leave those references untracked by the garbage collector, le…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 31 Dec 2026 03:43:15 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-162914 · 5.6 MEDIUM 🌩️</title>
-      <link>https://vulnogram.org/CVE-2026-162914</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162914</guid>
-      <description>The json gem before 2.19.7 for Ruby allows the input string passed to JSON.parse to be mutated while the native parser still holds pointers into it. Parser callback paths such as decimal_class, on_load, or warning handling can mutate the source strin…</description>
-      <category>Medium</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 31 Dec 2026 03:39:50 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-162913 · 7.4 HIGH 🌩️</title>
-      <link>https://vulnogram.org/CVE-2026-162913</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162913</guid>
-      <description>PoDoFo before 1.1.3 has an integer overflow in PdfImage::getBufferSize() in src/podofo/main/PdfImage.cpp. The function computes the decoded image buffer size with 32-bit unsigned arithmetic (for example 4 * m_Width * m_Height for RGBA output) from th…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 31 Dec 2026 03:30:21 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-52351 · 9.3 CRITICAL 🌩️</title>
-      <link>https://vulnogram.org/CVE-2026-52351</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-52351</guid>
-      <description>ILIAS before 9.20, 10 before 10.8 and 11 before 11.1 allows SQL injection in the MyStaff lists. ilTable2GUI::determineOffsetAndOrder() takes the sort field from an attacker-controlled table navigation request parameter, for example myst_lu_table_nav,…</description>
-      <category>Critical</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 31 Dec 2026 03:21:15 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-52352 · 8.7 HIGH</title>
-      <link>https://vulnogram.org/CVE-2026-52352</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-52352</guid>
-      <description>Casdoor before 3.128.0 serves files uploaded through POST /api/upload-resource from the public /files static path without the X-Content-Type-Options, Content-Security-Policy, and Content-Disposition response headers. Any authenticated user, regardles…</description>
-      <category>High</category>
-      <pubDate>Thu, 31 Dec 2026 03:15:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-162909 · 6 MEDIUM</title>
-      <link>https://vulnogram.org/CVE-2026-162909</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162909</guid>
-      <description>Weaviate before 1.39.3 does not enforce RBAC on the target of a GraphQL nearObject search. The resolver authorizes read_data only for the collection being searched, whereas the beacon in nearObject may name an object in a different collection; the sh…</description>
-      <category>Medium</category>
-      <pubDate>Thu, 31 Dec 2026 02:56:34 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-162908 · 8.5 HIGH</title>
-      <link>https://vulnogram.org/CVE-2026-162908</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162908</guid>
-      <description>Weaviate before 1.39.3 does not validate the apiEndpoint setting of the text2vec-google, multi2vec-google, and generative-google modules. The value is used directly as the host of outbound Vertex AI / Gemini requests, and the operator&apos;s Google creden…</description>
-      <category>High</category>
-      <pubDate>Thu, 31 Dec 2026 02:51:20 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-162877 · 8.3 HIGH 🌩️</title>
-      <link>https://vulnogram.org/CVE-2026-162877</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162877</guid>
-      <description>yudao-mall-uniapp (yudaocode) before 2026.11 contains a DOM-based cross-site scripting (XSS) vulnerability in sheep/ui/su-video/components/dom-video.vue. The initVideoHtml() method interpolates the src, poster, and objectFit values into an HTML strin…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 31 Dec 2026 01:47:47 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-162876 · 8.7 HIGH 🌩️</title>
-      <link>https://vulnogram.org/CVE-2026-162876</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162876</guid>
-      <description>CleanWallet in HoosatNetwork htn-stratum-bridge 1.0.0 before 1.8.1 truncates an over-long miner address at a fixed byte offset, which can split a multi-byte UTF-8 character. The invalid string is used as a Prometheus label value, and the resulting pa…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 31 Dec 2026 01:34:37 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-162871 · 8.8 HIGH 🌩️</title>
-      <link>https://vulnogram.org/CVE-2026-162871</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162871</guid>
-      <description>HoosatNetwork HTND 1.0.0 before 2.18.2 binds its unauthenticated gRPC RPC server to all network interfaces when --rpclisten is not set, although the sample configuration stated that RPC listens only on localhost by default and, from 2.0.0, the node g…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 31 Dec 2026 01:28:38 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-162870 · 8.7 HIGH 🌩️</title>
-      <link>https://vulnogram.org/CVE-2026-162870</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162870</guid>
-      <description>Uncontrolled recursion in HoosatdMessage_GetCurrentNetworkResponse.toAppMessage in the protowire package of HoosatNetwork HTND 1.0.0 before 2.18.2 allows remote unauthenticated attackers to cause a denial of service (process exit from a fatal stack o…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 31 Dec 2026 01:20:42 GMT</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-162866 · 8.7 HIGH 🌩️</title>
-      <link>https://vulnogram.org/CVE-2026-162866</link>
-      <guid isPermaLink="true">https://vulnogram.org/CVE-2026-162866</guid>
-      <description>HoosatNetwork HTND 2.0.0 before 2.18.3, and 1.8.2, allows a remote P2P peer to cause a denial of service (process exit) via a block whose header timestamp is negative or overflows the millisecond conversion, because serialization.WriteElement rejects…</description>
-      <category>High</category>
-      <category>Network Exploitable</category>
-      <pubDate>Thu, 31 Dec 2026 01:10:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
